@@ -4,13 +4,11 @@
       "addressInformation": {
         "city": "Washington",
         "district": "DC",
-        "officeAddress": "171 Cannon House Office Building",
-        "phoneNumber": "(202) 225-2211",
         "zipCode": 20515
       },
       "bioguideId": "H001082",
       "birthYear": "1961",
-      "chamber": "House of Representatives",
+      "chamber": "Senate",
       "cosponsoredLegislation": {
         "count": 733,
         "url": "https://api.congress.gov/v3/member/H001082/cosponsored-legislation"
@@ -21,8 +19,7 @@
         "imageUrl": "https://www.congress.gov/img/member/h001082_200.jpg"
       },
       "directOrderName": "Kevin Hern",
-      "district": 1,
-      "districtLabel": "District 1",
+      "districtLabel": "Statewide",
       "firstName": "Kevin",
       "honorificName": "Mr.",
       "invertedOrderName": "Hern, Kevin",
@@ -33,7 +30,6 @@
           "type": "Republican Policy Committee Chairman"
         }
       ],
-      "officialWebsiteUrl": "https://hern.house.gov",
       "partyHistory": [
         {
           "partyAbbreviation": "R",
@@ -53,6 +49,14 @@
         },
         {
           "directOrderName": "Kevin Hern",
+          "firstName": "Kevin",
+          "honorificName": "Mr.",
+          "invertedOrderName": "Hern, Kevin",
+          "lastName": "Hern",
+          "startDate": "2026-12-01T09:45:00Z"
+        },
+        {
+          "directOrderName": "Kevin Hern",
           "endDate": "2025-01-17T04:59:59Z",
           "firstName": "Kevin",
           "honorificName": "Mr.",
@@ -62,6 +66,7 @@
         },
         {
           "directOrderName": "Kevin Hern",
+          "endDate": "2026-12-01T09:44:59Z",
           "firstName": "Kevin",
           "honorificName": "Mr.",
           "invertedOrderName": "Hern, Kevin",
@@ -119,13 +124,22 @@
           "chamber": "House of Representatives",
           "congress": 119,
           "district": 1,
+          "endYear": 2026,
           "memberType": "Representative",
           "startYear": 2025,
           "stateCode": "OK",
           "stateName": "Oklahoma"
+        },
+        {
+          "chamber": "Senate",
+          "congress": 119,
+          "memberType": "Senator",
+          "startYear": 2026,
+          "stateCode": "OK",
+          "stateName": "Oklahoma"
         }
       ],
-      "updateDate": "2026-11-05T08:36:09Z"
+      "updateDate": "2026-12-01T11:48:35Z"
     },
     "request": {
       "bioguideId": "h001082",
@@ -133,5 +147,5 @@
       "format": "json"
     }
   },
-  "generated_at": "2026-11-18T12:15:28.370182+00:00"
+  "generated_at": "2026-12-01T21:57:27.436576+00:00"
 }
