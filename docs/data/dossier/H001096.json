@@ -128,7 +128,7 @@
       "birthYear": "1962",
       "chamber": "House of Representatives",
       "cosponsoredLegislation": {
-        "count": 558,
+        "count": 560,
         "url": "https://api.congress.gov/v3/member/H001096/cosponsored-legislation"
       },
       "currentMember": true,
@@ -214,7 +214,7 @@
           "stateName": "Wyoming"
         }
       ],
-      "updateDate": "2026-12-03T08:35:31Z"
+      "updateDate": "2026-12-05T08:35:29Z"
     },
     "request": {
       "bioguideId": "h001096",
@@ -261,9 +261,9 @@
       },
       "stock_conflict": {
         "measurable": true,
-        "note": "0 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -0 conflict-of-interest deduction.",
-        "penalty": 0,
-        "ptr_filings": 0
+        "note": "2 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -10 conflict-of-interest deduction.",
+        "penalty": 10,
+        "ptr_filings": 2
       }
     },
     "cycle": 2024,
@@ -314,18 +314,19 @@
         "receipts": 3070024.92
       }
     },
-    "generated_at": "2026-11-04T23:40:55.620005+00:00",
-    "grade": "A-",
+    "generated_at": "2026-12-04T14:53:24.490652+00:00",
+    "grade": "B-",
     "method": "campaign_finance_stock_v4",
     "notes": [
-      "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
+      "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling.",
+      "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 90.6,
+    "score": 80.6,
     "source": "fec_live",
-    "stockPenalty": 0,
-    "stockPtrCount": 0,
-    "updated_at": "2026-11-04T23:41:03.363745+00:00"
+    "stockPenalty": 10,
+    "stockPtrCount": 2,
+    "updated_at": "2026-12-04T14:53:31.811745+00:00"
   },
   "funding": {
     "available": true,
@@ -404,25 +405,26 @@
         },
         "stock_conflict": {
           "measurable": true,
-          "note": "0 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -0 conflict-of-interest deduction.",
-          "penalty": 0,
-          "ptr_filings": 0
+          "note": "2 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -10 conflict-of-interest deduction.",
+          "penalty": 10,
+          "ptr_filings": 2
         }
       },
       "cycle": 2024,
       "financeScore": 90.6,
-      "generated_at": "2026-11-04T23:40:55.620005+00:00",
-      "grade": "A-",
+      "generated_at": "2026-12-04T14:53:24.490652+00:00",
+      "grade": "B-",
       "method": "campaign_finance_stock_v4",
       "notes": [
-        "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
+        "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling.",
+        "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 90.6,
+      "score": 80.6,
       "source": "fec_live",
-      "stockPenalty": 0,
-      "stockPtrCount": 0,
-      "updated_at": "2026-11-04T23:41:03.363745+00:00"
+      "stockPenalty": 10,
+      "stockPtrCount": 2,
+      "updated_at": "2026-12-04T14:53:31.811745+00:00"
     },
     "note": null,
     "source": "fec_committed",
@@ -434,7 +436,7 @@
       "receipts": 3070024.92
     }
   },
-  "generated_at": "2026-12-04T04:48:39.970659+00:00",
+  "generated_at": "2026-12-05T12:37:46.109056+00:00",
   "history": {
     "bioguideId": "H001096",
     "birthYear": "1962",
@@ -498,7 +500,7 @@
     "birthYear": "1962",
     "chamber": "House of Representatives",
     "cosponsoredLegislation": {
-      "count": 558,
+      "count": 560,
       "url": "https://api.congress.gov/v3/member/H001096/cosponsored-legislation"
     },
     "currentMember": true,
@@ -584,7 +586,7 @@
         "stateName": "Wyoming"
       }
     ],
-    "updateDate": "2026-12-03T08:35:31Z"
+    "updateDate": "2026-12-05T08:35:29Z"
   },
   "nominate": {
     "dim1": 0.644,

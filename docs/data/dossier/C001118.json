@@ -257,7 +257,7 @@
           "stateName": "Virginia"
         }
       ],
-      "updateDate": "2026-12-03T08:35:30Z"
+      "updateDate": "2026-12-05T08:35:29Z"
     },
     "request": {
       "bioguideId": "c001118",
@@ -278,8 +278,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 63.3,
-        "value": 0.4049,
+        "score": 65.9,
+        "value": 0.4327,
         "weight": 0.2
       },
       "in_state_support": {
@@ -288,18 +288,18 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 70.9,
-        "value": 0.5577,
+        "score": 70.6,
+        "value": 0.5548,
         "weight": 0.25
       },
       "self_party_independence": {
         "score": 96.0,
-        "value": 1.0,
+        "value": 0.997,
         "weight": 0.15
       },
       "small_donor": {
-        "score": 64.0,
-        "value": 0.0823,
+        "score": 64.6,
+        "value": 0.0857,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -310,29 +310,29 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 73.7,
+    "financeScore": 74.3,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 81034.2,
+          "amount": 88855.56,
           "label": "Small individual (unitemized)",
-          "share": 0.04590426138560839
+          "share": 0.047557171730977114
         },
         {
-          "amount": 903386.16,
+          "amount": 947672.25,
           "label": "Large individual (itemized)",
-          "share": 0.5117502785340146
+          "share": 0.5072120634649253
         },
         {
-          "amount": 780866.73,
+          "amount": 825866.73,
           "label": "PAC / other committees",
-          "share": 0.44234546008037706
+          "share": 0.4420194516303821
         },
         {
-          "amount": 0.0,
+          "amount": 6000.0,
           "label": "Political party committees",
-          "share": 0.0
+          "share": 0.00321131317371544
         },
         {
           "amount": 0.0,
@@ -350,49 +350,48 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 527302.86,
+        "cashOnHand": 301120.16,
         "debts": 0.0,
-        "disbursements": 1709308.3,
-        "individualContributions": 984420.36,
-        "receipts": 1908289.13
+        "disbursements": 2038638.43,
+        "individualContributions": 1036527.81,
+        "receipts": 2011436.56
       }
     },
-    "generated_at": "2026-11-07T06:00:15.363227+00:00",
     "grade": "C",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 73.7,
+    "score": 74.3,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-07T06:01:25.530293+00:00"
+    "updated_at": "2026-12-05T12:39:28.425454+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "C001118",
     "breakdown": [
       {
-        "amount": 81034.2,
+        "amount": 88855.56,
         "label": "Small individual (unitemized)",
-        "share": 0.04590426138560839
+        "share": 0.047557171730977114
       },
       {
-        "amount": 903386.16,
+        "amount": 947672.25,
         "label": "Large individual (itemized)",
-        "share": 0.5117502785340146
+        "share": 0.5072120634649253
       },
       {
-        "amount": 780866.73,
+        "amount": 825866.73,
         "label": "PAC / other committees",
-        "share": 0.44234546008037706
+        "share": 0.4420194516303821
       },
       {
-        "amount": 0.0,
+        "amount": 6000.0,
         "label": "Political party committees",
-        "share": 0.0
+        "share": 0.00321131317371544
       },
       {
         "amount": 0.0,
@@ -421,8 +420,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 63.3,
-          "value": 0.4049,
+          "score": 65.9,
+          "value": 0.4327,
           "weight": 0.2
         },
         "in_state_support": {
@@ -431,18 +430,18 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 70.9,
-          "value": 0.5577,
+          "score": 70.6,
+          "value": 0.5548,
           "weight": 0.25
         },
         "self_party_independence": {
           "score": 96.0,
-          "value": 1.0,
+          "value": 0.997,
           "weight": 0.15
         },
         "small_donor": {
-          "score": 64.0,
-          "value": 0.0823,
+          "score": 64.6,
+          "value": 0.0857,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -453,31 +452,30 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 73.7,
-      "generated_at": "2026-11-07T06:00:15.363227+00:00",
+      "financeScore": 74.3,
       "grade": "C",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 73.7,
+      "score": 74.3,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-07T06:01:25.530293+00:00"
+      "updated_at": "2026-12-05T12:39:28.425454+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 527302.86,
+      "cashOnHand": 301120.16,
       "debts": 0.0,
-      "disbursements": 1709308.3,
-      "individualContributions": 984420.36,
-      "receipts": 1908289.13
+      "disbursements": 2038638.43,
+      "individualContributions": 1036527.81,
+      "receipts": 2011436.56
     }
   },
-  "generated_at": "2026-12-04T04:48:39.970659+00:00",
+  "generated_at": "2026-12-05T12:37:46.109056+00:00",
   "history": {
     "bioguideId": "C001118",
     "birthYear": "1972",
@@ -647,7 +645,7 @@
         "stateName": "Virginia"
       }
     ],
-    "updateDate": "2026-12-03T08:35:30Z"
+    "updateDate": "2026-12-05T08:35:29Z"
   },
   "nominate": {
     "dim1": 0.714,
@@ -662,7 +660,6 @@
   },
   "wiki": {
     "extract": "Benjamin Lee Cline is an American politician and lawyer serving as the U.S. representative for Virginia's 6th congressional district since 2019. A member of the Republican Party, he represented the 24th district in the Virginia House of Delegates from 2002 to 2018.",
-    "generated_at": "2026-09-13T08:32:40.192022+00:00",
     "source": "wikipedia",
     "summary": "Benjamin Lee Cline is an American politician and lawyer serving as the U.S. representative for Virginia's 6th congressional district since 2019. A member of the Republican Party, he represented the 24th district in the Virginia House of Delegates from 2002 to 2018.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Rep_Ben_Cline_Official_Photo_119th_Congress.jpg/330px-Rep_Ben_Cline_Official_Photo_119th_Congress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",

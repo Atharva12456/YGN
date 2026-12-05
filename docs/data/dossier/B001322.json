@@ -153,7 +153,7 @@
       "birthYear": "1975",
       "chamber": "House of Representatives",
       "cosponsoredLegislation": {
-        "count": 188,
+        "count": 190,
         "url": "https://api.congress.gov/v3/member/B001322/cosponsored-legislation"
       },
       "currentMember": true,
@@ -220,7 +220,7 @@
           "stateName": "Washington"
         }
       ],
-      "updateDate": "2026-12-03T08:35:30Z"
+      "updateDate": "2026-12-05T08:35:29Z"
     },
     "request": {
       "bioguideId": "b001322",
@@ -241,28 +241,28 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 83.3,
-        "value": 0.6229,
+        "score": 79.8,
+        "value": 0.5774,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 97.4,
-        "value": 0.8163,
+        "score": 97.5,
+        "value": 0.8265,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 88.9,
-        "value": 0.773,
+        "score": 88.6,
+        "value": 0.7675,
         "weight": 0.25
       },
       "self_party_independence": {
-        "score": 91.2,
-        "value": 0.9592,
+        "score": 91.7,
+        "value": 0.9621,
         "weight": 0.15
       },
       "small_donor": {
-        "score": 74.7,
-        "value": 0.1403,
+        "score": 75.3,
+        "value": 0.1436,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -273,24 +273,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 84.7,
+    "financeScore": 84.2,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 234179.84,
+          "amount": 253894.78,
           "label": "Small individual (unitemized)",
-          "share": 0.10842942139950595
+          "share": 0.11018803121330457
         },
         {
-          "amount": 1435264.6,
+          "amount": 1514500.85,
           "label": "Large individual (itemized)",
-          "share": 0.6645529783144158
+          "share": 0.657279629507847
         },
         {
-          "amount": 490300.0,
+          "amount": 535800.0,
           "label": "PAC / other committees",
-          "share": 0.22701760028607829
+          "share": 0.23253233927884848
         },
         {
           "amount": 0.0,
@@ -313,44 +313,44 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 689914.65,
+        "cashOnHand": 156493.47,
         "debts": 0.0,
-        "disbursements": 1710064.61,
-        "individualContributions": 1669444.44,
-        "receipts": 2208414.59
+        "disbursements": 2412936.98,
+        "individualContributions": 1768395.63,
+        "receipts": 2377865.78
       }
     },
-    "generated_at": "2026-11-07T06:00:15.363227+00:00",
+    "generated_at": "2026-12-05T07:49:46.527426+00:00",
     "grade": "B",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 84.7,
+    "score": 84.2,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-07T06:01:03.812650+00:00"
+    "updated_at": "2026-12-05T07:49:59.284818+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "B001322",
     "breakdown": [
       {
-        "amount": 234179.84,
+        "amount": 253894.78,
         "label": "Small individual (unitemized)",
-        "share": 0.10842942139950595
+        "share": 0.11018803121330457
       },
       {
-        "amount": 1435264.6,
+        "amount": 1514500.85,
         "label": "Large individual (itemized)",
-        "share": 0.6645529783144158
+        "share": 0.657279629507847
       },
       {
-        "amount": 490300.0,
+        "amount": 535800.0,
         "label": "PAC / other committees",
-        "share": 0.22701760028607829
+        "share": 0.23253233927884848
       },
       {
         "amount": 0.0,
@@ -384,28 +384,28 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 83.3,
-          "value": 0.6229,
+          "score": 79.8,
+          "value": 0.5774,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 97.4,
-          "value": 0.8163,
+          "score": 97.5,
+          "value": 0.8265,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 88.9,
-          "value": 0.773,
+          "score": 88.6,
+          "value": 0.7675,
           "weight": 0.25
         },
         "self_party_independence": {
-          "score": 91.2,
-          "value": 0.9592,
+          "score": 91.7,
+          "value": 0.9621,
           "weight": 0.15
         },
         "small_donor": {
-          "score": 74.7,
-          "value": 0.1403,
+          "score": 75.3,
+          "value": 0.1436,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -416,31 +416,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 84.7,
-      "generated_at": "2026-11-07T06:00:15.363227+00:00",
+      "financeScore": 84.2,
+      "generated_at": "2026-12-05T07:49:46.527426+00:00",
       "grade": "B",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 84.7,
+      "score": 84.2,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-07T06:01:03.812650+00:00"
+      "updated_at": "2026-12-05T07:49:59.284818+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 689914.65,
+      "cashOnHand": 156493.47,
       "debts": 0.0,
-      "disbursements": 1710064.61,
-      "individualContributions": 1669444.44,
-      "receipts": 2208414.59
+      "disbursements": 2412936.98,
+      "individualContributions": 1768395.63,
+      "receipts": 2377865.78
     }
   },
-  "generated_at": "2026-12-04T04:48:39.970659+00:00",
+  "generated_at": "2026-12-05T12:37:46.109056+00:00",
   "history": {
     "bioguideId": "B001322",
     "birthYear": "1975",
@@ -495,7 +495,7 @@
     "birthYear": "1975",
     "chamber": "House of Representatives",
     "cosponsoredLegislation": {
-      "count": 188,
+      "count": 190,
       "url": "https://api.congress.gov/v3/member/B001322/cosponsored-legislation"
     },
     "currentMember": true,
@@ -562,7 +562,7 @@
         "stateName": "Washington"
       }
     ],
-    "updateDate": "2026-12-03T08:35:30Z"
+    "updateDate": "2026-12-05T08:35:29Z"
   },
   "nominate": {
     "dim1": 0.57,
@@ -577,7 +577,6 @@
   },
   "wiki": {
     "extract": "Michael James Baumgartner is an American politician and former diplomat serving as the U.S. representative from Washington's 5th congressional district since 2025. Previously, he served as the 28th Spokane County treasurer from 2019 to 2025 and as a member of the Washington State Senate from 2011 to 2019, representing the 6th district.",
-    "generated_at": "2026-10-05T10:51:18.060891+00:00",
     "source": "wikipedia",
     "summary": "Michael James Baumgartner is an American politician and former diplomat serving as the U.S. representative from Washington's 5th congressional district since 2025. Previously, he served as the 28th Spokane County treasurer from 2019 to 2025 and as a member of the Washington State Senate from 2011 to 2019, representing the 6th district.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Congressman_Michael_Baumgartner_%28cropped%29.png/330px-Congressman_Michael_Baumgartner_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",

@@ -79,7 +79,7 @@
           "stateName": "Oklahoma"
         }
       ],
-      "updateDate": "2026-12-03T08:35:29Z"
+      "updateDate": "2026-12-05T08:35:28Z"
     },
     "request": {
       "bioguideId": "t000493",
@@ -88,13 +88,216 @@
     }
   },
   "errors": [],
-  "ethics": null,
-  "funding": {
-    "available": false,
-    "note": "Campaign-funding detail is not available in this snapshot.",
-    "source": "static"
+  "ethics": {
+    "bioguideId": "T000493",
+    "candidate": {
+      "candidate_id": "H6OK01235",
+      "district": "01",
+      "name": "TEDFORD, MARK",
+      "office": "H",
+      "party": "REP",
+      "state": "OK"
+    },
+    "components": {
+      "donor_diversity": {
+        "score": 59.8,
+        "value": 0.3686,
+        "weight": 0.2
+      },
+      "in_state_support": {
+        "score": 98.2,
+        "value": 0.9321,
+        "weight": 0.1
+      },
+      "pac_independence": {
+        "score": 83.1,
+        "value": 0.6703,
+        "weight": 0.25
+      },
+      "self_party_independence": {
+        "score": 43.9,
+        "value": 0.2711,
+        "weight": 0.15
+      },
+      "small_donor": {
+        "score": 40.8,
+        "value": 0.0126,
+        "weight": 0.3
+      },
+      "stock_conflict": {
+        "measurable": true,
+        "note": "0 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -0 conflict-of-interest deduction.",
+        "penalty": 0,
+        "ptr_filings": 0
+      }
+    },
+    "cycle": 2026,
+    "financeScore": 61.4,
+    "funding": {
+      "available": true,
+      "breakdown": [
+        {
+          "amount": 8710.0,
+          "label": "Small individual (unitemized)",
+          "share": 0.008472203711229868
+        },
+        {
+          "amount": 680357.82,
+          "label": "Large individual (itemized)",
+          "share": 0.6617830134980783
+        },
+        {
+          "amount": 339000.0,
+          "label": "PAC / other committees",
+          "share": 0.3297447827906918
+        },
+        {
+          "amount": 0.0,
+          "label": "Political party committees",
+          "share": 0.0
+        },
+        {
+          "amount": 1750368.68,
+          "label": "Self-funding & candidate loans",
+          "share": 1.0
+        }
+      ],
+      "candidate": {
+        "candidateId": "H6OK01235",
+        "district": "01",
+        "name": "TEDFORD, MARK",
+        "office": "H",
+        "party": "REP",
+        "state": "OK"
+      },
+      "cycle": 2026,
+      "totals": {
+        "cashOnHand": 99186.78,
+        "debts": 1400368.68,
+        "disbursements": 2782463.53,
+        "individualContributions": 689067.82,
+        "receipts": 2881650.31
+      }
+    },
+    "grade": "D-",
+    "method": "campaign_finance_stock_v4",
+    "notes": [
+      "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
+    ],
+    "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
+    "score": 61.4,
+    "source": "fec_live",
+    "stockPenalty": 0,
+    "stockPtrCount": 0,
+    "updated_at": "2026-12-05T12:40:00.330739+00:00"
   },
-  "generated_at": "2026-12-04T04:48:39.970659+00:00",
+  "funding": {
+    "available": true,
+    "bioguideId": "T000493",
+    "breakdown": [
+      {
+        "amount": 8710.0,
+        "label": "Small individual (unitemized)",
+        "share": 0.008472203711229868
+      },
+      {
+        "amount": 680357.82,
+        "label": "Large individual (itemized)",
+        "share": 0.6617830134980783
+      },
+      {
+        "amount": 339000.0,
+        "label": "PAC / other committees",
+        "share": 0.3297447827906918
+      },
+      {
+        "amount": 0.0,
+        "label": "Political party committees",
+        "share": 0.0
+      },
+      {
+        "amount": 1750368.68,
+        "label": "Self-funding & candidate loans",
+        "share": 1.0
+      }
+    ],
+    "candidate": {
+      "candidateId": "H6OK01235",
+      "district": "01",
+      "name": "TEDFORD, MARK",
+      "office": "H",
+      "party": "REP",
+      "state": "OK"
+    },
+    "cycle": 2026,
+    "grade": {
+      "bioguideId": "T000493",
+      "candidate": {
+        "candidate_id": "H6OK01235",
+        "district": "01",
+        "name": "TEDFORD, MARK",
+        "office": "H",
+        "party": "REP",
+        "state": "OK"
+      },
+      "components": {
+        "donor_diversity": {
+          "score": 59.8,
+          "value": 0.3686,
+          "weight": 0.2
+        },
+        "in_state_support": {
+          "score": 98.2,
+          "value": 0.9321,
+          "weight": 0.1
+        },
+        "pac_independence": {
+          "score": 83.1,
+          "value": 0.6703,
+          "weight": 0.25
+        },
+        "self_party_independence": {
+          "score": 43.9,
+          "value": 0.2711,
+          "weight": 0.15
+        },
+        "small_donor": {
+          "score": 40.8,
+          "value": 0.0126,
+          "weight": 0.3
+        },
+        "stock_conflict": {
+          "measurable": true,
+          "note": "0 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -0 conflict-of-interest deduction.",
+          "penalty": 0,
+          "ptr_filings": 0
+        }
+      },
+      "cycle": 2026,
+      "financeScore": 61.4,
+      "grade": "D-",
+      "method": "campaign_finance_stock_v4",
+      "notes": [
+        "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
+      ],
+      "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
+      "score": 61.4,
+      "source": "fec_live",
+      "stockPenalty": 0,
+      "stockPtrCount": 0,
+      "updated_at": "2026-12-05T12:40:00.330739+00:00"
+    },
+    "note": null,
+    "source": "fec_committed",
+    "totals": {
+      "cashOnHand": 99186.78,
+      "debts": 1400368.68,
+      "disbursements": 2782463.53,
+      "individualContributions": 689067.82,
+      "receipts": 2881650.31
+    }
+  },
+  "generated_at": "2026-12-05T12:37:46.109056+00:00",
   "history": {
     "bioguideId": "T000493",
     "birthYear": "1969",
@@ -189,7 +392,7 @@
         "stateName": "Oklahoma"
       }
     ],
-    "updateDate": "2026-12-03T08:35:29Z"
+    "updateDate": "2026-12-05T08:35:28Z"
   },
   "nominate": null,
   "stocks": {

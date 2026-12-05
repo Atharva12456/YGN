@@ -213,7 +213,7 @@
           "stateName": "Ohio"
         }
       ],
-      "updateDate": "2026-12-03T08:35:29Z"
+      "updateDate": "2026-12-05T08:35:28Z"
     },
     "request": {
       "bioguideId": "t000490",
@@ -234,35 +234,35 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 86.2,
-        "value": 0.6758,
+        "score": 84.5,
+        "value": 0.6445,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 97.3,
-        "value": 0.7983,
+        "score": 96.2,
+        "value": 0.6367,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 85.2,
-        "value": 0.7071,
+        "score": 85.5,
+        "value": 0.713,
         "weight": 0.25
       },
       "self_party_independence": {
         "score": 96.0,
-        "value": 1.0,
+        "value": 0.9998,
         "weight": 0.15
       },
       "small_donor": {
-        "score": 91.3,
-        "value": 0.3256,
+        "score": 92.8,
+        "value": 0.3499,
         "weight": 0.3
       },
       "stock_conflict": {
         "measurable": true,
-        "note": "29 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
+        "note": "31 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
         "penalty": 50,
-        "ptr_filings": 29
+        "ptr_filings": 31
       }
     },
     "cycle": 2026,
@@ -271,24 +271,24 @@
       "available": true,
       "breakdown": [
         {
-          "amount": 397516.58,
+          "amount": 487923.03,
           "label": "Small individual (unitemized)",
-          "share": 0.23022627982735777
+          "share": 0.24947945289053966
         },
         {
-          "amount": 823367.67,
+          "amount": 906591.36,
           "label": "Large individual (itemized)",
-          "share": 0.47686281561946314
+          "share": 0.4635483520589103
         },
         {
-          "amount": 505750.0,
+          "amount": 560750.0,
           "label": "PAC / other committees",
-          "share": 0.2929109045531791
+          "share": 0.28671654053380125
         },
         {
-          "amount": 0.0,
+          "amount": 500.0,
           "label": "Political party committees",
-          "share": 0.0
+          "share": 0.00025565451674881964
         },
         {
           "amount": 0.0,
@@ -306,14 +306,13 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 707173.53,
+        "cashOnHand": 605608.08,
         "debts": 1707300.0,
-        "disbursements": 1189548.87,
-        "individualContributions": 1220884.25,
-        "receipts": 1768914.66
+        "disbursements": 1532389.98,
+        "individualContributions": 1394514.39,
+        "receipts": 2010190.32
       }
     },
-    "generated_at": "2026-11-07T10:41:18.980979+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -324,32 +323,32 @@
     "score": 40.1,
     "source": "fec_live",
     "stockPenalty": 50,
-    "stockPtrCount": 29,
-    "updated_at": "2026-11-07T10:43:14.004066+00:00"
+    "stockPtrCount": 31,
+    "updated_at": "2026-12-05T12:40:09.287759+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "T000490",
     "breakdown": [
       {
-        "amount": 397516.58,
+        "amount": 487923.03,
         "label": "Small individual (unitemized)",
-        "share": 0.23022627982735777
+        "share": 0.24947945289053966
       },
       {
-        "amount": 823367.67,
+        "amount": 906591.36,
         "label": "Large individual (itemized)",
-        "share": 0.47686281561946314
+        "share": 0.4635483520589103
       },
       {
-        "amount": 505750.0,
+        "amount": 560750.0,
         "label": "PAC / other committees",
-        "share": 0.2929109045531791
+        "share": 0.28671654053380125
       },
       {
-        "amount": 0.0,
+        "amount": 500.0,
         "label": "Political party committees",
-        "share": 0.0
+        "share": 0.00025565451674881964
       },
       {
         "amount": 0.0,
@@ -378,40 +377,39 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 86.2,
-          "value": 0.6758,
+          "score": 84.5,
+          "value": 0.6445,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 97.3,
-          "value": 0.7983,
+          "score": 96.2,
+          "value": 0.6367,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 85.2,
-          "value": 0.7071,
+          "score": 85.5,
+          "value": 0.713,
           "weight": 0.25
         },
         "self_party_independence": {
           "score": 96.0,
-          "value": 1.0,
+          "value": 0.9998,
           "weight": 0.15
         },
         "small_donor": {
-          "score": 91.3,
-          "value": 0.3256,
+          "score": 92.8,
+          "value": 0.3499,
           "weight": 0.3
         },
         "stock_conflict": {
           "measurable": true,
-          "note": "29 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
+          "note": "31 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
           "penalty": 50,
-          "ptr_filings": 29
+          "ptr_filings": 31
         }
       },
       "cycle": 2026,
       "financeScore": 90.1,
-      "generated_at": "2026-11-07T10:41:18.980979+00:00",
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -422,20 +420,20 @@
       "score": 40.1,
       "source": "fec_live",
       "stockPenalty": 50,
-      "stockPtrCount": 29,
-      "updated_at": "2026-11-07T10:43:14.004066+00:00"
+      "stockPtrCount": 31,
+      "updated_at": "2026-12-05T12:40:09.287759+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 707173.53,
+      "cashOnHand": 605608.08,
       "debts": 1707300.0,
-      "disbursements": 1189548.87,
-      "individualContributions": 1220884.25,
-      "receipts": 1768914.66
+      "disbursements": 1532389.98,
+      "individualContributions": 1394514.39,
+      "receipts": 2010190.32
     }
   },
-  "generated_at": "2026-12-04T04:48:39.970659+00:00",
+  "generated_at": "2026-12-05T12:37:46.109056+00:00",
   "history": {
     "bioguideId": "T000490",
     "birthYear": "1969",
@@ -571,7 +569,7 @@
         "stateName": "Ohio"
       }
     ],
-    "updateDate": "2026-12-03T08:35:29Z"
+    "updateDate": "2026-12-05T08:35:28Z"
   },
   "nominate": {
     "dim1": 0.691,

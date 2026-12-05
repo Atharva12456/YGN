@@ -121,7 +121,7 @@
       "birthYear": "1962",
       "chamber": "House of Representatives",
       "cosponsoredLegislation": {
-        "count": 1320,
+        "count": 1321,
         "url": "https://api.congress.gov/v3/member/S001159/cosponsored-legislation"
       },
       "currentMember": true,
@@ -217,7 +217,7 @@
           "stateName": "Washington"
         }
       ],
-      "updateDate": "2026-12-03T08:35:31Z"
+      "updateDate": "2026-12-05T08:35:29Z"
     },
     "request": {
       "bioguideId": "s001159",
@@ -238,8 +238,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 79.2,
-        "value": 0.5703,
+        "score": 81.5,
+        "value": 0.5953,
         "weight": 0.2
       },
       "in_state_support": {
@@ -248,8 +248,8 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 68.7,
-        "value": 0.5393,
+        "score": 68.3,
+        "value": 0.5357,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -258,8 +258,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 62.9,
-        "value": 0.0766,
+        "score": 62.6,
+        "value": 0.0749,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -270,24 +270,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 75.9,
+    "financeScore": 76.2,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 77889.38,
+          "amount": 80632.72,
           "label": "Small individual (unitemized)",
-          "share": 0.04132483279690472
+          "share": 0.04010848574010618
         },
         {
-          "amount": 938539.06,
+          "amount": 996353.21,
           "label": "Large individual (itemized)",
-          "share": 0.49794939602631483
+          "share": 0.4956079680233286
         },
         {
-          "amount": 868379.67,
+          "amount": 933379.67,
           "label": "PAC / other committees",
-          "share": 0.46072577117678043
+          "share": 0.46428354623656515
         },
         {
           "amount": 0.0,
@@ -310,44 +310,44 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 608762.35,
+        "cashOnHand": 498196.37,
         "debts": 50000.0,
-        "disbursements": 1864401.08,
-        "individualContributions": 1016428.44,
-        "receipts": 1892575.68
+        "disbursements": 2101524.55,
+        "individualContributions": 1076985.93,
+        "receipts": 2019133.17
       }
     },
-    "generated_at": "2026-11-05T06:49:49.721266+00:00",
+    "generated_at": "2026-12-04T22:31:09.657413+00:00",
     "grade": "C",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 75.9,
+    "score": 76.2,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-05T06:49:59.576130+00:00"
+    "updated_at": "2026-12-04T22:31:12.364784+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "S001159",
     "breakdown": [
       {
-        "amount": 77889.38,
+        "amount": 80632.72,
         "label": "Small individual (unitemized)",
-        "share": 0.04132483279690472
+        "share": 0.04010848574010618
       },
       {
-        "amount": 938539.06,
+        "amount": 996353.21,
         "label": "Large individual (itemized)",
-        "share": 0.49794939602631483
+        "share": 0.4956079680233286
       },
       {
-        "amount": 868379.67,
+        "amount": 933379.67,
         "label": "PAC / other committees",
-        "share": 0.46072577117678043
+        "share": 0.46428354623656515
       },
       {
         "amount": 0.0,
@@ -381,8 +381,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 79.2,
-          "value": 0.5703,
+          "score": 81.5,
+          "value": 0.5953,
           "weight": 0.2
         },
         "in_state_support": {
@@ -391,8 +391,8 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 68.7,
-          "value": 0.5393,
+          "score": 68.3,
+          "value": 0.5357,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -401,8 +401,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 62.9,
-          "value": 0.0766,
+          "score": 62.6,
+          "value": 0.0749,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -413,31 +413,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 75.9,
-      "generated_at": "2026-11-05T06:49:49.721266+00:00",
+      "financeScore": 76.2,
+      "generated_at": "2026-12-04T22:31:09.657413+00:00",
       "grade": "C",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 75.9,
+      "score": 76.2,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-05T06:49:59.576130+00:00"
+      "updated_at": "2026-12-04T22:31:12.364784+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 608762.35,
+      "cashOnHand": 498196.37,
       "debts": 50000.0,
-      "disbursements": 1864401.08,
-      "individualContributions": 1016428.44,
-      "receipts": 1892575.68
+      "disbursements": 2101524.55,
+      "individualContributions": 1076985.93,
+      "receipts": 2019133.17
     }
   },
-  "generated_at": "2026-12-04T04:48:39.970659+00:00",
+  "generated_at": "2026-12-05T12:37:46.109056+00:00",
   "history": {
     "bioguideId": "S001159",
     "birthYear": "1962",
@@ -510,7 +510,7 @@
     "birthYear": "1962",
     "chamber": "House of Representatives",
     "cosponsoredLegislation": {
-      "count": 1320,
+      "count": 1321,
       "url": "https://api.congress.gov/v3/member/S001159/cosponsored-legislation"
     },
     "currentMember": true,
@@ -606,7 +606,7 @@
         "stateName": "Washington"
       }
     ],
-    "updateDate": "2026-12-03T08:35:31Z"
+    "updateDate": "2026-12-05T08:35:29Z"
   },
   "nominate": {
     "dim1": -0.442,

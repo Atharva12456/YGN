@@ -255,7 +255,7 @@
           "stateName": "Wisconsin"
         }
       ],
-      "updateDate": "2026-12-03T08:35:31Z"
+      "updateDate": "2026-12-05T08:35:29Z"
     },
     "request": {
       "bioguideId": "w000829",
@@ -276,18 +276,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 72.4,
-        "value": 0.4996,
+        "score": 61.1,
+        "value": 0.3818,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 96.5,
-        "value": 0.6776,
+        "score": 96.6,
+        "value": 0.692,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 58.0,
-        "value": 0.4501,
+        "score": 57.8,
+        "value": 0.4454,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -297,7 +297,7 @@
       },
       "small_donor": {
         "score": 83.5,
-        "value": 0.2031,
+        "value": 0.203,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -308,24 +308,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 78.1,
+    "financeScore": 75.8,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 119624.03,
+          "amount": 123094.85,
           "label": "Small individual (unitemized)",
-          "share": 0.09143140217537954
+          "share": 0.0904157213354031
         },
         {
-          "amount": 469223.29,
+          "amount": 483337.08,
           "label": "Large individual (itemized)",
-          "share": 0.35863817109359003
+          "share": 0.3550211136887322
         },
         {
-          "amount": 719500.0,
+          "amount": 755000.0,
           "label": "PAC / other committees",
-          "share": 0.5499304267310304
+          "share": 0.5545631649758648
         },
         {
           "amount": 0.0,
@@ -348,14 +348,14 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 242365.75,
-        "debts": 635171.68,
-        "disbursements": 1157189.07,
-        "individualContributions": 588847.32,
-        "receipts": 1354324.32
+        "cashOnHand": 159506.55,
+        "debts": 610585.32,
+        "disbursements": 1301818.96,
+        "individualContributions": 606431.93,
+        "receipts": 1416095.01
       }
     },
-    "generated_at": "2026-11-04T17:16:10.434767+00:00",
+    "generated_at": "2026-12-04T14:53:24.490652+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -363,30 +363,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 36.1,
+    "score": 33.8,
     "source": "fec_live",
     "stockPenalty": 42,
     "stockPtrCount": 14,
-    "updated_at": "2026-11-04T17:16:21.968305+00:00"
+    "updated_at": "2026-12-04T14:53:28.256352+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "W000829",
     "breakdown": [
       {
-        "amount": 119624.03,
+        "amount": 123094.85,
         "label": "Small individual (unitemized)",
-        "share": 0.09143140217537954
+        "share": 0.0904157213354031
       },
       {
-        "amount": 469223.29,
+        "amount": 483337.08,
         "label": "Large individual (itemized)",
-        "share": 0.35863817109359003
+        "share": 0.3550211136887322
       },
       {
-        "amount": 719500.0,
+        "amount": 755000.0,
         "label": "PAC / other committees",
-        "share": 0.5499304267310304
+        "share": 0.5545631649758648
       },
       {
         "amount": 0.0,
@@ -420,18 +420,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 72.4,
-          "value": 0.4996,
+          "score": 61.1,
+          "value": 0.3818,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 96.5,
-          "value": 0.6776,
+          "score": 96.6,
+          "value": 0.692,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 58.0,
-          "value": 0.4501,
+          "score": 57.8,
+          "value": 0.4454,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -441,7 +441,7 @@
         },
         "small_donor": {
           "score": 83.5,
-          "value": 0.2031,
+          "value": 0.203,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -452,8 +452,8 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 78.1,
-      "generated_at": "2026-11-04T17:16:10.434767+00:00",
+      "financeScore": 75.8,
+      "generated_at": "2026-12-04T14:53:24.490652+00:00",
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -461,23 +461,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 36.1,
+      "score": 33.8,
       "source": "fec_live",
       "stockPenalty": 42,
       "stockPtrCount": 14,
-      "updated_at": "2026-11-04T17:16:21.968305+00:00"
+      "updated_at": "2026-12-04T14:53:28.256352+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 242365.75,
-      "debts": 635171.68,
-      "disbursements": 1157189.07,
-      "individualContributions": 588847.32,
-      "receipts": 1354324.32
+      "cashOnHand": 159506.55,
+      "debts": 610585.32,
+      "disbursements": 1301818.96,
+      "individualContributions": 606431.93,
+      "receipts": 1416095.01
     }
   },
-  "generated_at": "2026-12-04T04:48:39.970659+00:00",
+  "generated_at": "2026-12-05T12:37:46.109056+00:00",
   "history": {
     "bioguideId": "W000829",
     "birthYear": "1976",
@@ -609,7 +609,7 @@
         "stateName": "Wisconsin"
       }
     ],
-    "updateDate": "2026-12-03T08:35:31Z"
+    "updateDate": "2026-12-05T08:35:29Z"
   },
   "nominate": {
     "dim1": 0.538,

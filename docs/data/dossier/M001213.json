@@ -203,7 +203,7 @@
           "stateName": "Utah"
         }
       ],
-      "updateDate": "2026-12-03T08:35:30Z"
+      "updateDate": "2026-12-05T08:35:29Z"
     },
     "request": {
       "bioguideId": "m001213",
@@ -224,18 +224,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 51.6,
-        "value": 0.2521,
+        "score": 51.7,
+        "value": 0.2541,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 93.6,
-        "value": 0.5492,
+        "score": 93.1,
+        "value": 0.5382,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 55.5,
-        "value": 0.4014,
+        "score": 55.9,
+        "value": 0.4091,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -244,8 +244,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 37.7,
-        "value": 0.0059,
+        "score": 37.9,
+        "value": 0.0064,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -256,24 +256,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 59.3,
+    "financeScore": 59.4,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 6374.45,
+          "amount": 7229.58,
           "label": "Small individual (unitemized)",
-          "share": 0.002381439650868383
+          "share": 0.002604337768254674
         },
         {
-          "amount": 1068096.75,
+          "amount": 1128496.75,
           "label": "Large individual (itemized)",
-          "share": 0.3990317519807442
+          "share": 0.40652246843905904
         },
         {
-          "amount": 1602250.0,
+          "amount": 1640250.0,
           "label": "PAC / other committees",
-          "share": 0.5985868083683874
+          "share": 0.5908731937926862
         },
         {
           "amount": 0.0,
@@ -296,44 +296,43 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 1608084.04,
+        "cashOnHand": 1628156.13,
         "debts": 0.0,
-        "disbursements": 2722159.95,
-        "individualContributions": 1074471.2,
-        "receipts": 2796221.05
+        "disbursements": 2827316.83,
+        "individualContributions": 1135726.33,
+        "receipts": 2921450.02
       }
     },
-    "generated_at": "2026-11-05T06:49:49.721266+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 59.3,
+    "score": 59.4,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-05T06:50:11.474355+00:00"
+    "updated_at": "2026-12-05T12:39:14.489865+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "M001213",
     "breakdown": [
       {
-        "amount": 6374.45,
+        "amount": 7229.58,
         "label": "Small individual (unitemized)",
-        "share": 0.002381439650868383
+        "share": 0.002604337768254674
       },
       {
-        "amount": 1068096.75,
+        "amount": 1128496.75,
         "label": "Large individual (itemized)",
-        "share": 0.3990317519807442
+        "share": 0.40652246843905904
       },
       {
-        "amount": 1602250.0,
+        "amount": 1640250.0,
         "label": "PAC / other committees",
-        "share": 0.5985868083683874
+        "share": 0.5908731937926862
       },
       {
         "amount": 0.0,
@@ -367,18 +366,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 51.6,
-          "value": 0.2521,
+          "score": 51.7,
+          "value": 0.2541,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 93.6,
-          "value": 0.5492,
+          "score": 93.1,
+          "value": 0.5382,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 55.5,
-          "value": 0.4014,
+          "score": 55.9,
+          "value": 0.4091,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -387,8 +386,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 37.7,
-          "value": 0.0059,
+          "score": 37.9,
+          "value": 0.0064,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -399,31 +398,30 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 59.3,
-      "generated_at": "2026-11-05T06:49:49.721266+00:00",
+      "financeScore": 59.4,
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 59.3,
+      "score": 59.4,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-05T06:50:11.474355+00:00"
+      "updated_at": "2026-12-05T12:39:14.489865+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 1608084.04,
+      "cashOnHand": 1628156.13,
       "debts": 0.0,
-      "disbursements": 2722159.95,
-      "individualContributions": 1074471.2,
-      "receipts": 2796221.05
+      "disbursements": 2827316.83,
+      "individualContributions": 1135726.33,
+      "receipts": 2921450.02
     }
   },
-  "generated_at": "2026-12-04T04:48:39.970659+00:00",
+  "generated_at": "2026-12-05T12:37:46.109056+00:00",
   "history": {
     "bioguideId": "M001213",
     "birthYear": "1980",
@@ -587,7 +585,7 @@
         "stateName": "Utah"
       }
     ],
-    "updateDate": "2026-12-03T08:35:30Z"
+    "updateDate": "2026-12-05T08:35:29Z"
   },
   "nominate": {
     "dim1": 0.371,
@@ -602,7 +600,6 @@
   },
   "wiki": {
     "extract": "Blake David Moore is an American politician and former diplomat from the state of Utah. He is the U.S. representative for Utah's 1st congressional district, serving since January 2021.",
-    "generated_at": "2026-09-14T09:15:41.044301+00:00",
     "source": "wikipedia",
     "summary": "Blake David Moore is an American politician and former diplomat from the state of Utah. He is the U.S. representative for Utah's 1st congressional district, serving since January 2021.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Rep._Blake_Moore_official_photo%2C_2022.jpg/330px-Rep._Blake_Moore_official_photo%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
