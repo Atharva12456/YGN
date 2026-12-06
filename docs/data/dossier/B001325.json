@@ -247,13 +247,13 @@
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 96.0,
-        "value": 0.6022,
+        "score": 96.7,
+        "value": 0.7029,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 47.6,
-        "value": 0.2459,
+        "score": 47.2,
+        "value": 0.2385,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -262,36 +262,36 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 61.6,
-        "value": 0.0698,
+        "score": 62.5,
+        "value": 0.0744,
         "weight": 0.3
       },
       "stock_conflict": {
         "measurable": true,
-        "note": "13 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -42 conflict-of-interest deduction.",
+        "note": "14 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -42 conflict-of-interest deduction.",
         "penalty": 42,
-        "ptr_filings": 13
+        "ptr_filings": 14
       }
     },
     "cycle": 2026,
-    "financeScore": 61.4,
+    "financeScore": 61.6,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 8191.1,
+          "amount": 9186.94,
           "label": "Small individual (unitemized)",
-          "share": 0.01715857327880307
+          "share": 0.017745153935241995
         },
         {
-          "amount": 109209.92,
+          "amount": 114302.99,
           "label": "Large individual (itemized)",
-          "share": 0.22877103381624214
+          "share": 0.2207834330918049
         },
         {
-          "amount": 359975.5,
+          "amount": 394225.5,
           "label": "PAC / other committees",
-          "share": 0.7540703929049547
+          "share": 0.7614714129729532
         },
         {
           "amount": 0.0,
@@ -314,14 +314,14 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 201218.0,
+        "cashOnHand": 214981.58,
         "debts": 395000.0,
-        "disbursements": 609645.98,
-        "individualContributions": 117401.02,
-        "receipts": 706778.72
+        "disbursements": 658554.33,
+        "individualContributions": 123489.93,
+        "receipts": 769450.65
       }
     },
-    "generated_at": "2026-11-04T17:16:10.434767+00:00",
+    "generated_at": "2026-12-05T18:01:25.805970+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -329,30 +329,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 19.4,
+    "score": 19.6,
     "source": "fec_live",
     "stockPenalty": 42,
-    "stockPtrCount": 13,
-    "updated_at": "2026-11-04T17:16:17.886745+00:00"
+    "stockPtrCount": 14,
+    "updated_at": "2026-12-05T18:01:48.633152+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "B001325",
     "breakdown": [
       {
-        "amount": 8191.1,
+        "amount": 9186.94,
         "label": "Small individual (unitemized)",
-        "share": 0.01715857327880307
+        "share": 0.017745153935241995
       },
       {
-        "amount": 109209.92,
+        "amount": 114302.99,
         "label": "Large individual (itemized)",
-        "share": 0.22877103381624214
+        "share": 0.2207834330918049
       },
       {
-        "amount": 359975.5,
+        "amount": 394225.5,
         "label": "PAC / other committees",
-        "share": 0.7540703929049547
+        "share": 0.7614714129729532
       },
       {
         "amount": 0.0,
@@ -391,13 +391,13 @@
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 96.0,
-          "value": 0.6022,
+          "score": 96.7,
+          "value": 0.7029,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 47.6,
-          "value": 0.2459,
+          "score": 47.2,
+          "value": 0.2385,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -406,20 +406,20 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 61.6,
-          "value": 0.0698,
+          "score": 62.5,
+          "value": 0.0744,
           "weight": 0.3
         },
         "stock_conflict": {
           "measurable": true,
-          "note": "13 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -42 conflict-of-interest deduction.",
+          "note": "14 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -42 conflict-of-interest deduction.",
           "penalty": 42,
-          "ptr_filings": 13
+          "ptr_filings": 14
         }
       },
       "cycle": 2026,
-      "financeScore": 61.4,
-      "generated_at": "2026-11-04T17:16:10.434767+00:00",
+      "financeScore": 61.6,
+      "generated_at": "2026-12-05T18:01:25.805970+00:00",
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -427,23 +427,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 19.4,
+      "score": 19.6,
       "source": "fec_live",
       "stockPenalty": 42,
-      "stockPtrCount": 13,
-      "updated_at": "2026-11-04T17:16:17.886745+00:00"
+      "stockPtrCount": 14,
+      "updated_at": "2026-12-05T18:01:48.633152+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 201218.0,
+      "cashOnHand": 214981.58,
       "debts": 395000.0,
-      "disbursements": 609645.98,
-      "individualContributions": 117401.02,
-      "receipts": 706778.72
+      "disbursements": 658554.33,
+      "individualContributions": 123489.93,
+      "receipts": 769450.65
     }
   },
-  "generated_at": "2026-12-05T12:37:46.109056+00:00",
+  "generated_at": "2026-12-06T12:37:51.802327+00:00",
   "history": {
     "bioguideId": "B001325",
     "birthYear": "1970",
@@ -580,6 +580,7 @@
   },
   "wiki": {
     "extract": "Sheryl Scott Biggs is an American politician from South Carolina. A Republican, she represents South Carolina's 3rd congressional district in the United States House of Representatives.",
+    "generated_at": "2026-11-04T11:34:28.788118+00:00",
     "source": "wikipedia",
     "summary": "Sheryl Scott Biggs is an American politician from South Carolina. A Republican, she represents South Carolina's 3rd congressional district in the United States House of Representatives.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rep._Sheri_Biggs_official_photo%2C_119th_Congress_%283x4_full_crop%29.jpg/330px-Rep._Sheri_Biggs_official_photo%2C_119th_Congress_%283x4_full_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
