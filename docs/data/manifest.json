@@ -1,258 +1,22 @@
 {
-  "bill_details": 40,
+  "bill_details": 0,
   "congress": 119,
   "current_member": true,
-  "debt_metric": true,
-  "descriptions": 539,
-  "details": 492,
-  "dossiers": 492,
-  "errors": [
-    {
-      "bioguideId": "B001326",
-      "error": "Congress.gov request failed for /member/B001326.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001223",
-      "error": "Congress.gov request failed for /member/S001223.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001205",
-      "error": "Congress.gov request failed for /member/S001205.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "B001306",
-      "error": "Congress.gov request failed for /member/B001306.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "A000375",
-      "error": "Congress.gov request failed for /member/A000375.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "T000463",
-      "error": "Congress.gov request failed for /member/T000463.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "W000795",
-      "error": "Congress.gov request failed for /member/W000795.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "G000604",
-      "error": "Congress.gov request failed for /member/G000604.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "G000602",
-      "error": "Congress.gov request failed for /member/G000602.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "J000307",
-      "error": "Congress.gov request failed for /member/J000307.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "I000058",
-      "error": "Congress.gov request failed for /member/I000058.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "F000477",
-      "error": "Congress.gov request failed for /member/F000477.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "L000273",
-      "error": "Congress.gov request failed for /member/L000273.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "M001210",
-      "error": "Congress.gov request failed for /member/M001210.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "G000592",
-      "error": "Congress.gov request failed for /member/G000592.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "P000614",
-      "error": "Congress.gov request failed for /member/P000614.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "G000591",
-      "error": "Congress.gov request failed for /member/G000591.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001212",
-      "error": "Congress.gov request failed for /member/S001212.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "G000583",
-      "error": "Congress.gov request failed for /member/G000583.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "R000606",
-      "error": "Congress.gov request failed for /member/R000606.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001195",
-      "error": "Congress.gov request failed for /member/S001195.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "A000369",
-      "error": "Congress.gov request failed for /member/A000369.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "H001058",
-      "error": "Congress.gov request failed for /member/H001058.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "H001052",
-      "error": "Congress.gov request failed for /member/H001052.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "T000468",
-      "error": "Congress.gov request failed for /member/T000468.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "P000597",
-      "error": "Congress.gov request failed for /member/P000597.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "P000034",
-      "error": "Congress.gov request failed for /member/P000034.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "M001137",
-      "error": "Congress.gov request failed for /member/M001137.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "T000193",
-      "error": "Congress.gov request failed for /member/T000193.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S000522",
-      "error": "Congress.gov request failed for /member/S000522.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "N000015",
-      "error": "Congress.gov request failed for /member/N000015.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "H000874",
-      "error": "Congress.gov request failed for /member/H000874.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "B001328",
-      "error": "Congress.gov request failed for /member/B001328.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "M001238",
-      "error": "Congress.gov request failed for /member/M001238.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "M001216",
-      "error": "Congress.gov request failed for /member/M001216.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "L000597",
-      "error": "Congress.gov request failed for /member/L000597.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "J000309",
-      "error": "Congress.gov request failed for /member/J000309.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001176",
-      "error": "Congress.gov request failed for /member/S001176.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "T000472",
-      "error": "Congress.gov request failed for /member/T000472.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "R000599",
-      "error": "Congress.gov request failed for /member/R000599.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "B001285",
-      "error": "Congress.gov request failed for /member/B001285.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "V000129",
-      "error": "Congress.gov request failed for /member/V000129.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "H001068",
-      "error": "Congress.gov request failed for /member/H001068.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001181",
-      "error": "Congress.gov request failed for /member/S001181.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "R000605",
-      "error": "Congress.gov request failed for /member/R000605.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001194",
-      "error": "Congress.gov request failed for /member/S001194.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "M001111",
-      "error": "Congress.gov request failed for /member/M001111.",
-      "stage": "detail"
-    }
-  ],
+  "debt_metric": false,
+  "descriptions": 0,
+  "details": 0,
+  "dossiers": 0,
+  "errors": [],
   "ethics": 539,
   "ethics_fallback": 48,
-  "ethics_sweep_cursor": "M001194",
-  "fallback_descriptions": 3,
+  "ethics_sweep_cursor": "B001328",
+  "fallback_descriptions": 0,
   "fec_scored_this_run": 10,
-  "generated_at": "2026-12-07T14:13:33.135048+00:00",
+  "generated_at": "2026-12-07T22:54:26.404070+00:00",
   "member_score_index": true,
   "members": 539,
-  "nominate": 534,
-  "recent_bills": true,
+  "nominate": 0,
+  "recent_bills": false,
   "roster_summary": {
     "by_chamber": {
       "House": 438,
@@ -289,6 +53,6 @@
       }
     }
   },
-  "wiki": 536,
-  "wiki_reused": 128
+  "wiki": 0,
+  "wiki_reused": 0
 }
