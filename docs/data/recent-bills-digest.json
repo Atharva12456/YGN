@@ -789,7 +789,7 @@
       "apiUrl": "https://api.congress.gov/v3/bill/113/s/45?format=json",
       "committees": [],
       "congress": 113,
-      "cosponsorCount": 0,
+      "cosponsorCount": 5,
       "description": {
         "source": "Congress.gov bill summary",
         "text": "West Coast Ocean Protection Act of 2013 - Amends the Outer Continental Shelf Lands Act to prohibit the Secretary of the Interior from issuing a lease for the exploration, development, or production of oil or natural gas in any area of the outer Continental Shelf off the coast of California, Oregon, or Washington.",
@@ -813,17 +813,34 @@
       },
       "members": [
         {
-          "name": "Sponsor and cosponsor names load from Congress.gov when available",
-          "role": "Live detail"
+          "bioguideId": "B000711",
+          "district": null,
+          "isOriginalCosponsor": null,
+          "name": "Sen. Boxer, Barbara [D-CA]",
+          "party": "D",
+          "role": "Sponsor",
+          "sponsorshipDate": null,
+          "state": "CA"
         }
       ],
       "number": "45",
       "originChamber": "Senate",
-      "policyArea": null,
-      "sponsors": [],
+      "policyArea": "Energy",
+      "sponsors": [
+        {
+          "bioguideId": "B000711",
+          "district": null,
+          "isOriginalCosponsor": null,
+          "name": "Sen. Boxer, Barbara [D-CA]",
+          "party": "D",
+          "role": "Sponsor",
+          "sponsorshipDate": null,
+          "state": "CA"
+        }
+      ],
       "title": "West Coast Ocean Protection Act of 2013",
       "type": "S",
-      "updatedAt": "2026-09-08",
+      "updatedAt": "2026-09-08T18:09:59Z",
       "url": "https://www.congress.gov/bill/113th-congress/senate-bill/45"
     },
     {
@@ -890,7 +907,7 @@
       "apiUrl": "https://api.congress.gov/v3/bill/112/s/2268?format=json",
       "committees": [],
       "congress": 112,
-      "cosponsorCount": 0,
+      "cosponsorCount": 2,
       "description": {
         "source": "Congress.gov bill summary",
         "text": "American Parks American Products Act - Instructs the Secretary of the Interior or the Archivist of the United States to ensure that the items offered for sale in gift shops or visitor centers in units of the National Park System or of the National Archives and Records Administration, respectively, are U.S.- produced.",
@@ -914,17 +931,34 @@
       },
       "members": [
         {
-          "name": "Sponsor and cosponsor names load from Congress.gov when available",
-          "role": "Live detail"
+          "bioguideId": "G000555",
+          "district": null,
+          "isOriginalCosponsor": null,
+          "name": "Sen. Gillibrand, Kirsten E. [D-NY]",
+          "party": "D",
+          "role": "Sponsor",
+          "sponsorshipDate": null,
+          "state": "NY"
         }
       ],
       "number": "2268",
       "originChamber": "Senate",
-      "policyArea": null,
-      "sponsors": [],
+      "policyArea": "Government Operations and Politics",
+      "sponsors": [
+        {
+          "bioguideId": "G000555",
+          "district": null,
+          "isOriginalCosponsor": null,
+          "name": "Sen. Gillibrand, Kirsten E. [D-NY]",
+          "party": "D",
+          "role": "Sponsor",
+          "sponsorshipDate": null,
+          "state": "NY"
+        }
+      ],
       "title": "American Parks American Products Act",
       "type": "S",
-      "updatedAt": "2026-09-08",
+      "updatedAt": "2026-09-08T18:09:59Z",
       "url": "https://www.congress.gov/bill/112th-congress/senate-bill/2268"
     },
     {
@@ -932,11 +966,11 @@
       "apiUrl": "https://api.congress.gov/v3/bill/112/s/2248?format=json",
       "committees": [],
       "congress": 112,
-      "cosponsorCount": 0,
+      "cosponsorCount": 9,
       "description": {
-        "source": "Congress.gov bill detail",
-        "text": "Fracturing Regulations are Effective in State Hands Act",
-        "updated_at": "2026-09-08"
+        "source": "Congress.gov bill summary",
+        "text": "Fracturing Regulations are Effective in State Hands Act - Grants any state sole authority to promulgate or enforce any regulation, guidance, or permit requirement with regard to the underground injection of fluids or propping agents pursuant to the hydraulic fracturing process, or any component of such process, relating to oil, gas, or geothermal production activities on or under land within the boundaries of that state. Makes the underground injection of fluids or propping agents pursuant to such process, or any components of such process, relating to oil, gas, or geothermal production activities on federal land subject to the law of the state in which that land is located.",
+        "updated_at": "2012-04-12T20:05:25Z"
       },
       "detailPath": "112/s/2248",
       "identifier": "S 2248",
@@ -956,17 +990,34 @@
       },
       "members": [
         {
-          "name": "Sponsor and cosponsor names load from Congress.gov when available",
-          "role": "Live detail"
+          "bioguideId": "I000024",
+          "district": null,
+          "isOriginalCosponsor": null,
+          "name": "Sen. Inhofe, James M. [R-OK]",
+          "party": "R",
+          "role": "Sponsor",
+          "sponsorshipDate": null,
+          "state": "OK"
         }
       ],
       "number": "2248",
       "originChamber": "Senate",
-      "policyArea": null,
-      "sponsors": [],
+      "policyArea": "Energy",
+      "sponsors": [
+        {
+          "bioguideId": "I000024",
+          "district": null,
+          "isOriginalCosponsor": null,
+          "name": "Sen. Inhofe, James M. [R-OK]",
+          "party": "R",
+          "role": "Sponsor",
+          "sponsorshipDate": null,
+          "state": "OK"
+        }
+      ],
       "title": "Fracturing Regulations are Effective in State Hands Act",
       "type": "S",
-      "updatedAt": "2026-09-08",
+      "updatedAt": "2026-09-08T18:09:59Z",
       "url": "https://www.congress.gov/bill/112th-congress/senate-bill/2248"
     },
     {
@@ -976,9 +1027,9 @@
       "congress": 112,
       "cosponsorCount": 1,
       "description": {
-        "source": "Congress.gov bill detail",
-        "text": "Scofield Land Transfer Act",
-        "updated_at": "2026-09-08T18:09:59Z"
+        "source": "Congress.gov bill summary",
+        "text": "Scofield Land Transfer Act - Directs the Secretary of the Interior to: (1) complete a full physical and title survey of specified federal land concerning the Scofield Dam and Reservoir in Carbon County, Utah, and any other related land in and around Scofield Reservoir Basin; and (2) attempt to notify each person or entity claiming title to, or an interest in, such land (claimant) of the claimant's trespass or encroachment on federal land, including the existence of any trespassing or encroaching structures. Authorizes the Secretary, in order to resolve trespass and encroachment issues and upon a claimant's request, to convey either a fee interest or a life estate to a claimant. Subjects any conveyance to: (1) a claimant paying fair market value for the claimed land, (2) the United States retaining a flood easement over the entire portion of the federal land conveyed, and (3) specified deed restrictions. Establishes the Scofield Reservoir Fund to provide enhanced recreation opportunities at the Scofield Reservoir. Deposits into the Fund any amounts paid by claimants pursuant to this Act.",
+        "updated_at": "2012-02-27T17:34:03Z"
       },
       "detailPath": "112/s/2056",
       "identifier": "S 2056",
@@ -1035,9 +1086,9 @@
       "congress": 112,
       "cosponsorCount": 0,
       "description": {
-        "source": "Congress.gov bill detail",
-        "text": "America's Agricultural Heritage Partnership Reauthorization Act",
-        "updated_at": "2026-09-08T18:09:59Z"
+        "source": "Congress.gov bill summary",
+        "text": "America's Agricultural Heritage Partnership Reauthorization Act - Amends the Omnibus Parks and Public Lands Management Act of 1996 to extend the Secretary of Agriculture's (USDA) authority to make grants or provide assistance to the America's Agricultural Heritage Partnership (Iowa).",
+        "updated_at": "2012-03-29T21:36:26Z"
       },
       "detailPath": "112/s/2133",
       "identifier": "S 2133",
@@ -1094,9 +1145,9 @@
       "congress": 112,
       "cosponsorCount": 1,
       "description": {
-        "source": "Congress.gov bill detail",
-        "text": "Northern Cheyenne Land Consolidation Act",
-        "updated_at": "2026-09-08T18:09:59Z"
+        "source": "Congress.gov bill summary",
+        "text": "Northern Cheyenne Land Consolidation Act - Directs the Secretary of the Interior, if Great Northern Properties conveys to the Northern Cheyenne Indian Tribe all its mineral interests underlying specified tracts of land in Montana within the Tribe's reservation (the Cheyenne tracts), to convey to Great Northern Properties all interest of the United States to the coal underlying specified federal tracts in Montana outside the Tribe's reservation. Requires the Secretary to terminate any existing federal lease to Signal Peak Energy for the coal underlying the Bull Mountains portion of those federal tracts. Conditions these conveyances on: (1) Great Northern Properties and the Tribe agreeing on a revenue sharing formula for all coal produced from the federal tracts, and (2) Great Northern Properties and Signal Peak Energy agreeing on a lease for the coal underlying the Bull Mountains portion of the federal tracts. Requires the Northern Cheyenne Tribe to waive each legal claim relating to the failure of the United States to acquire in trust for the Tribe the private mineral interests underlying the Cheyenne tracts as part of the Tribe's reservation. Prohibits the strip mining of the coal under the Bull Mountains portion of the federal tracts on the completion of this Act's mineral conveyances. Require Signal Peak Energy, as a condition of the conveyances, to report on the effects of subsidence in the Bull Mountains portion of the federal tracts.",
+        "updated_at": "2012-03-13T18:41:44Z"
       },
       "detailPath": "112/s/2110",
       "identifier": "S 2110",
@@ -1741,7 +1792,7 @@
       "apiUrl": "https://api.congress.gov/v3/bill/110/s/315?format=json",
       "committees": [],
       "congress": 110,
-      "cosponsorCount": 0,
+      "cosponsorCount": 8,
       "description": {
         "source": "Congress.gov bill summary",
         "text": "Minority Serving Institution Digital and Wireless Technology Opportunity Act - Establishes within the National Science Foundation (NSF) an Office of Minority Serving Institution Digital and Wireless Technology to: (1) award grants, contracts, or cooperative agreements (assistance) to eligible institutions to provide educational instruction in digital and wireless network technologies; and (2) strengthen the national digital and wireless infrastructure by increasing national investment in telecommunications and technology infrastructure at eligible institutions. Requires the NSF Director to establish an advisory council on the best approaches for involving eligible institutions in supported activities and for reviewing and evaluating submitted proposals. Requires the council to include members from minority serving institutions. Makes the following institutions eligible for such assistance: (1) a historically Black college or university; (2) a Hispanic-, Alaska Native-, or Native Hawaiian-serving institution; (3) a tribally controlled college or university; or (4) an institution determined to have enrolled a substantial number of minority, low-income students who received assistance under the Higher Education Act of 1965. Provides a matching funds requirement.",
@@ -1765,17 +1816,34 @@
       },
       "members": [
         {
-          "name": "Sponsor and cosponsor names load from Congress.gov when available",
-          "role": "Live detail"
+          "bioguideId": "W000154",
+          "district": null,
+          "isOriginalCosponsor": null,
+          "name": "Sen. Warner, John [R-VA]",
+          "party": "R",
+          "role": "Sponsor",
+          "sponsorshipDate": null,
+          "state": "VA"
         }
       ],
       "number": "315",
       "originChamber": "Senate",
-      "policyArea": null,
-      "sponsors": [],
+      "policyArea": "Science, Technology, Communications",
+      "sponsors": [
+        {
+          "bioguideId": "W000154",
+          "district": null,
+          "isOriginalCosponsor": null,
+          "name": "Sen. Warner, John [R-VA]",
+          "party": "R",
+          "role": "Sponsor",
+          "sponsorshipDate": null,
+          "state": "VA"
+        }
+      ],
       "title": "Minority Serving Institution Digital and Wireless Technology Opportunity Act",
       "type": "S",
-      "updatedAt": "2026-09-08",
+      "updatedAt": "2026-09-08T18:03:40Z",
       "url": "https://www.congress.gov/bill/110th-congress/senate-bill/315"
     },
     {
@@ -2311,7 +2379,7 @@
     }
   ],
   "cache_ttl_seconds": 900,
-  "generated_at": "2026-12-06T12:39:26.970662+00:00",
+  "generated_at": "2026-12-07T14:14:02.554678+00:00",
   "impact_status": "cached",
   "source": "congress_api"
 }
