@@ -2,90 +2,20 @@
   "bill_details": 0,
   "congress": 119,
   "current_member": true,
-  "debt_metric": true,
-  "descriptions": 539,
-  "details": 526,
-  "dossiers": 526,
-  "errors": [
-    {
-      "error": "Congress.gov request failed for /bill.",
-      "stage": "recent-bills"
-    },
-    {
-      "bioguideId": "L000491",
-      "error": "Congress.gov request failed for /member/L000491.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "M001234",
-      "error": "Congress.gov request failed for /member/M001234.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "T000481",
-      "error": "Congress.gov request failed for /member/T000481.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001215",
-      "error": "Congress.gov request failed for /member/S001215.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "T000482",
-      "error": "Congress.gov request failed for /member/T000482.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "W000812",
-      "error": "Congress.gov request failed for /member/W000812.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "H001058",
-      "error": "Congress.gov request failed for /member/H001058.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001229",
-      "error": "Congress.gov request failed for /member/S001229.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "M001238",
-      "error": "Congress.gov request failed for /member/M001238.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "M001233",
-      "error": "Congress.gov request failed for /member/M001233.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "J000311",
-      "error": "Congress.gov request failed for /member/J000311.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "S001225",
-      "error": "Congress.gov request failed for /member/S001225.",
-      "stage": "detail"
-    },
-    {
-      "bioguideId": "G000586",
-      "error": "Congress.gov request failed for /member/G000586.",
-      "stage": "detail"
-    }
-  ],
+  "debt_metric": false,
+  "descriptions": 0,
+  "details": 0,
+  "dossiers": 0,
+  "errors": [],
   "ethics": 539,
   "ethics_fallback": 48,
-  "ethics_sweep_cursor": "J000299",
-  "fallback_descriptions": 3,
+  "ethics_sweep_cursor": "B000490",
+  "fallback_descriptions": 0,
   "fec_scored_this_run": 10,
-  "generated_at": "2026-12-08T14:54:36.941409+00:00",
+  "generated_at": "2026-12-08T23:34:45.488147+00:00",
   "member_score_index": true,
   "members": 539,
-  "nominate": 534,
+  "nominate": 0,
   "recent_bills": false,
   "roster_summary": {
     "by_chamber": {
@@ -123,6 +53,6 @@
       }
     }
   },
-  "wiki": 536,
-  "wiki_reused": 129
+  "wiki": 0,
+  "wiki_reused": 0
 }
