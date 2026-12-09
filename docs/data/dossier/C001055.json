@@ -92,7 +92,7 @@
       "birthYear": "1952",
       "chamber": "House of Representatives",
       "cosponsoredLegislation": {
-        "count": 3177,
+        "count": 3178,
         "url": "https://api.congress.gov/v3/member/C001055/cosponsored-legislation"
       },
       "currentMember": true,
@@ -231,18 +231,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 74.9,
-        "value": 0.5263,
+        "score": 64.7,
+        "value": 0.4201,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 83.8,
-        "value": 0.3381,
+        "score": 82.2,
+        "value": 0.3044,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 66.7,
-        "value": 0.5227,
+        "score": 67.2,
+        "value": 0.5264,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -251,36 +251,36 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 48.4,
-        "value": 0.0291,
+        "score": 48.3,
+        "value": 0.0288,
         "weight": 0.3
       },
       "stock_conflict": {
         "measurable": true,
-        "note": "5 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -22 conflict-of-interest deduction.",
-        "penalty": 22,
-        "ptr_filings": 5
+        "note": "6 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -32 conflict-of-interest deduction.",
+        "penalty": 32,
+        "ptr_filings": 6
       }
     },
     "cycle": 2026,
-    "financeScore": 69.0,
+    "financeScore": 66.9,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 20349.87,
+          "amount": 20937.81,
           "label": "Small individual (unitemized)",
-          "share": 0.015197717026932654
+          "share": 0.015171212541943209
         },
         {
-          "amount": 679561.06,
+          "amount": 705566.06,
           "label": "Large individual (itemized)",
-          "share": 0.5075106962551802
+          "share": 0.511242229184497
         },
         {
-          "amount": 639097.42,
+          "amount": 653597.42,
           "label": "PAC / other committees",
-          "share": 0.4772915867178872
+          "share": 0.4735865582735598
         },
         {
           "amount": 0.0,
@@ -303,14 +303,14 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 449674.45,
+        "cashOnHand": 403873.52,
         "debts": 0.0,
-        "disbursements": 1205991.98,
-        "individualContributions": 699910.93,
-        "receipts": 1339008.35
+        "disbursements": 1292885.85,
+        "individualContributions": 726503.87,
+        "receipts": 1380101.29
       }
     },
-    "generated_at": "2026-11-06T06:50:31.322422+00:00",
+    "generated_at": "2026-12-09T11:26:52.001067+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -318,30 +318,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 47.0,
+    "score": 34.9,
     "source": "fec_live",
-    "stockPenalty": 22,
-    "stockPtrCount": 5,
-    "updated_at": "2026-11-06T06:50:44.898385+00:00"
+    "stockPenalty": 32,
+    "stockPtrCount": 6,
+    "updated_at": "2026-12-09T11:26:54.395022+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "C001055",
     "breakdown": [
       {
-        "amount": 20349.87,
+        "amount": 20937.81,
         "label": "Small individual (unitemized)",
-        "share": 0.015197717026932654
+        "share": 0.015171212541943209
       },
       {
-        "amount": 679561.06,
+        "amount": 705566.06,
         "label": "Large individual (itemized)",
-        "share": 0.5075106962551802
+        "share": 0.511242229184497
       },
       {
-        "amount": 639097.42,
+        "amount": 653597.42,
         "label": "PAC / other committees",
-        "share": 0.4772915867178872
+        "share": 0.4735865582735598
       },
       {
         "amount": 0.0,
@@ -375,18 +375,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 74.9,
-          "value": 0.5263,
+          "score": 64.7,
+          "value": 0.4201,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 83.8,
-          "value": 0.3381,
+          "score": 82.2,
+          "value": 0.3044,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 66.7,
-          "value": 0.5227,
+          "score": 67.2,
+          "value": 0.5264,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -395,20 +395,20 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 48.4,
-          "value": 0.0291,
+          "score": 48.3,
+          "value": 0.0288,
           "weight": 0.3
         },
         "stock_conflict": {
           "measurable": true,
-          "note": "5 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -22 conflict-of-interest deduction.",
-          "penalty": 22,
-          "ptr_filings": 5
+          "note": "6 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -32 conflict-of-interest deduction.",
+          "penalty": 32,
+          "ptr_filings": 6
         }
       },
       "cycle": 2026,
-      "financeScore": 69.0,
-      "generated_at": "2026-11-06T06:50:31.322422+00:00",
+      "financeScore": 66.9,
+      "generated_at": "2026-12-09T11:26:52.001067+00:00",
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -416,23 +416,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 47.0,
+      "score": 34.9,
       "source": "fec_live",
-      "stockPenalty": 22,
-      "stockPtrCount": 5,
-      "updated_at": "2026-11-06T06:50:44.898385+00:00"
+      "stockPenalty": 32,
+      "stockPtrCount": 6,
+      "updated_at": "2026-12-09T11:26:54.395022+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 449674.45,
+      "cashOnHand": 403873.52,
       "debts": 0.0,
-      "disbursements": 1205991.98,
-      "individualContributions": 699910.93,
-      "receipts": 1339008.35
+      "disbursements": 1292885.85,
+      "individualContributions": 726503.87,
+      "receipts": 1380101.29
     }
   },
-  "generated_at": "2026-12-05T12:37:46.109056+00:00",
+  "generated_at": "2026-12-09T17:21:55.627604+00:00",
   "history": {
     "bioguideId": "C001055",
     "birthYear": "1952",
@@ -541,7 +541,7 @@
     "birthYear": "1952",
     "chamber": "House of Representatives",
     "cosponsoredLegislation": {
-      "count": 3177,
+      "count": 3178,
       "url": "https://api.congress.gov/v3/member/C001055/cosponsored-legislation"
     },
     "currentMember": true,
@@ -674,6 +674,7 @@
   },
   "wiki": {
     "extract": "Edward Espenett Case is an American lawyer and politician. A member of the Democratic Party, he has served as the U.S. representative for Hawaii's 1st congressional district since 2019, which covers the urban core of Honolulu.",
+    "generated_at": "2026-09-09T08:23:14.771066+00:00",
     "source": "wikipedia",
     "summary": "Edward Espenett Case is an American lawyer and politician. A member of the Democratic Party, he has served as the U.S. representative for Hawaii's 1st congressional district since 2019, which covers the urban core of Honolulu.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ed_Case%2C_official_portrait%2C_119th_Congress.jpg/330px-Ed_Case%2C_official_portrait%2C_119th_Congress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",

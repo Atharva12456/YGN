@@ -1,0 +1,56 @@
+{
+  "ai_enabled": false,
+  "ai_mode": "cache_refresh_only",
+  "bill": {
+    "aiPending": true,
+    "committees": [],
+    "congress": 117,
+    "cosponsorCount": 1,
+    "cosponsors": [
+      {
+        "bioguideId": "B001243",
+        "district": null,
+        "isOriginalCosponsor": true,
+        "name": "Sen. Blackburn, Marsha [R-TN]",
+        "party": "R",
+        "role": "Cosponsor",
+        "sponsorshipDate": "2022-12-01",
+        "state": "TN"
+      }
+    ],
+    "description": {
+      "source": "Congress.gov bill summary",
+      "text": "This resolution recognizes the 50th anniversary of the Consumer Product Safety Commission.",
+      "updated_at": "2022-12-06T19:17:49Z"
+    },
+    "detailPath": "117/sres/855",
+    "identifier": "SRES 855",
+    "introducedDate": "2022-12-01",
+    "latestAction": {
+      "date": "2022-12-01",
+      "text": "Referred to the Committee on Commerce, Science, and Transportation. (text: CR S6942-6943)"
+    },
+    "number": "855",
+    "originChamber": "Senate",
+    "policyArea": "Commerce",
+    "sponsors": [
+      {
+        "bioguideId": "B001277",
+        "district": null,
+        "isOriginalCosponsor": null,
+        "name": "Sen. Blumenthal, Richard [D-CT]",
+        "party": "D",
+        "role": "Sponsor",
+        "sponsorshipDate": null,
+        "state": "CT"
+      }
+    ],
+    "title": "A resolution recognizing the 50th anniversary of the Consumer Product Safety Commission.",
+    "type": "SRES",
+    "updatedAt": "2026-09-08T18:03:40Z",
+    "url": "https://www.congress.gov/bill/117th-congress/senate-resolution/855",
+    "votes": []
+  },
+  "generated_at": "2026-12-09T17:22:03.065581+00:00",
+  "source": "congress_api"
+}

@@ -247,18 +247,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 60.7,
-        "value": 0.3776,
+        "score": 64.6,
+        "value": 0.4185,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 94.6,
-        "value": 0.5701,
+        "score": 95.5,
+        "value": 0.5896,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 53.8,
-        "value": 0.3678,
+        "score": 54.2,
+        "value": 0.3763,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -267,8 +267,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 80.9,
-        "value": 0.1742,
+        "score": 79.7,
+        "value": 0.1675,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -279,24 +279,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 73.7,
+    "financeScore": 74.3,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 58900.47,
+          "amount": 61174.33,
           "label": "Small individual (unitemized)",
-          "share": 0.0640587028833919
+          "share": 0.06303315699895745
         },
         {
-          "amount": 279256.0,
+          "amount": 304016.0,
           "label": "Large individual (itemized)",
-          "share": 0.30371195904556425
+          "share": 0.313253749705065
         },
         {
-          "amount": 581320.0,
+          "amount": 605320.0,
           "label": "PAC / other committees",
-          "share": 0.6322293380710439
+          "share": 0.6237130932959776
         },
         {
           "amount": 0.0,
@@ -319,44 +319,43 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 244896.64,
-        "debts": 9.92,
-        "disbursements": 981342.53,
-        "individualContributions": 338156.47,
-        "receipts": 922924.14
+        "cashOnHand": 247926.34,
+        "debts": 0.0,
+        "disbursements": 1029346.69,
+        "individualContributions": 365190.33,
+        "receipts": 973958.0
       }
     },
-    "generated_at": "2026-11-06T11:30:12.578538+00:00",
     "grade": "C",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 73.7,
+    "score": 74.3,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-06T11:37:40.208089+00:00"
+    "updated_at": "2026-12-09T17:28:43.129680+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "T000474",
     "breakdown": [
       {
-        "amount": 58900.47,
+        "amount": 61174.33,
         "label": "Small individual (unitemized)",
-        "share": 0.0640587028833919
+        "share": 0.06303315699895745
       },
       {
-        "amount": 279256.0,
+        "amount": 304016.0,
         "label": "Large individual (itemized)",
-        "share": 0.30371195904556425
+        "share": 0.313253749705065
       },
       {
-        "amount": 581320.0,
+        "amount": 605320.0,
         "label": "PAC / other committees",
-        "share": 0.6322293380710439
+        "share": 0.6237130932959776
       },
       {
         "amount": 0.0,
@@ -390,18 +389,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 60.7,
-          "value": 0.3776,
+          "score": 64.6,
+          "value": 0.4185,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 94.6,
-          "value": 0.5701,
+          "score": 95.5,
+          "value": 0.5896,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 53.8,
-          "value": 0.3678,
+          "score": 54.2,
+          "value": 0.3763,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -410,8 +409,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 80.9,
-          "value": 0.1742,
+          "score": 79.7,
+          "value": 0.1675,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -422,31 +421,30 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 73.7,
-      "generated_at": "2026-11-06T11:30:12.578538+00:00",
+      "financeScore": 74.3,
       "grade": "C",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 73.7,
+      "score": 74.3,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-06T11:37:40.208089+00:00"
+      "updated_at": "2026-12-09T17:28:43.129680+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 244896.64,
-      "debts": 9.92,
-      "disbursements": 981342.53,
-      "individualContributions": 338156.47,
-      "receipts": 922924.14
+      "cashOnHand": 247926.34,
+      "debts": 0.0,
+      "disbursements": 1029346.69,
+      "individualContributions": 365190.33,
+      "receipts": 973958.0
     }
   },
-  "generated_at": "2026-12-06T12:37:51.802327+00:00",
+  "generated_at": "2026-12-09T17:21:55.627604+00:00",
   "history": {
     "bioguideId": "T000474",
     "birthYear": "1965",
@@ -672,6 +670,7 @@
   },
   "wiki": {
     "extract": "Norma Judith Torres is an American politician. She is a member of the United States House of Representatives for California's 35th congressional district.",
+    "generated_at": "2026-09-14T09:15:41.044301+00:00",
     "source": "wikipedia",
     "summary": "Norma Judith Torres is an American politician. She is a member of the United States House of Representatives for California's 35th congressional district.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Norma_Torres_118th_congress.jpeg/330px-Norma_Torres_118th_congress.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
