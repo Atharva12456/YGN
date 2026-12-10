@@ -285,28 +285,28 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 74.1,
-        "value": 0.5176,
+        "score": 61.2,
+        "value": 0.3835,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 88.7,
-        "value": 0.443,
+        "score": 91.2,
+        "value": 0.4978,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 62.6,
-        "value": 0.4887,
+        "score": 62.5,
+        "value": 0.4877,
         "weight": 0.25
       },
       "self_party_independence": {
-        "score": 45.2,
-        "value": 0.3091,
+        "score": 43.8,
+        "value": 0.2689,
         "weight": 0.15
       },
       "small_donor": {
         "score": 50.8,
-        "value": 0.0343,
+        "value": 0.0344,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -317,24 +317,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 61.4,
+    "financeScore": 58.8,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 39113.64,
+          "amount": 40974.19,
           "label": "Small individual (unitemized)",
-          "share": 0.016522337422403777
+          "share": 0.016580844179736504
         },
         {
-          "amount": 1102702.41,
+          "amount": 1149192.41,
           "label": "Large individual (itemized)",
-          "share": 0.46580224429426237
+          "share": 0.46503860802973446
         },
         {
-          "amount": 1210402.75,
+          "amount": 1265909.75,
           "label": "PAC / other committees",
-          "share": 0.5112968941910148
+          "share": 0.5122700975994692
         },
         {
           "amount": 0.0,
@@ -342,7 +342,7 @@
           "share": 0.0
         },
         {
-          "amount": 5415100.0,
+          "amount": 6915100.0,
           "label": "Self-funding & candidate loans",
           "share": 1.0
         }
@@ -357,14 +357,14 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 1995780.29,
-        "debts": 5400000.0,
-        "disbursements": 6148707.31,
-        "individualContributions": 1141816.05,
-        "receipts": 7837818.8
+        "cashOnHand": 482894.07,
+        "debts": 6900000.0,
+        "disbursements": 9281641.95,
+        "individualContributions": 1190166.6,
+        "receipts": 9457867.22
       }
     },
-    "generated_at": "2026-11-06T16:46:30.411211+00:00",
+    "generated_at": "2026-12-10T03:05:24.612866+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -372,30 +372,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 51.4,
+    "score": 48.8,
     "source": "fec_live",
     "stockPenalty": 10,
     "stockPtrCount": 1,
-    "updated_at": "2026-11-06T16:46:33.251670+00:00"
+    "updated_at": "2026-12-10T03:05:46.534872+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "M001163",
     "breakdown": [
       {
-        "amount": 39113.64,
+        "amount": 40974.19,
         "label": "Small individual (unitemized)",
-        "share": 0.016522337422403777
+        "share": 0.016580844179736504
       },
       {
-        "amount": 1102702.41,
+        "amount": 1149192.41,
         "label": "Large individual (itemized)",
-        "share": 0.46580224429426237
+        "share": 0.46503860802973446
       },
       {
-        "amount": 1210402.75,
+        "amount": 1265909.75,
         "label": "PAC / other committees",
-        "share": 0.5112968941910148
+        "share": 0.5122700975994692
       },
       {
         "amount": 0.0,
@@ -403,7 +403,7 @@
         "share": 0.0
       },
       {
-        "amount": 5415100.0,
+        "amount": 6915100.0,
         "label": "Self-funding & candidate loans",
         "share": 1.0
       }
@@ -429,28 +429,28 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 74.1,
-          "value": 0.5176,
+          "score": 61.2,
+          "value": 0.3835,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 88.7,
-          "value": 0.443,
+          "score": 91.2,
+          "value": 0.4978,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 62.6,
-          "value": 0.4887,
+          "score": 62.5,
+          "value": 0.4877,
           "weight": 0.25
         },
         "self_party_independence": {
-          "score": 45.2,
-          "value": 0.3091,
+          "score": 43.8,
+          "value": 0.2689,
           "weight": 0.15
         },
         "small_donor": {
           "score": 50.8,
-          "value": 0.0343,
+          "value": 0.0344,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -461,8 +461,8 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 61.4,
-      "generated_at": "2026-11-06T16:46:30.411211+00:00",
+      "financeScore": 58.8,
+      "generated_at": "2026-12-10T03:05:24.612866+00:00",
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -470,23 +470,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 51.4,
+      "score": 48.8,
       "source": "fec_live",
       "stockPenalty": 10,
       "stockPtrCount": 1,
-      "updated_at": "2026-11-06T16:46:33.251670+00:00"
+      "updated_at": "2026-12-10T03:05:46.534872+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 1995780.29,
-      "debts": 5400000.0,
-      "disbursements": 6148707.31,
-      "individualContributions": 1141816.05,
-      "receipts": 7837818.8
+      "cashOnHand": 482894.07,
+      "debts": 6900000.0,
+      "disbursements": 9281641.95,
+      "individualContributions": 1190166.6,
+      "receipts": 9457867.22
     }
   },
-  "generated_at": "2026-12-09T17:21:55.627604+00:00",
+  "generated_at": "2026-12-10T18:55:55.870770+00:00",
   "history": {
     "bioguideId": "M001163",
     "birthYear": "1944",
@@ -817,7 +817,6 @@
   },
   "wiki": {
     "extract": "Doris Kazue Matsui is an American politician who has served as a member of the United States House of Representatives from California's 7th congressional district since 2005. She succeeded her husband, Bob Matsui.",
-    "generated_at": "2026-09-13T08:32:40.192022+00:00",
     "source": "wikipedia",
     "summary": "Doris Kazue Matsui is an American politician who has served as a member of the United States House of Representatives from California's 7th congressional district since 2005. She succeeded her husband, Bob Matsui.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Doris_Matsui_portrait_%28118th_Congress%29.jpg/330px-Doris_Matsui_portrait_%28118th_Congress%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
