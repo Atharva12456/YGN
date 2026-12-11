@@ -193,7 +193,7 @@
         }
       ],
       "sponsoredLegislation": {
-        "count": 66,
+        "count": 67,
         "url": "https://api.congress.gov/v3/member/C001126/sponsored-legislation"
       },
       "state": "Ohio",
@@ -249,18 +249,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 44.7,
-        "value": 0.1482,
+        "score": 38.8,
+        "value": 0.0573,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 89.9,
-        "value": 0.4691,
+        "score": 89.6,
+        "value": 0.463,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 53.3,
-        "value": 0.3571,
+        "score": 53.1,
+        "value": 0.3536,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -269,8 +269,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 65.5,
-        "value": 0.0907,
+        "score": 64.9,
+        "value": 0.0876,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -281,29 +281,29 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 65.3,
+    "financeScore": 63.9,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 110648.1,
+          "amount": 117525.2,
           "label": "Small individual (unitemized)",
-          "share": 0.03239689844540704
+          "share": 0.03097546688422754
         },
         {
-          "amount": 1108893.66,
+          "amount": 1224262.93,
           "label": "Large individual (itemized)",
-          "share": 0.3246753924358007
+          "share": 0.3226722085629497
         },
         {
-          "amount": 2192850.0,
+          "amount": 2449350.0,
           "label": "PAC / other committees",
-          "share": 0.6420493325778827
+          "share": 0.6455616311470452
         },
         {
           "amount": 3000.0,
           "label": "Political party committees",
-          "share": 0.0008783765409096145
+          "share": 0.0007906934057775066
         },
         {
           "amount": 0.0,
@@ -321,49 +321,48 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 370343.07,
+        "cashOnHand": 93750.3,
         "debts": 0.0,
-        "disbursements": 3975932.73,
-        "individualContributions": 1219541.76,
-        "receipts": 4184981.49
+        "disbursements": 4678771.81,
+        "individualContributions": 1341788.13,
+        "receipts": 4611227.8
       }
     },
-    "generated_at": "2026-11-04T23:40:55.620005+00:00",
     "grade": "D",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 65.3,
+    "score": 63.9,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-04T23:41:38.572095+00:00"
+    "updated_at": "2026-12-11T20:10:50.630636+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "C001126",
     "breakdown": [
       {
-        "amount": 110648.1,
+        "amount": 117525.2,
         "label": "Small individual (unitemized)",
-        "share": 0.03239689844540704
+        "share": 0.03097546688422754
       },
       {
-        "amount": 1108893.66,
+        "amount": 1224262.93,
         "label": "Large individual (itemized)",
-        "share": 0.3246753924358007
+        "share": 0.3226722085629497
       },
       {
-        "amount": 2192850.0,
+        "amount": 2449350.0,
         "label": "PAC / other committees",
-        "share": 0.6420493325778827
+        "share": 0.6455616311470452
       },
       {
         "amount": 3000.0,
         "label": "Political party committees",
-        "share": 0.0008783765409096145
+        "share": 0.0007906934057775066
       },
       {
         "amount": 0.0,
@@ -392,18 +391,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 44.7,
-          "value": 0.1482,
+          "score": 38.8,
+          "value": 0.0573,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 89.9,
-          "value": 0.4691,
+          "score": 89.6,
+          "value": 0.463,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 53.3,
-          "value": 0.3571,
+          "score": 53.1,
+          "value": 0.3536,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -412,8 +411,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 65.5,
-          "value": 0.0907,
+          "score": 64.9,
+          "value": 0.0876,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -424,31 +423,30 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 65.3,
-      "generated_at": "2026-11-04T23:40:55.620005+00:00",
+      "financeScore": 63.9,
       "grade": "D",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 65.3,
+      "score": 63.9,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-04T23:41:38.572095+00:00"
+      "updated_at": "2026-12-11T20:10:50.630636+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 370343.07,
+      "cashOnHand": 93750.3,
       "debts": 0.0,
-      "disbursements": 3975932.73,
-      "individualContributions": 1219541.76,
-      "receipts": 4184981.49
+      "disbursements": 4678771.81,
+      "individualContributions": 1341788.13,
+      "receipts": 4611227.8
     }
   },
-  "generated_at": "2026-12-10T18:55:55.870770+00:00",
+  "generated_at": "2026-12-11T20:07:28.150232+00:00",
   "history": {
     "bioguideId": "C001126",
     "birthYear": "1971",
@@ -582,7 +580,7 @@
       }
     ],
     "sponsoredLegislation": {
-      "count": 66,
+      "count": 67,
       "url": "https://api.congress.gov/v3/member/C001126/sponsored-legislation"
     },
     "state": "Ohio",
