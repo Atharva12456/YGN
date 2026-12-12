@@ -22,6 +22,22 @@
         "introducedDate": "2025-09-30",
         "latestAction": {
           "actionDate": "2025-09-30",
+          "text": "Read twice and referred to the Committee on Veterans' Affairs."
+        },
+        "number": "2943",
+        "originChamber": "Senate",
+        "originChamberCode": "S",
+        "title": "ACE Veterans Act",
+        "type": "S",
+        "updateDate": "2026-12-12",
+        "updateDateIncludingText": "2026-12-12",
+        "url": "https://api.congress.gov/v3/bill/119/s/2943?format=json"
+      },
+      {
+        "congress": 119,
+        "introducedDate": "2025-09-30",
+        "latestAction": {
+          "actionDate": "2025-09-30",
           "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Science, Space, and Technology, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
         },
         "number": "5622",
@@ -576,23 +592,6 @@
         "updateDate": "2026-09-08",
         "updateDateIncludingText": "2026-09-08",
         "url": "https://api.congress.gov/v3/bill/110/hconres/165?format=json"
-      },
-      {
-        "congress": 110,
-        "introducedDate": "2007-03-23",
-        "latestAction": {
-          "actionDate": "2007-03-29",
-          "actionTime": "14:36:19",
-          "text": "Motion to reconsider laid on the table Agreed to without objection."
-        },
-        "number": "99",
-        "originChamber": "House",
-        "originChamberCode": "H",
-        "title": "Revising the congressional budget for the United States Government for fiscal year 2007, establishing the congressional budget for the United States Government for fiscal year 2008, and setting forth appropriate budgetary levels for fiscal years 2009 through 2012.",
-        "type": "HCONRES",
-        "updateDate": "2026-09-08",
-        "updateDateIncludingText": "2026-09-08",
-        "url": "https://api.congress.gov/v3/bill/110/hconres/99?format=json"
       },
       {
         "congress": 110,
@@ -1284,13 +1283,13 @@
       }
     ],
     "pagination": {
-      "count": 41077,
-      "next": "https://api.congress.gov/v3/bill?fromDateTime=2026-08-13T00:00:00Z&sort=updateDate+desc&offset=80&limit=80&format=json"
+      "count": 41122,
+      "next": "https://api.congress.gov/v3/bill?fromDateTime=2026-08-14T00:00:00Z&sort=updateDate+desc&offset=80&limit=80&format=json"
     },
     "request": {
       "contentType": "application/json",
       "format": "json"
     }
   },
-  "generated_at": "2026-12-11T20:07:28.150232+00:00"
+  "generated_at": "2026-12-12T18:56:41.017372+00:00"
 }

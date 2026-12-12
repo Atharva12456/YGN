@@ -220,28 +220,28 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 54.2,
-        "value": 0.2925,
+        "score": 53.8,
+        "value": 0.2864,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 89.6,
-        "value": 0.4624,
+        "score": 91.0,
+        "value": 0.4935,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 77.6,
-        "value": 0.6136,
+        "score": 74.9,
+        "value": 0.5911,
         "weight": 0.25
       },
       "self_party_independence": {
-        "score": 85.8,
-        "value": 0.9245,
+        "score": 87.2,
+        "value": 0.9337,
         "weight": 0.15
       },
       "small_donor": {
-        "score": 72.1,
-        "value": 0.1266,
+        "score": 71.8,
+        "value": 0.1247,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -252,24 +252,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 73.7,
+    "financeScore": 73.2,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 93905.83,
+          "amount": 97351.29,
           "label": "Small individual (unitemized)",
-          "share": 0.07767672920970174
+          "share": 0.0736999852579271
         },
         {
-          "amount": 647850.48,
+          "amount": 683387.0,
           "label": "Large individual (itemized)",
-          "share": 0.535886923137097
+          "share": 0.5173594702798395
         },
         {
-          "amount": 467175.0,
+          "amount": 540175.0,
           "label": "PAC / other committees",
-          "share": 0.38643634765320123
+          "share": 0.4089405444622334
         },
         {
           "amount": 0.0,
@@ -292,44 +292,44 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 462978.17,
+        "cashOnHand": 529658.89,
         "debts": 0.0,
-        "disbursements": 908096.37,
-        "individualContributions": 741756.31,
-        "receipts": 1318233.19
+        "disbursements": 1025650.16,
+        "individualContributions": 780738.29,
+        "receipts": 1502467.7
       }
     },
-    "generated_at": "2026-11-08T10:46:12.695829+00:00",
+    "generated_at": "2026-12-12T18:17:18.938215+00:00",
     "grade": "C",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 73.7,
+    "score": 73.2,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-08T10:50:45.994151+00:00"
+    "updated_at": "2026-12-12T18:17:21.706258+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "H001101",
     "breakdown": [
       {
-        "amount": 93905.83,
+        "amount": 97351.29,
         "label": "Small individual (unitemized)",
-        "share": 0.07767672920970174
+        "share": 0.0736999852579271
       },
       {
-        "amount": 647850.48,
+        "amount": 683387.0,
         "label": "Large individual (itemized)",
-        "share": 0.535886923137097
+        "share": 0.5173594702798395
       },
       {
-        "amount": 467175.0,
+        "amount": 540175.0,
         "label": "PAC / other committees",
-        "share": 0.38643634765320123
+        "share": 0.4089405444622334
       },
       {
         "amount": 0.0,
@@ -363,28 +363,28 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 54.2,
-          "value": 0.2925,
+          "score": 53.8,
+          "value": 0.2864,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 89.6,
-          "value": 0.4624,
+          "score": 91.0,
+          "value": 0.4935,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 77.6,
-          "value": 0.6136,
+          "score": 74.9,
+          "value": 0.5911,
           "weight": 0.25
         },
         "self_party_independence": {
-          "score": 85.8,
-          "value": 0.9245,
+          "score": 87.2,
+          "value": 0.9337,
           "weight": 0.15
         },
         "small_donor": {
-          "score": 72.1,
-          "value": 0.1266,
+          "score": 71.8,
+          "value": 0.1247,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -395,31 +395,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 73.7,
-      "generated_at": "2026-11-08T10:46:12.695829+00:00",
+      "financeScore": 73.2,
+      "generated_at": "2026-12-12T18:17:18.938215+00:00",
       "grade": "C",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 73.7,
+      "score": 73.2,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-08T10:50:45.994151+00:00"
+      "updated_at": "2026-12-12T18:17:21.706258+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 462978.17,
+      "cashOnHand": 529658.89,
       "debts": 0.0,
-      "disbursements": 908096.37,
-      "individualContributions": 741756.31,
-      "receipts": 1318233.19
+      "disbursements": 1025650.16,
+      "individualContributions": 780738.29,
+      "receipts": 1502467.7
     }
   },
-  "generated_at": "2026-12-11T20:07:28.150232+00:00",
+  "generated_at": "2026-12-12T18:56:41.017372+00:00",
   "history": {
     "bioguideId": "H001101",
     "birthYear": "1987",
@@ -556,7 +556,6 @@
   },
   "wiki": {
     "extract": "Patrick Luke Harrigan is an American politician, engineer, and former Army Special Forces officer serving as the U.S. representative for North Carolina's 10th congressional district since 2025. He is a member of the Republican Party.",
-    "generated_at": "2026-09-08T08:19:54.799633+00:00",
     "source": "wikipedia",
     "summary": "Patrick Luke Harrigan is an American politician, engineer, and former Army Special Forces officer serving as the U.S. representative for North Carolina's 10th congressional district since 2025. He is a member of the Republican Party.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/CongressmanPatHarriganPortrait.jpg/330px-CongressmanPatHarriganPortrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
