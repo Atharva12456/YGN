@@ -209,18 +209,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 89.7,
-        "value": 0.7379,
+        "score": 87.5,
+        "value": 0.6991,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 97.6,
-        "value": 0.8464,
+        "score": 97.7,
+        "value": 0.8559,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 74.9,
-        "value": 0.5907,
+        "score": 73.8,
+        "value": 0.5819,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -229,8 +229,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 78.7,
-        "value": 0.1622,
+        "score": 78.4,
+        "value": 0.1603,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -241,24 +241,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 84.4,
+    "financeScore": 83.6,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 64203.23,
+          "amount": 67834.57,
           "label": "Small individual (unitemized)",
-          "share": 0.09584499556724269
+          "share": 0.09329838288333869
         },
         {
-          "amount": 331512.0,
+          "amount": 355270.0,
           "label": "Large individual (itemized)",
-          "share": 0.49489357732450157
+          "share": 0.4886316296685264
         },
         {
-          "amount": 274150.0,
+          "amount": 303966.66,
           "label": "PAC / other committees",
-          "share": 0.4092614271082558
+          "share": 0.4180699874481349
         },
         {
           "amount": 0.0,
@@ -281,44 +281,44 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 133517.98,
+        "cashOnHand": 113752.32,
         "debts": 0.0,
-        "disbursements": 741073.93,
-        "individualContributions": 395715.23,
-        "receipts": 681937.92
+        "disbursements": 818361.96,
+        "individualContributions": 423104.57,
+        "receipts": 739460.29
       }
     },
-    "generated_at": "2026-11-19T12:09:33.961924+00:00",
+    "generated_at": "2026-12-14T19:20:50.329788+00:00",
     "grade": "B",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 84.4,
+    "score": 83.6,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-19T12:11:40.533797+00:00"
+    "updated_at": "2026-12-14T19:20:57.920623+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "L000606",
     "breakdown": [
       {
-        "amount": 64203.23,
+        "amount": 67834.57,
         "label": "Small individual (unitemized)",
-        "share": 0.09584499556724269
+        "share": 0.09329838288333869
       },
       {
-        "amount": 331512.0,
+        "amount": 355270.0,
         "label": "Large individual (itemized)",
-        "share": 0.49489357732450157
+        "share": 0.4886316296685264
       },
       {
-        "amount": 274150.0,
+        "amount": 303966.66,
         "label": "PAC / other committees",
-        "share": 0.4092614271082558
+        "share": 0.4180699874481349
       },
       {
         "amount": 0.0,
@@ -352,18 +352,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 89.7,
-          "value": 0.7379,
+          "score": 87.5,
+          "value": 0.6991,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 97.6,
-          "value": 0.8464,
+          "score": 97.7,
+          "value": 0.8559,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 74.9,
-          "value": 0.5907,
+          "score": 73.8,
+          "value": 0.5819,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -372,8 +372,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 78.7,
-          "value": 0.1622,
+          "score": 78.4,
+          "value": 0.1603,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -384,31 +384,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 84.4,
-      "generated_at": "2026-11-19T12:09:33.961924+00:00",
+      "financeScore": 83.6,
+      "generated_at": "2026-12-14T19:20:50.329788+00:00",
       "grade": "B",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 84.4,
+      "score": 83.6,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-19T12:11:40.533797+00:00"
+      "updated_at": "2026-12-14T19:20:57.920623+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 133517.98,
+      "cashOnHand": 113752.32,
       "debts": 0.0,
-      "disbursements": 741073.93,
-      "individualContributions": 395715.23,
-      "receipts": 681937.92
+      "disbursements": 818361.96,
+      "individualContributions": 423104.57,
+      "receipts": 739460.29
     }
   },
-  "generated_at": "2026-12-13T18:28:00.944248+00:00",
+  "generated_at": "2026-12-14T20:01:17.206625+00:00",
   "history": {
     "bioguideId": "L000606",
     "birthYear": "1953",
@@ -545,6 +545,7 @@
   },
   "wiki": {
     "extract": "George Latimer was an American politician who served as mayor of Saint Paul, Minnesota, the state's capital city, from 1976 until 1990. A member of the DFL and a labor lawyer by profession, Latimer was known for his redevelopment of St.",
+    "generated_at": "2026-09-10T08:23:54.587442+00:00",
     "source": "wikipedia",
     "summary": "George Latimer was an American politician who served as mayor of Saint Paul, Minnesota, the state's capital city, from 1976 until 1990. A member of the DFL and a labor lawyer by profession, Latimer was known for his redevelopment of St.",
     "thumbnail": null,

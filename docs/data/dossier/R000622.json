@@ -194,8 +194,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 60.6,
-        "value": 0.3774,
+        "score": 62.2,
+        "value": 0.3935,
         "weight": 0.2
       },
       "in_state_support": {
@@ -204,18 +204,18 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 91.8,
-        "value": 0.825,
+        "score": 91.6,
+        "value": 0.8205,
         "weight": 0.25
       },
       "self_party_independence": {
         "score": 96.0,
-        "value": 0.999,
+        "value": 0.9991,
         "weight": 0.15
       },
       "small_donor": {
-        "score": 72.9,
-        "value": 0.1307,
+        "score": 73.3,
+        "value": 0.1328,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -226,29 +226,29 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 80.5,
+    "financeScore": 80.8,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 571596.55,
+          "amount": 597319.24,
           "label": "Small individual (unitemized)",
-          "share": 0.10786353667589582
+          "share": 0.10895491363436056
         },
         {
-          "amount": 3800113.78,
+          "amount": 3901145.26,
           "label": "Large individual (itemized)",
-          "share": 0.7171031946949419
+          "share": 0.7115942638619761
         },
         {
-          "amount": 921746.0,
+          "amount": 977996.0,
           "label": "PAC / other committees",
-          "share": 0.17393873961776057
+          "share": 0.1783928301300827
         },
         {
           "amount": 5800.19,
           "label": "Political party committees",
-          "share": 0.001094529011401773
+          "share": 0.0010579923735804689
         },
         {
           "amount": 0.0,
@@ -266,49 +266,49 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 1791678.67,
+        "cashOnHand": 1387557.56,
         "debts": 0.0,
-        "disbursements": 4263509.63,
-        "individualContributions": 4371710.33,
-        "receipts": 5986868.69
+        "disbursements": 4854459.33,
+        "individualContributions": 4498464.5,
+        "receipts": 6173697.28
       }
     },
-    "generated_at": "2026-11-19T12:09:33.961924+00:00",
+    "generated_at": "2026-12-14T19:20:50.329788+00:00",
     "grade": "B-",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 80.5,
+    "score": 80.8,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-19T12:11:34.886449+00:00"
+    "updated_at": "2026-12-14T19:20:55.524614+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "R000622",
     "breakdown": [
       {
-        "amount": 571596.55,
+        "amount": 597319.24,
         "label": "Small individual (unitemized)",
-        "share": 0.10786353667589582
+        "share": 0.10895491363436056
       },
       {
-        "amount": 3800113.78,
+        "amount": 3901145.26,
         "label": "Large individual (itemized)",
-        "share": 0.7171031946949419
+        "share": 0.7115942638619761
       },
       {
-        "amount": 921746.0,
+        "amount": 977996.0,
         "label": "PAC / other committees",
-        "share": 0.17393873961776057
+        "share": 0.1783928301300827
       },
       {
         "amount": 5800.19,
         "label": "Political party committees",
-        "share": 0.001094529011401773
+        "share": 0.0010579923735804689
       },
       {
         "amount": 0.0,
@@ -337,8 +337,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 60.6,
-          "value": 0.3774,
+          "score": 62.2,
+          "value": 0.3935,
           "weight": 0.2
         },
         "in_state_support": {
@@ -347,18 +347,18 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 91.8,
-          "value": 0.825,
+          "score": 91.6,
+          "value": 0.8205,
           "weight": 0.25
         },
         "self_party_independence": {
           "score": 96.0,
-          "value": 0.999,
+          "value": 0.9991,
           "weight": 0.15
         },
         "small_donor": {
-          "score": 72.9,
-          "value": 0.1307,
+          "score": 73.3,
+          "value": 0.1328,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -369,31 +369,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 80.5,
-      "generated_at": "2026-11-19T12:09:33.961924+00:00",
+      "financeScore": 80.8,
+      "generated_at": "2026-12-14T19:20:50.329788+00:00",
       "grade": "B-",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 80.5,
+      "score": 80.8,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-19T12:11:34.886449+00:00"
+      "updated_at": "2026-12-14T19:20:55.524614+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 1791678.67,
+      "cashOnHand": 1387557.56,
       "debts": 0.0,
-      "disbursements": 4263509.63,
-      "individualContributions": 4371710.33,
-      "receipts": 5986868.69
+      "disbursements": 4854459.33,
+      "individualContributions": 4498464.5,
+      "receipts": 6173697.28
     }
   },
-  "generated_at": "2026-12-13T18:28:00.944248+00:00",
+  "generated_at": "2026-12-14T20:01:17.206625+00:00",
   "history": {
     "bioguideId": "R000622",
     "birthYear": "1981",
@@ -530,7 +530,6 @@
   },
   "wiki": {
     "extract": "Joshua Paul Riley is an American politician and lawyer who has served as the U.S. representative for New York's 19th congressional district since 2025. A member of the Democratic Party, he previously worked as a policy analyst at the U.S. Department of Labor and as counsel on the U.S. Senate Judiciary Committee.",
-    "generated_at": "2026-10-04T10:05:11.598931+00:00",
     "source": "wikipedia",
     "summary": "Joshua Paul Riley is an American politician and lawyer who has served as the U.S. representative for New York's 19th congressional district since 2025. A member of the Democratic Party, he previously worked as a policy analyst at the U.S. Department of Labor and as counsel on the U.S. Senate Judiciary Committee.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Rep._Josh_Riley_official_photo%2C_119th_Congress.jpg/330px-Rep._Josh_Riley_official_photo%2C_119th_Congress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
