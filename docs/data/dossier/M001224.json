@@ -223,8 +223,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 48.7,
-        "value": 0.2092,
+        "score": 57.2,
+        "value": 0.3373,
         "weight": 0.2
       },
       "in_state_support": {
@@ -233,8 +233,8 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 65.7,
-        "value": 0.5138,
+        "score": 68.8,
+        "value": 0.5402,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -243,8 +243,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 96.1,
-        "value": 0.4095,
+        "score": 96.0,
+        "value": 0.4044,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -255,24 +255,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 78.9,
+    "financeScore": 81.4,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 437177.64,
+          "amount": 510864.39,
           "label": "Small individual (unitemized)",
-          "share": 0.21040181399896038
+          "share": 0.21846963621453216
         },
         {
-          "amount": 630494.94,
+          "amount": 752362.69,
           "label": "Large individual (itemized)",
-          "share": 0.30344021961682593
+          "share": 0.32174566558786144
         },
         {
-          "amount": 1010150.0,
+          "amount": 1075150.0,
           "label": "PAC / other committees",
-          "share": 0.4861579663842136
+          "share": 0.4597846981976063
         },
         {
           "amount": 0.0,
@@ -295,44 +295,44 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 959562.96,
+        "cashOnHand": 1097299.48,
         "debts": 0.0,
-        "disbursements": 1802029.87,
-        "individualContributions": 1067672.58,
-        "receipts": 2380646.71
+        "disbursements": 1926310.09,
+        "individualContributions": 1263227.08,
+        "receipts": 2642663.45
       }
     },
-    "generated_at": "2026-11-21T19:17:24.424124+00:00",
-    "grade": "C+",
+    "generated_at": "2026-12-17T09:54:47.117002+00:00",
+    "grade": "B-",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 78.9,
+    "score": 81.4,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-21T19:17:29.604258+00:00"
+    "updated_at": "2026-12-17T09:54:50.772704+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "M001224",
     "breakdown": [
       {
-        "amount": 437177.64,
+        "amount": 510864.39,
         "label": "Small individual (unitemized)",
-        "share": 0.21040181399896038
+        "share": 0.21846963621453216
       },
       {
-        "amount": 630494.94,
+        "amount": 752362.69,
         "label": "Large individual (itemized)",
-        "share": 0.30344021961682593
+        "share": 0.32174566558786144
       },
       {
-        "amount": 1010150.0,
+        "amount": 1075150.0,
         "label": "PAC / other committees",
-        "share": 0.4861579663842136
+        "share": 0.4597846981976063
       },
       {
         "amount": 0.0,
@@ -366,8 +366,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 48.7,
-          "value": 0.2092,
+          "score": 57.2,
+          "value": 0.3373,
           "weight": 0.2
         },
         "in_state_support": {
@@ -376,8 +376,8 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 65.7,
-          "value": 0.5138,
+          "score": 68.8,
+          "value": 0.5402,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -386,8 +386,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 96.1,
-          "value": 0.4095,
+          "score": 96.0,
+          "value": 0.4044,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -398,31 +398,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 78.9,
-      "generated_at": "2026-11-21T19:17:24.424124+00:00",
-      "grade": "C+",
+      "financeScore": 81.4,
+      "generated_at": "2026-12-17T09:54:47.117002+00:00",
+      "grade": "B-",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 78.9,
+      "score": 81.4,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-21T19:17:29.604258+00:00"
+      "updated_at": "2026-12-17T09:54:50.772704+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 959562.96,
+      "cashOnHand": 1097299.48,
       "debts": 0.0,
-      "disbursements": 1802029.87,
-      "individualContributions": 1067672.58,
-      "receipts": 2380646.71
+      "disbursements": 1926310.09,
+      "individualContributions": 1263227.08,
+      "receipts": 2642663.45
     }
   },
-  "generated_at": "2026-12-15T23:49:32.953962+00:00",
+  "generated_at": "2026-12-17T10:33:46.895360+00:00",
   "history": {
     "bioguideId": "M001224",
     "birthYear": "1974",
@@ -578,7 +578,6 @@
   },
   "wiki": {
     "extract": "Nathaniel Quentin Moran is an American politician and attorney who has served as the U.S. representative for Texas's 1st congressional district since 2023. A member of the Republican Party, he previously served as a member of the Tyler, Texas city council from the 5th district and as the county judge of Smith County, Texas.",
-    "generated_at": "2026-09-09T08:23:14.771066+00:00",
     "source": "wikipedia",
     "summary": "Nathaniel Quentin Moran is an American politician and attorney who has served as the U.S. representative for Texas's 1st congressional district since 2023. A member of the Republican Party, he previously served as a member of the Tyler, Texas city council from the 5th district and as the county judge of Smith County, Texas.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Rep._Nathaniel_Moran_official_photo%2C_118th_Congress.jpg/330px-Rep._Nathaniel_Moran_official_photo%2C_118th_Congress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
