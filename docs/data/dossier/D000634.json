@@ -184,7 +184,7 @@
         }
       ],
       "sponsoredLegislation": {
-        "count": 28,
+        "count": 29,
         "url": "https://api.congress.gov/v3/member/D000634/sponsored-legislation"
       },
       "state": "Montana",
@@ -220,18 +220,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 66.2,
-        "value": 0.435,
+        "score": 56.9,
+        "value": 0.3333,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 81.0,
-        "value": 0.2918,
+        "score": 83.7,
+        "value": 0.3371,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 79.7,
-        "value": 0.6308,
+        "score": 80.5,
+        "value": 0.6378,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -240,8 +240,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 94.0,
-        "value": 0.3692,
+        "score": 94.5,
+        "value": 0.3765,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -252,24 +252,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 83.9,
+    "financeScore": 82.6,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 571046.97,
+          "amount": 626108.65,
           "label": "Small individual (unitemized)",
-          "share": 0.232867669876215
+          "share": 0.24016880415355796
         },
         {
-          "amount": 975813.57,
+          "amount": 1036716.24,
           "label": "Large individual (itemized)",
-          "share": 0.39792774363112515
+          "share": 0.39767362997999306
         },
         {
-          "amount": 905377.55,
+          "amount": 944127.55,
           "label": "PAC / other committees",
-          "share": 0.3692045864926599
+          "share": 0.36215756586644904
         },
         {
           "amount": 0.0,
@@ -292,44 +292,44 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 746647.91,
+        "cashOnHand": 758158.72,
         "debts": 1985000.0,
-        "disbursements": 2098042.93,
-        "individualContributions": 1546860.54,
-        "receipts": 2733160.34
+        "disbursements": 2241673.87,
+        "individualContributions": 1662824.89,
+        "receipts": 2888302.09
       }
     },
-    "generated_at": "2026-11-20T02:20:25.578974+00:00",
-    "grade": "B",
+    "generated_at": "2026-12-17T22:07:24.370097+00:00",
+    "grade": "B-",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 83.9,
+    "score": 82.6,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-20T02:20:45.907625+00:00"
+    "updated_at": "2026-12-17T22:07:44.210403+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "D000634",
     "breakdown": [
       {
-        "amount": 571046.97,
+        "amount": 626108.65,
         "label": "Small individual (unitemized)",
-        "share": 0.232867669876215
+        "share": 0.24016880415355796
       },
       {
-        "amount": 975813.57,
+        "amount": 1036716.24,
         "label": "Large individual (itemized)",
-        "share": 0.39792774363112515
+        "share": 0.39767362997999306
       },
       {
-        "amount": 905377.55,
+        "amount": 944127.55,
         "label": "PAC / other committees",
-        "share": 0.3692045864926599
+        "share": 0.36215756586644904
       },
       {
         "amount": 0.0,
@@ -363,18 +363,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 66.2,
-          "value": 0.435,
+          "score": 56.9,
+          "value": 0.3333,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 81.0,
-          "value": 0.2918,
+          "score": 83.7,
+          "value": 0.3371,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 79.7,
-          "value": 0.6308,
+          "score": 80.5,
+          "value": 0.6378,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -383,8 +383,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 94.0,
-          "value": 0.3692,
+          "score": 94.5,
+          "value": 0.3765,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -395,31 +395,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 83.9,
-      "generated_at": "2026-11-20T02:20:25.578974+00:00",
-      "grade": "B",
+      "financeScore": 82.6,
+      "generated_at": "2026-12-17T22:07:24.370097+00:00",
+      "grade": "B-",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 83.9,
+      "score": 82.6,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-20T02:20:45.907625+00:00"
+      "updated_at": "2026-12-17T22:07:44.210403+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 746647.91,
+      "cashOnHand": 758158.72,
       "debts": 1985000.0,
-      "disbursements": 2098042.93,
-      "individualContributions": 1546860.54,
-      "receipts": 2733160.34
+      "disbursements": 2241673.87,
+      "individualContributions": 1662824.89,
+      "receipts": 2888302.09
     }
   },
-  "generated_at": "2026-12-16T14:52:19.198215+00:00",
+  "generated_at": "2026-12-18T10:02:47.340915+00:00",
   "history": {
     "bioguideId": "D000634",
     "birthYear": "1967",
@@ -526,7 +526,7 @@
       }
     ],
     "sponsoredLegislation": {
-      "count": 28,
+      "count": 29,
       "url": "https://api.congress.gov/v3/member/D000634/sponsored-legislation"
     },
     "state": "Montana",
@@ -556,7 +556,6 @@
   },
   "wiki": {
     "extract": "Troy Bryan Downing is an American politician and businessman serving as a member of the U.S. House of Representatives for Montana's 2nd congressional district since 2025. A member of the Republican Party, he previously held the office of Montana state auditor from 2021 to 2025.",
-    "generated_at": "2026-09-14T09:15:41.044301+00:00",
     "source": "wikipedia",
     "summary": "Troy Bryan Downing is an American politician and businessman serving as a member of the U.S. House of Representatives for Montana's 2nd congressional district since 2025. A member of the Republican Party, he previously held the office of Montana state auditor from 2021 to 2025.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Troy_Downing%2C_official_portrait_%28119th_Congress%29.jpg/330px-Troy_Downing%2C_official_portrait_%28119th_Congress%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
