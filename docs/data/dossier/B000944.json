@@ -42,7 +42,7 @@
       "birthYear": "1952",
       "chamber": "Senate",
       "cosponsoredLegislation": {
-        "count": 8093,
+        "count": 8094,
         "url": "https://api.congress.gov/v3/member/B000944/cosponsored-legislation"
       },
       "currentMember": true,
@@ -224,9 +224,18 @@
         },
         {
           "chamber": "Senate",
+          "congress": 118,
+          "endYear": 2025,
+          "memberType": "Senator",
+          "startYear": 2023,
+          "stateCode": "OH",
+          "stateName": "Ohio"
+        },
+        {
+          "chamber": "Senate",
           "congress": 119,
           "memberType": "Senator",
-          "startYear": 2025,
+          "startYear": 2026,
           "stateCode": "OH",
           "stateName": "Ohio"
         }
@@ -441,7 +450,7 @@
       "receipts": 77242027.47
     }
   },
-  "generated_at": "2026-12-17T10:33:46.895360+00:00",
+  "generated_at": "2026-12-19T09:38:42.513639+00:00",
   "history": {
     "bioguideId": "B000944",
     "birthYear": "1952",
@@ -465,7 +474,7 @@
       "congress.gov",
       "unitedstates/congress-legislators"
     ],
-    "termCount": 16,
+    "termCount": 17,
     "terms": [
       {
         "chamber": "House of Representatives",
@@ -604,11 +613,20 @@
       },
       {
         "chamber": "Senate",
+        "congress": 118,
+        "district": null,
+        "endYear": 2025,
+        "party": null,
+        "startYear": 2023,
+        "state": "Ohio"
+      },
+      {
+        "chamber": "Senate",
         "congress": 119,
         "district": null,
         "endYear": null,
         "party": null,
-        "startYear": 2025,
+        "startYear": 2026,
         "state": "Ohio"
       }
     ],
@@ -632,7 +650,7 @@
     "birthYear": "1952",
     "chamber": "Senate",
     "cosponsoredLegislation": {
-      "count": 8093,
+      "count": 8094,
       "url": "https://api.congress.gov/v3/member/B000944/cosponsored-legislation"
     },
     "currentMember": true,
@@ -814,9 +832,18 @@
       },
       {
         "chamber": "Senate",
+        "congress": 118,
+        "endYear": 2025,
+        "memberType": "Senator",
+        "startYear": 2023,
+        "stateCode": "OH",
+        "stateName": "Ohio"
+      },
+      {
+        "chamber": "Senate",
         "congress": 119,
         "memberType": "Senator",
-        "startYear": 2025,
+        "startYear": 2026,
         "stateCode": "OH",
         "stateName": "Ohio"
       }

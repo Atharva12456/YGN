@@ -254,28 +254,28 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 74.0,
-        "value": 0.5165,
+        "score": 72.1,
+        "value": 0.4971,
         "weight": 0.2
       },
       "in_state_support": {
         "score": 97.6,
-        "value": 0.8467,
+        "value": 0.8416,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 66.7,
-        "value": 0.5222,
+        "score": 65.3,
+        "value": 0.5112,
         "weight": 0.25
       },
       "self_party_independence": {
         "score": 96.0,
-        "value": 0.9988,
+        "value": 0.9986,
         "weight": 0.15
       },
       "small_donor": {
         "score": 60.5,
-        "value": 0.0635,
+        "value": 0.0636,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -286,29 +286,29 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 73.8,
+    "financeScore": 73.1,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 27659.19,
+          "amount": 30243.34,
           "label": "Small individual (unitemized)",
-          "share": 0.03317176833861552
+          "share": 0.032492769599340283
         },
         {
-          "amount": 407732.98,
+          "amount": 445553.04,
           "label": "Large individual (itemized)",
-          "share": 0.48899566316198545
+          "share": 0.478692243416423
         },
         {
-          "amount": 397425.0,
+          "amount": 453675.0,
           "label": "PAC / other committees",
-          "share": 0.47663326481991247
+          "share": 0.4874182959944471
         },
         {
-          "amount": 1000.0,
+          "amount": 1300.0,
           "label": "Political party committees",
-          "share": 0.0011993036794864754
+          "share": 0.0013966909897895658
         },
         {
           "amount": 0.0,
@@ -326,49 +326,49 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 209944.01,
+        "cashOnHand": 131911.57,
         "debts": 0.0,
-        "disbursements": 818448.57,
-        "individualContributions": 435392.17,
-        "receipts": 848383.86
+        "disbursements": 1010965.19,
+        "individualContributions": 475796.38,
+        "receipts": 962868.04
       }
     },
-    "generated_at": "2026-11-23T13:39:44.428646+00:00",
+    "generated_at": "2026-12-19T09:15:41.535710+00:00",
     "grade": "C",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 73.8,
+    "score": 73.1,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-23T13:46:01.324217+00:00"
+    "updated_at": "2026-12-19T09:15:59.386457+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "F000469",
     "breakdown": [
       {
-        "amount": 27659.19,
+        "amount": 30243.34,
         "label": "Small individual (unitemized)",
-        "share": 0.03317176833861552
+        "share": 0.032492769599340283
       },
       {
-        "amount": 407732.98,
+        "amount": 445553.04,
         "label": "Large individual (itemized)",
-        "share": 0.48899566316198545
+        "share": 0.478692243416423
       },
       {
-        "amount": 397425.0,
+        "amount": 453675.0,
         "label": "PAC / other committees",
-        "share": 0.47663326481991247
+        "share": 0.4874182959944471
       },
       {
-        "amount": 1000.0,
+        "amount": 1300.0,
         "label": "Political party committees",
-        "share": 0.0011993036794864754
+        "share": 0.0013966909897895658
       },
       {
         "amount": 0.0,
@@ -397,28 +397,28 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 74.0,
-          "value": 0.5165,
+          "score": 72.1,
+          "value": 0.4971,
           "weight": 0.2
         },
         "in_state_support": {
           "score": 97.6,
-          "value": 0.8467,
+          "value": 0.8416,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 66.7,
-          "value": 0.5222,
+          "score": 65.3,
+          "value": 0.5112,
           "weight": 0.25
         },
         "self_party_independence": {
           "score": 96.0,
-          "value": 0.9988,
+          "value": 0.9986,
           "weight": 0.15
         },
         "small_donor": {
           "score": 60.5,
-          "value": 0.0635,
+          "value": 0.0636,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -429,31 +429,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 73.8,
-      "generated_at": "2026-11-23T13:39:44.428646+00:00",
+      "financeScore": 73.1,
+      "generated_at": "2026-12-19T09:15:41.535710+00:00",
       "grade": "C",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 73.8,
+      "score": 73.1,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-23T13:46:01.324217+00:00"
+      "updated_at": "2026-12-19T09:15:59.386457+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 209944.01,
+      "cashOnHand": 131911.57,
       "debts": 0.0,
-      "disbursements": 818448.57,
-      "individualContributions": 435392.17,
-      "receipts": 848383.86
+      "disbursements": 1010965.19,
+      "individualContributions": 475796.38,
+      "receipts": 962868.04
     }
   },
-  "generated_at": "2026-12-16T14:52:19.198215+00:00",
+  "generated_at": "2026-12-19T09:38:42.513639+00:00",
   "history": {
     "bioguideId": "F000469",
     "birthYear": "1962",
@@ -647,6 +647,7 @@
   },
   "wiki": {
     "extract": "Russell Mark Fulcher is an American businessman and politician serving as the U.S. representative for Idaho's 1st congressional district since 2019. Previously, he served in the Idaho Senate from 2005 to 2014.",
+    "generated_at": "2026-09-08T08:19:54.799633+00:00",
     "source": "wikipedia",
     "summary": "Russell Mark Fulcher is an American businessman and politician serving as the U.S. representative for Idaho's 1st congressional district since 2019. Previously, he served in the Idaho Senate from 2005 to 2014.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Russ_Fulcher%2C_official_portrait%2C_116th_Congress.jpg/330px-Russ_Fulcher%2C_official_portrait%2C_116th_Congress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",

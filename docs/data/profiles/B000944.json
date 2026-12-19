@@ -12,7 +12,7 @@
       "birthYear": "1952",
       "chamber": "Senate",
       "cosponsoredLegislation": {
-        "count": 8093,
+        "count": 8094,
         "url": "https://api.congress.gov/v3/member/B000944/cosponsored-legislation"
       },
       "currentMember": true,
@@ -194,9 +194,18 @@
         },
         {
           "chamber": "Senate",
+          "congress": 118,
+          "endYear": 2025,
+          "memberType": "Senator",
+          "startYear": 2023,
+          "stateCode": "OH",
+          "stateName": "Ohio"
+        },
+        {
+          "chamber": "Senate",
           "congress": 119,
           "memberType": "Senator",
-          "startYear": 2025,
+          "startYear": 2026,
           "stateCode": "OH",
           "stateName": "Ohio"
         }
@@ -209,5 +218,5 @@
       "format": "json"
     }
   },
-  "generated_at": "2026-12-16T14:52:19.198215+00:00"
+  "generated_at": "2026-12-19T09:38:42.513639+00:00"
 }

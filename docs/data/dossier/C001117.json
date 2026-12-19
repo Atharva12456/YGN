@@ -219,18 +219,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 79.9,
-        "value": 0.5777,
+        "score": 74.9,
+        "value": 0.5261,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 96.8,
-        "value": 0.7137,
+        "score": 96.7,
+        "value": 0.7097,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 80.2,
-        "value": 0.6353,
+        "score": 79.3,
+        "value": 0.6275,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -239,8 +239,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 73.5,
-        "value": 0.1339,
+        "score": 73.9,
+        "value": 0.1362,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -251,29 +251,29 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 82.2,
+    "financeScore": 81.0,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 209094.81,
+          "amount": 219154.11,
           "label": "Small individual (unitemized)",
-          "share": 0.08507986538590798
+          "share": 0.0854675194476494
         },
         {
-          "amount": 1352352.29,
+          "amount": 1389843.29,
           "label": "Large individual (itemized)",
-          "share": 0.5502668898741409
+          "share": 0.5420224992233093
         },
         {
-          "amount": 896150.0,
+          "amount": 955150.0,
           "label": "PAC / other committees",
-          "share": 0.36463995144394756
+          "share": 0.3724972404141649
         },
         {
           "amount": 32.67,
           "label": "Political party committees",
-          "share": 1.3293296003653146e-05
+          "share": 1.2740914876543753e-05
         },
         {
           "amount": 0.0,
@@ -291,49 +291,49 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 1022382.81,
+        "cashOnHand": 818733.69,
         "debts": 455694.37,
-        "disbursements": 2188308.78,
-        "individualContributions": 1561447.1,
-        "receipts": 2516549.09
+        "disbursements": 2504962.16,
+        "individualContributions": 1608997.4,
+        "receipts": 2629553.35
       }
     },
-    "generated_at": "2026-11-23T13:39:44.428646+00:00",
+    "generated_at": "2026-12-19T09:15:41.535710+00:00",
     "grade": "B-",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 82.2,
+    "score": 81.0,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-23T13:45:56.269261+00:00"
+    "updated_at": "2026-12-19T09:15:57.124620+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "C001117",
     "breakdown": [
       {
-        "amount": 209094.81,
+        "amount": 219154.11,
         "label": "Small individual (unitemized)",
-        "share": 0.08507986538590798
+        "share": 0.0854675194476494
       },
       {
-        "amount": 1352352.29,
+        "amount": 1389843.29,
         "label": "Large individual (itemized)",
-        "share": 0.5502668898741409
+        "share": 0.5420224992233093
       },
       {
-        "amount": 896150.0,
+        "amount": 955150.0,
         "label": "PAC / other committees",
-        "share": 0.36463995144394756
+        "share": 0.3724972404141649
       },
       {
         "amount": 32.67,
         "label": "Political party committees",
-        "share": 1.3293296003653146e-05
+        "share": 1.2740914876543753e-05
       },
       {
         "amount": 0.0,
@@ -362,18 +362,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 79.9,
-          "value": 0.5777,
+          "score": 74.9,
+          "value": 0.5261,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 96.8,
-          "value": 0.7137,
+          "score": 96.7,
+          "value": 0.7097,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 80.2,
-          "value": 0.6353,
+          "score": 79.3,
+          "value": 0.6275,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -382,8 +382,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 73.5,
-          "value": 0.1339,
+          "score": 73.9,
+          "value": 0.1362,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -394,31 +394,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 82.2,
-      "generated_at": "2026-11-23T13:39:44.428646+00:00",
+      "financeScore": 81.0,
+      "generated_at": "2026-12-19T09:15:41.535710+00:00",
       "grade": "B-",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 82.2,
+      "score": 81.0,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-23T13:45:56.269261+00:00"
+      "updated_at": "2026-12-19T09:15:57.124620+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 1022382.81,
+      "cashOnHand": 818733.69,
       "debts": 455694.37,
-      "disbursements": 2188308.78,
-      "individualContributions": 1561447.1,
-      "receipts": 2516549.09
+      "disbursements": 2504962.16,
+      "individualContributions": 1608997.4,
+      "receipts": 2629553.35
     }
   },
-  "generated_at": "2026-12-18T10:02:47.340915+00:00",
+  "generated_at": "2026-12-19T09:38:42.513639+00:00",
   "history": {
     "bioguideId": "C001117",
     "birthYear": "1971",
@@ -603,6 +603,7 @@
   },
   "wiki": {
     "extract": "Sean Thomas Casten is an American businessman and politician serving as the U.S. representative for Illinois's 6th congressional district since 2019. The district covers southwestern Chicago, as well as many of Chicago's inner southwestern suburbs, such as Downers Grove, Wheaton, Lisle, Orland Park, and Western Springs.",
+    "generated_at": "2026-10-14T09:01:33.247430+00:00",
     "source": "wikipedia",
     "summary": "Sean Thomas Casten is an American businessman and politician serving as the U.S. representative for Illinois's 6th congressional district since 2019. The district covers southwestern Chicago, as well as many of Chicago's inner southwestern suburbs, such as Downers Grove, Wheaton, Lisle, Orland Park, and Western Springs.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sean_Casten%2C_official_portrait_-_2025_%281%29.jpg/330px-Sean_Casten%2C_official_portrait_-_2025_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
