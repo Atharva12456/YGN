@@ -1,28 +1,22 @@
 {
-  "bill_details": 40,
+  "bill_details": 0,
   "congress": 119,
   "current_member": true,
-  "debt_metric": true,
-  "descriptions": 538,
-  "details": 537,
-  "dossiers": 537,
-  "errors": [
-    {
-      "bioguideId": "B001326",
-      "error": "Congress.gov request failed for /member/B001326.",
-      "stage": "detail"
-    }
-  ],
+  "debt_metric": false,
+  "descriptions": 0,
+  "details": 0,
+  "dossiers": 0,
+  "errors": [],
   "ethics": 538,
   "ethics_fallback": 47,
-  "ethics_sweep_cursor": "K000397",
-  "fallback_descriptions": 3,
+  "ethics_sweep_cursor": "L000582",
+  "fallback_descriptions": 0,
   "fec_scored_this_run": 10,
-  "generated_at": "2026-12-19T09:38:42.513639+00:00",
+  "generated_at": "2026-12-19T15:03:01.037675+00:00",
   "member_score_index": true,
   "members": 538,
-  "nominate": 533,
-  "recent_bills": true,
+  "nominate": 0,
+  "recent_bills": false,
   "roster_summary": {
     "by_chamber": {
       "House": 438,
@@ -59,6 +53,6 @@
       }
     }
   },
-  "wiki": 535,
-  "wiki_reused": 123
+  "wiki": 0,
+  "wiki_reused": 0
 }
