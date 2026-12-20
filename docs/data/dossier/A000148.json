@@ -198,8 +198,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 40.8,
-        "value": 0.0883,
+        "score": 42.0,
+        "value": 0.107,
         "weight": 0.2
       },
       "in_state_support": {
@@ -208,8 +208,8 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 86.4,
-        "value": 0.7287,
+        "score": 85.8,
+        "value": 0.7182,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -224,35 +224,35 @@
       },
       "stock_conflict": {
         "measurable": true,
-        "note": "6 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -32 conflict-of-interest deduction.",
+        "note": "7 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -32 conflict-of-interest deduction.",
         "penalty": 32,
-        "ptr_filings": 6
+        "ptr_filings": 7
       }
     },
     "cycle": 2026,
-    "financeScore": 65.7,
+    "financeScore": 65.8,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 35685.86,
+          "amount": 36520.86,
           "label": "Small individual (unitemized)",
-          "share": 0.010767743257033398
+          "share": 0.01063833527582761
         },
         {
-          "amount": 2379208.91,
+          "amount": 2429177.91,
           "label": "Large individual (itemized)",
-          "share": 0.7178952867529683
+          "share": 0.7076068047470455
         },
         {
-          "amount": 897250.0,
+          "amount": 965250.0,
           "label": "PAC / other committees",
-          "share": 0.27073349605062663
+          "share": 0.28117227045016463
         },
         {
           "amount": 2000.0,
           "label": "Political party committees",
-          "share": 0.000603473939371695
+          "share": 0.0005825895269622681
         },
         {
           "amount": 0.0,
@@ -270,14 +270,13 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 7476829.34,
+        "cashOnHand": 7630636.28,
         "debts": 0.0,
-        "disbursements": 1441803.79,
-        "individualContributions": 2414894.77,
-        "receipts": 3935406.36
+        "disbursements": 1491520.63,
+        "individualContributions": 2465698.77,
+        "receipts": 4138930.14
       }
     },
-    "generated_at": "2026-11-23T12:47:48.693152+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -285,35 +284,35 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 33.7,
+    "score": 33.8,
     "source": "fec_live",
     "stockPenalty": 32,
-    "stockPtrCount": 6,
-    "updated_at": "2026-11-23T12:47:54.417035+00:00"
+    "stockPtrCount": 7,
+    "updated_at": "2026-12-20T10:02:35.825616+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "A000148",
     "breakdown": [
       {
-        "amount": 35685.86,
+        "amount": 36520.86,
         "label": "Small individual (unitemized)",
-        "share": 0.010767743257033398
+        "share": 0.01063833527582761
       },
       {
-        "amount": 2379208.91,
+        "amount": 2429177.91,
         "label": "Large individual (itemized)",
-        "share": 0.7178952867529683
+        "share": 0.7076068047470455
       },
       {
-        "amount": 897250.0,
+        "amount": 965250.0,
         "label": "PAC / other committees",
-        "share": 0.27073349605062663
+        "share": 0.28117227045016463
       },
       {
         "amount": 2000.0,
         "label": "Political party committees",
-        "share": 0.000603473939371695
+        "share": 0.0005825895269622681
       },
       {
         "amount": 0.0,
@@ -342,8 +341,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 40.8,
-          "value": 0.0883,
+          "score": 42.0,
+          "value": 0.107,
           "weight": 0.2
         },
         "in_state_support": {
@@ -352,8 +351,8 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 86.4,
-          "value": 0.7287,
+          "score": 85.8,
+          "value": 0.7182,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -368,14 +367,13 @@
         },
         "stock_conflict": {
           "measurable": true,
-          "note": "6 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -32 conflict-of-interest deduction.",
+          "note": "7 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -32 conflict-of-interest deduction.",
           "penalty": 32,
-          "ptr_filings": 6
+          "ptr_filings": 7
         }
       },
       "cycle": 2026,
-      "financeScore": 65.7,
-      "generated_at": "2026-11-23T12:47:48.693152+00:00",
+      "financeScore": 65.8,
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -383,23 +381,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 33.7,
+      "score": 33.8,
       "source": "fec_live",
       "stockPenalty": 32,
-      "stockPtrCount": 6,
-      "updated_at": "2026-11-23T12:47:54.417035+00:00"
+      "stockPtrCount": 7,
+      "updated_at": "2026-12-20T10:02:35.825616+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 7476829.34,
+      "cashOnHand": 7630636.28,
       "debts": 0.0,
-      "disbursements": 1441803.79,
-      "individualContributions": 2414894.77,
-      "receipts": 3935406.36
+      "disbursements": 1491520.63,
+      "individualContributions": 2465698.77,
+      "receipts": 4138930.14
     }
   },
-  "generated_at": "2026-12-18T10:02:47.340915+00:00",
+  "generated_at": "2026-12-20T09:44:47.661090+00:00",
   "history": {
     "bioguideId": "A000148",
     "birthYear": "1988",
@@ -565,7 +563,6 @@
   },
   "wiki": {
     "extract": "Jacob Daniel Auchincloss is an American politician, businessman, and Marine Corps officer serving as the U.S. representative for Massachusetts's 4th congressional district since 2021. A member of the Democratic Party, he previously served as a member of the Newton City Council from 2015 to 2021.",
-    "generated_at": "2026-10-04T10:05:11.598931+00:00",
     "source": "wikipedia",
     "summary": "Jacob Daniel Auchincloss is an American politician, businessman, and Marine Corps officer serving as the U.S. representative for Massachusetts's 4th congressional district since 2021. A member of the Democratic Party, he previously served as a member of the Newton City Council from 2015 to 2021.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Rep._Jake_Auchincloss_218th_Congress_Portrait.jpg/330px-Rep._Jake_Auchincloss_218th_Congress_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",

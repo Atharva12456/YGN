@@ -3,6 +3,54 @@
     "bills": [
       {
         "congress": 119,
+        "introducedDate": "2025-09-15",
+        "latestAction": {
+          "actionDate": "2026-12-18",
+          "text": "Presented to President."
+        },
+        "number": "5362",
+        "originChamber": "House",
+        "originChamberCode": "H",
+        "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
+        "type": "HR",
+        "updateDate": "2026-12-19",
+        "updateDateIncludingText": "2026-12-19",
+        "url": "https://api.congress.gov/v3/bill/119/hr/5362?format=json"
+      },
+      {
+        "congress": 119,
+        "introducedDate": "2025-04-14",
+        "latestAction": {
+          "actionDate": "2026-12-18",
+          "text": "Presented to President."
+        },
+        "number": "2916",
+        "originChamber": "House",
+        "originChamberCode": "H",
+        "title": "To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
+        "type": "HR",
+        "updateDate": "2026-12-19",
+        "updateDateIncludingText": "2026-12-19",
+        "url": "https://api.congress.gov/v3/bill/119/hr/2916?format=json"
+      },
+      {
+        "congress": 119,
+        "introducedDate": "2025-07-16",
+        "latestAction": {
+          "actionDate": "2026-12-18",
+          "text": "Presented to President."
+        },
+        "number": "4463",
+        "originChamber": "House",
+        "originChamberCode": "H",
+        "title": "To amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993.",
+        "type": "HR",
+        "updateDate": "2026-12-20",
+        "updateDateIncludingText": "2026-12-20",
+        "url": "https://api.congress.gov/v3/bill/119/hr/4463?format=json"
+      },
+      {
+        "congress": 119,
         "introducedDate": "2026-09-24",
         "latestAction": {
           "actionDate": "2026-09-24",
@@ -675,22 +723,6 @@
       },
       {
         "congress": 109,
-        "introducedDate": "2006-07-14",
-        "latestAction": {
-          "actionDate": "2006-07-14",
-          "text": "Read twice and referred to the Committee on Small Business and Entrepreneurship. (text of measure as introduced: CR S7557-7560)"
-        },
-        "number": "3664",
-        "originChamber": "Senate",
-        "originChamberCode": "S",
-        "title": "Small Business Disaster Recovery Assistance Improvements Act of 2006",
-        "type": "S",
-        "updateDate": "2026-09-08",
-        "updateDateIncludingText": "2026-09-08",
-        "url": "https://api.congress.gov/v3/bill/109/s/3664?format=json"
-      },
-      {
-        "congress": 109,
         "introducedDate": "2006-04-25",
         "latestAction": {
           "actionDate": "2006-04-25",
@@ -1248,48 +1280,16 @@
         "updateDate": "2026-09-08",
         "updateDateIncludingText": "2026-09-08",
         "url": "https://api.congress.gov/v3/bill/98/s/1024?format=json"
-      },
-      {
-        "congress": 94,
-        "introducedDate": "1975-09-10",
-        "latestAction": {
-          "actionDate": "1975-09-10",
-          "text": "Referred to Senate Committee on Interior and Insular Affairs."
-        },
-        "number": "2325",
-        "originChamber": "Senate",
-        "originChamberCode": "S",
-        "title": "A bill to amend the act establishing the Gulf Islands National Seashore to increase the amount authorized for the acquisition of private property to be included in the seashore.",
-        "type": "S",
-        "updateDate": "2026-09-08",
-        "updateDateIncludingText": "2026-09-08",
-        "url": "https://api.congress.gov/v3/bill/94/s/2325?format=json"
-      },
-      {
-        "congress": 93,
-        "introducedDate": "1973-05-08",
-        "latestAction": {
-          "actionDate": "1973-05-08",
-          "text": "Referred to Senate Committee on Commerce."
-        },
-        "number": "1735",
-        "originChamber": "Senate",
-        "originChamberCode": "S",
-        "title": "Safe Drinking Water Act",
-        "type": "S",
-        "updateDate": "2026-09-08",
-        "updateDateIncludingText": "2026-09-08",
-        "url": "https://api.congress.gov/v3/bill/93/s/1735?format=json"
       }
     ],
     "pagination": {
-      "count": 42258,
-      "next": "https://api.congress.gov/v3/bill?fromDateTime=2026-08-21T00:00:00Z&sort=updateDate+desc&offset=80&limit=80&format=json"
+      "count": 42237,
+      "next": "https://api.congress.gov/v3/bill?fromDateTime=2026-08-22T00:00:00Z&sort=updateDate+desc&offset=80&limit=80&format=json"
     },
     "request": {
       "contentType": "application/json",
       "format": "json"
     }
   },
-  "generated_at": "2026-12-19T09:38:42.513639+00:00"
+  "generated_at": "2026-12-20T09:44:47.661090+00:00"
 }
