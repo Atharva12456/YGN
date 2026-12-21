@@ -277,46 +277,46 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 47.5,
-        "value": 0.2437,
+        "score": 47.7,
+        "value": 0.2489,
         "weight": 0.25
       },
       "self_party_independence": {
         "score": 96.0,
-        "value": 0.9991,
+        "value": 0.9992,
         "weight": 0.15
       },
       "small_donor": {
-        "score": 56.9,
-        "value": 0.0476,
+        "score": 56.5,
+        "value": 0.0467,
         "weight": 0.3
       },
       "stock_conflict": {
         "measurable": true,
-        "note": "23 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
+        "note": "24 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
         "penalty": 50,
-        "ptr_filings": 23
+        "ptr_filings": 24
       }
     },
     "cycle": 2026,
-    "financeScore": 60.0,
+    "financeScore": 59.9,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 20349.42,
+          "amount": 21479.36,
           "label": "Small individual (unitemized)",
-          "share": 0.011543313599150123
+          "share": 0.011583756291904968
         },
         {
-          "amount": 407354.13,
+          "amount": 438114.63,
           "label": "Large individual (itemized)",
-          "share": 0.23107373421448707
+          "share": 0.23627394400196827
         },
         {
-          "amount": 1333250.0,
+          "amount": 1392750.0,
           "label": "PAC / other committees",
-          "share": 0.7562929486966657
+          "share": 0.7511060187803847
         },
         {
           "amount": 0.0,
@@ -326,7 +326,7 @@
         {
           "amount": 1921.54,
           "label": "Self-funding & candidate loans",
-          "share": 0.0010900034896970494
+          "share": 0.0010362809257420645
         }
       ],
       "candidate": {
@@ -339,14 +339,14 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 2567655.53,
+        "cashOnHand": 2129819.86,
         "debts": 170760.12,
-        "disbursements": 1774833.62,
-        "individualContributions": 427703.55,
-        "receipts": 2191968.34
+        "disbursements": 2332668.48,
+        "individualContributions": 459593.99,
+        "receipts": 2311967.53
       }
     },
-    "generated_at": "2026-11-24T23:54:51.687770+00:00",
+    "generated_at": "2026-12-21T00:24:31.687107+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -354,30 +354,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 10.0,
+    "score": 9.9,
     "source": "fec_live",
     "stockPenalty": 50,
-    "stockPtrCount": 23,
-    "updated_at": "2026-11-24T23:54:53.421322+00:00"
+    "stockPtrCount": 24,
+    "updated_at": "2026-12-21T00:25:18.512310+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "P000608",
     "breakdown": [
       {
-        "amount": 20349.42,
+        "amount": 21479.36,
         "label": "Small individual (unitemized)",
-        "share": 0.011543313599150123
+        "share": 0.011583756291904968
       },
       {
-        "amount": 407354.13,
+        "amount": 438114.63,
         "label": "Large individual (itemized)",
-        "share": 0.23107373421448707
+        "share": 0.23627394400196827
       },
       {
-        "amount": 1333250.0,
+        "amount": 1392750.0,
         "label": "PAC / other committees",
-        "share": 0.7562929486966657
+        "share": 0.7511060187803847
       },
       {
         "amount": 0.0,
@@ -387,7 +387,7 @@
       {
         "amount": 1921.54,
         "label": "Self-funding & candidate loans",
-        "share": 0.0010900034896970494
+        "share": 0.0010362809257420645
       }
     ],
     "candidate": {
@@ -421,30 +421,30 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 47.5,
-          "value": 0.2437,
+          "score": 47.7,
+          "value": 0.2489,
           "weight": 0.25
         },
         "self_party_independence": {
           "score": 96.0,
-          "value": 0.9991,
+          "value": 0.9992,
           "weight": 0.15
         },
         "small_donor": {
-          "score": 56.9,
-          "value": 0.0476,
+          "score": 56.5,
+          "value": 0.0467,
           "weight": 0.3
         },
         "stock_conflict": {
           "measurable": true,
-          "note": "23 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
+          "note": "24 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
           "penalty": 50,
-          "ptr_filings": 23
+          "ptr_filings": 24
         }
       },
       "cycle": 2026,
-      "financeScore": 60.0,
-      "generated_at": "2026-11-24T23:54:51.687770+00:00",
+      "financeScore": 59.9,
+      "generated_at": "2026-12-21T00:24:31.687107+00:00",
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -452,23 +452,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 10.0,
+      "score": 9.9,
       "source": "fec_live",
       "stockPenalty": 50,
-      "stockPtrCount": 23,
-      "updated_at": "2026-11-24T23:54:53.421322+00:00"
+      "stockPtrCount": 24,
+      "updated_at": "2026-12-21T00:25:18.512310+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 2567655.53,
+      "cashOnHand": 2129819.86,
       "debts": 170760.12,
-      "disbursements": 1774833.62,
-      "individualContributions": 427703.55,
-      "receipts": 2191968.34
+      "disbursements": 2332668.48,
+      "individualContributions": 459593.99,
+      "receipts": 2311967.53
     }
   },
-  "generated_at": "2026-12-18T10:02:47.340915+00:00",
+  "generated_at": "2026-12-21T11:12:46.144891+00:00",
   "history": {
     "bioguideId": "P000608",
     "birthYear": "1958",
@@ -723,10 +723,9 @@
   },
   "wiki": {
     "extract": "Scott Harvey Peters is an American lawyer and politician serving as the U.S. representative from California's 50th congressional district since 2023, previously representing the 52nd congressional district from 2013 to 2023. His district includes both coastal and central portions of San Diego, as well as the suburbs of Poway and Coronado.",
-    "generated_at": "2026-09-12T08:08:07.415853+00:00",
     "source": "wikipedia",
     "summary": "Scott Harvey Peters is an American lawyer and politician serving as the U.S. representative from California's 50th congressional district since 2023, previously representing the 52nd congressional district from 2013 to 2023. His district includes both coastal and central portions of San Diego, as well as the suburbs of Poway and Coronado.",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Scott_Peters_official_portrait_116th_Congress.jpg/330px-Scott_Peters_official_portrait_116th_Congress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Scott_Peters%2C_official_portrait_-_2026_%28cropped2%29.jpg/330px-Scott_Peters%2C_official_portrait_-_2026_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "title": "Scott Peters (politician)",
     "type": "standard",
     "wiki_page_id": 11933452,
