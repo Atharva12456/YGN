@@ -71,7 +71,7 @@
       "birthYear": "1965",
       "chamber": "House of Representatives",
       "cosponsoredLegislation": {
-        "count": 5068,
+        "count": 5069,
         "url": "https://api.congress.gov/v3/member/S000510/cosponsored-legislation"
       },
       "currentMember": true,
@@ -298,18 +298,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 70.7,
-        "value": 0.4823,
+        "score": 67.9,
+        "value": 0.4532,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 87.8,
-        "value": 0.4246,
+        "score": 88.9,
+        "value": 0.448,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 83.6,
-        "value": 0.6787,
+        "score": 83.3,
+        "value": 0.6725,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -318,8 +318,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 63.1,
-        "value": 0.0774,
+        "score": 63.4,
+        "value": 0.079,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -330,29 +330,29 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 77.2,
+    "financeScore": 76.7,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 115560.24,
+          "amount": 122330.29,
           "label": "Small individual (unitemized)",
-          "share": 0.052509584649184704
+          "share": 0.053122212072973525
         },
         {
-          "amount": 1378019.97,
+          "amount": 1426312.93,
           "label": "Large individual (itemized)",
-          "share": 0.626160487923718
+          "share": 0.619379696965357
         },
         {
-          "amount": 707000.0,
+          "amount": 754000.0,
           "label": "PAC / other committees",
-          "share": 0.32125475290613437
+          "share": 0.3274262482580728
         },
         {
           "amount": 165.44,
           "label": "Political party committees",
-          "share": 7.51745209629291e-05
+          "share": 7.184270359657237e-05
         },
         {
           "amount": 0.0,
@@ -370,50 +370,50 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 627352.11,
+        "cashOnHand": 598214.12,
         "debts": 0.0,
-        "disbursements": 2145451.5,
-        "individualContributions": 1493580.21,
-        "receipts": 2202050.79
+        "disbursements": 2279272.26,
+        "individualContributions": 1548643.22,
+        "receipts": 2306733.56
       }
     },
-    "generated_at": "2026-11-26T16:56:21.413383+00:00",
-    "grade": "D+",
+    "generated_at": "2026-12-22T10:17:09.677925+00:00",
+    "grade": "D",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling.",
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 67.2,
+    "score": 66.7,
     "source": "fec_live",
     "stockPenalty": 10,
     "stockPtrCount": 1,
-    "updated_at": "2026-11-26T16:56:27.354730+00:00"
+    "updated_at": "2026-12-22T10:18:12.972994+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "S000510",
     "breakdown": [
       {
-        "amount": 115560.24,
+        "amount": 122330.29,
         "label": "Small individual (unitemized)",
-        "share": 0.052509584649184704
+        "share": 0.053122212072973525
       },
       {
-        "amount": 1378019.97,
+        "amount": 1426312.93,
         "label": "Large individual (itemized)",
-        "share": 0.626160487923718
+        "share": 0.619379696965357
       },
       {
-        "amount": 707000.0,
+        "amount": 754000.0,
         "label": "PAC / other committees",
-        "share": 0.32125475290613437
+        "share": 0.3274262482580728
       },
       {
         "amount": 165.44,
         "label": "Political party committees",
-        "share": 7.51745209629291e-05
+        "share": 7.184270359657237e-05
       },
       {
         "amount": 0.0,
@@ -442,18 +442,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 70.7,
-          "value": 0.4823,
+          "score": 67.9,
+          "value": 0.4532,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 87.8,
-          "value": 0.4246,
+          "score": 88.9,
+          "value": 0.448,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 83.6,
-          "value": 0.6787,
+          "score": 83.3,
+          "value": 0.6725,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -462,8 +462,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 63.1,
-          "value": 0.0774,
+          "score": 63.4,
+          "value": 0.079,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -474,32 +474,32 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 77.2,
-      "generated_at": "2026-11-26T16:56:21.413383+00:00",
-      "grade": "D+",
+      "financeScore": 76.7,
+      "generated_at": "2026-12-22T10:17:09.677925+00:00",
+      "grade": "D",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling.",
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 67.2,
+      "score": 66.7,
       "source": "fec_live",
       "stockPenalty": 10,
       "stockPtrCount": 1,
-      "updated_at": "2026-11-26T16:56:27.354730+00:00"
+      "updated_at": "2026-12-22T10:18:12.972994+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 627352.11,
+      "cashOnHand": 598214.12,
       "debts": 0.0,
-      "disbursements": 2145451.5,
-      "individualContributions": 1493580.21,
-      "receipts": 2202050.79
+      "disbursements": 2279272.26,
+      "individualContributions": 1548643.22,
+      "receipts": 2306733.56
     }
   },
-  "generated_at": "2026-12-21T11:12:46.144891+00:00",
+  "generated_at": "2026-12-22T10:47:55.654550+00:00",
   "history": {
     "bioguideId": "S000510",
     "birthYear": "1965",
@@ -680,7 +680,7 @@
     "birthYear": "1965",
     "chamber": "House of Representatives",
     "cosponsoredLegislation": {
-      "count": 5068,
+      "count": 5069,
       "url": "https://api.congress.gov/v3/member/S000510/cosponsored-legislation"
     },
     "currentMember": true,

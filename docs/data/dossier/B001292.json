@@ -171,7 +171,7 @@
         }
       ],
       "sponsoredLegislation": {
-        "count": 279,
+        "count": 283,
         "url": "https://api.congress.gov/v3/member/B001292/sponsored-legislation"
       },
       "state": "Virginia",
@@ -258,8 +258,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 59.8,
-        "value": 0.369,
+        "score": 60.8,
+        "value": 0.3796,
         "weight": 0.2
       },
       "in_state_support": {
@@ -268,8 +268,8 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 84.0,
-        "value": 0.6862,
+        "score": 83.4,
+        "value": 0.6748,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -278,8 +278,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 61.6,
-        "value": 0.0695,
+        "score": 62.0,
+        "value": 0.0715,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -290,24 +290,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 75.4,
+    "financeScore": 75.6,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 120365.86,
+          "amount": 126236.44,
           "label": "Small individual (unitemized)",
-          "share": 0.0477122822753961
+          "share": 0.048281050328643015
         },
         {
-          "amount": 1610627.85,
+          "amount": 1638130.25,
           "label": "Large individual (itemized)",
-          "share": 0.638442915788699
+          "share": 0.6265278793122062
         },
         {
-          "amount": 791750.0,
+          "amount": 850250.0,
           "label": "PAC / other committees",
-          "share": 0.3138448019359049
+          "share": 0.3251910703591508
         },
         {
           "amount": 0.0,
@@ -330,14 +330,14 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 848726.77,
+        "cashOnHand": 849937.96,
         "debts": 0.0,
-        "disbursements": 2237816.32,
-        "individualContributions": 1730993.71,
-        "receipts": 2529480.41
+        "disbursements": 2331017.46,
+        "individualContributions": 1764366.69,
+        "receipts": 2623892.74
       }
     },
-    "generated_at": "2026-11-26T13:09:33.312331+00:00",
+    "generated_at": "2026-12-22T10:17:09.677925+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -345,30 +345,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 33.4,
+    "score": 33.6,
     "source": "fec_live",
     "stockPenalty": 42,
     "stockPtrCount": 14,
-    "updated_at": "2026-11-26T13:12:56.095126+00:00"
+    "updated_at": "2026-12-22T10:17:19.238686+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "B001292",
     "breakdown": [
       {
-        "amount": 120365.86,
+        "amount": 126236.44,
         "label": "Small individual (unitemized)",
-        "share": 0.0477122822753961
+        "share": 0.048281050328643015
       },
       {
-        "amount": 1610627.85,
+        "amount": 1638130.25,
         "label": "Large individual (itemized)",
-        "share": 0.638442915788699
+        "share": 0.6265278793122062
       },
       {
-        "amount": 791750.0,
+        "amount": 850250.0,
         "label": "PAC / other committees",
-        "share": 0.3138448019359049
+        "share": 0.3251910703591508
       },
       {
         "amount": 0.0,
@@ -402,8 +402,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 59.8,
-          "value": 0.369,
+          "score": 60.8,
+          "value": 0.3796,
           "weight": 0.2
         },
         "in_state_support": {
@@ -412,8 +412,8 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 84.0,
-          "value": 0.6862,
+          "score": 83.4,
+          "value": 0.6748,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -422,8 +422,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 61.6,
-          "value": 0.0695,
+          "score": 62.0,
+          "value": 0.0715,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -434,8 +434,8 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 75.4,
-      "generated_at": "2026-11-26T13:09:33.312331+00:00",
+      "financeScore": 75.6,
+      "generated_at": "2026-12-22T10:17:09.677925+00:00",
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -443,23 +443,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 33.4,
+      "score": 33.6,
       "source": "fec_live",
       "stockPenalty": 42,
       "stockPtrCount": 14,
-      "updated_at": "2026-11-26T13:12:56.095126+00:00"
+      "updated_at": "2026-12-22T10:17:19.238686+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 848726.77,
+      "cashOnHand": 849937.96,
       "debts": 0.0,
-      "disbursements": 2237816.32,
-      "individualContributions": 1730993.71,
-      "receipts": 2529480.41
+      "disbursements": 2331017.46,
+      "individualContributions": 1764366.69,
+      "receipts": 2623892.74
     }
   },
-  "generated_at": "2026-12-18T10:02:47.340915+00:00",
+  "generated_at": "2026-12-22T10:47:55.654550+00:00",
   "history": {
     "bioguideId": "B001292",
     "birthYear": "1950",
@@ -626,7 +626,7 @@
       }
     ],
     "sponsoredLegislation": {
-      "count": 279,
+      "count": 283,
       "url": "https://api.congress.gov/v3/member/B001292/sponsored-legislation"
     },
     "state": "Virginia",
@@ -707,7 +707,6 @@
   },
   "wiki": {
     "extract": "Donald Sternoff Beyer Jr. is an American politician, businessman, and diplomat serving as the U.S. representative for Virginia's 8th congressional district since 2015. A member of the Democratic Party, Beyer served as United States ambassador to Switzerland and Liechtenstein from 2009 to 2013.",
-    "generated_at": "2026-09-22T08:48:20.722105+00:00",
     "source": "wikipedia",
     "summary": "Donald Sternoff Beyer Jr. is an American politician, businessman, and diplomat serving as the U.S. representative for Virginia's 8th congressional district since 2015. A member of the Democratic Party, Beyer served as United States ambassador to Switzerland and Liechtenstein from 2009 to 2013.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Rep._Don_Beyer%2C_official_portrait_%28118th_Congress%29.jpg/330px-Rep._Don_Beyer%2C_official_portrait_%28118th_Congress%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
