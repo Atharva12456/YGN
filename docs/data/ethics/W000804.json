@@ -20,8 +20,8 @@
       "weight": 0.1
     },
     "pac_independence": {
-      "score": 71.7,
-      "value": 0.5638,
+      "score": 71.8,
+      "value": 0.5648,
       "weight": 0.25
     },
     "self_party_independence": {
@@ -30,8 +30,8 @@
       "weight": 0.15
     },
     "small_donor": {
-      "score": 54.6,
-      "value": 0.0425,
+      "score": 54.2,
+      "value": 0.0418,
       "weight": 0.3
     },
     "stock_conflict": {
@@ -42,24 +42,24 @@
     }
   },
   "cycle": 2026,
-  "financeScore": 64.8,
+  "financeScore": 64.7,
   "funding": {
     "available": true,
     "breakdown": [
       {
-        "amount": 82980.81,
+        "amount": 93490.02,
         "label": "Small individual (unitemized)",
-        "share": 0.023963271576675178
+        "share": 0.02358274606552715
       },
       {
-        "amount": 1869396.09,
+        "amount": 2145438.34,
         "label": "Large individual (itemized)",
-        "share": 0.539845853385195
+        "share": 0.5411842629990463
       },
       {
-        "amount": 1510456.2,
+        "amount": 1725411.49,
         "label": "PAC / other committees",
-        "share": 0.43619087503812987
+        "share": 0.4352329909354265
       },
       {
         "amount": 0.0,
@@ -82,14 +82,14 @@
     },
     "cycle": 2026,
     "totals": {
-      "cashOnHand": 797346.03,
+      "cashOnHand": 180918.79,
       "debts": 0.0,
-      "disbursements": 6011223.42,
-      "individualContributions": 1952376.9,
-      "receipts": 5432689.32
+      "disbursements": 7281564.45,
+      "individualContributions": 2238928.36,
+      "receipts": 6086603.11
     }
   },
-  "generated_at": "2026-11-26T13:09:33.312331+00:00",
+  "generated_at": "2026-12-22T10:17:09.677925+00:00",
   "grade": "F",
   "method": "campaign_finance_stock_v4",
   "notes": [
@@ -97,9 +97,9 @@
     "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
   ],
   "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-  "score": 54.8,
+  "score": 54.7,
   "source": "fec_live",
   "stockPenalty": 10,
   "stockPtrCount": 1,
-  "updated_at": "2026-11-26T13:13:25.631594+00:00"
+  "updated_at": "2026-12-22T10:17:58.413564+00:00"
 }

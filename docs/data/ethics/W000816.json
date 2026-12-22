@@ -15,13 +15,13 @@
       "weight": 0.2
     },
     "in_state_support": {
-      "score": 98.5,
-      "value": 0.9677,
+      "score": 98.4,
+      "value": 0.9624,
       "weight": 0.1
     },
     "pac_independence": {
-      "score": 41.6,
-      "value": 0.1299,
+      "score": 41.8,
+      "value": 0.1339,
       "weight": 0.25
     },
     "self_party_independence": {
@@ -30,8 +30,8 @@
       "weight": 0.15
     },
     "small_donor": {
-      "score": 41.0,
-      "value": 0.013,
+      "score": 40.6,
+      "value": 0.0122,
       "weight": 0.3
     },
     "stock_conflict": {
@@ -47,19 +47,19 @@
     "available": true,
     "breakdown": [
       {
-        "amount": 1138.17,
+        "amount": 1197.2,
         "label": "Small individual (unitemized)",
-        "share": 0.0016935273603609193
+        "share": 0.001627730236371257
       },
       {
-        "amount": 86154.46,
+        "amount": 97277.51,
         "label": "Large individual (itemized)",
-        "share": 0.12819256809362434
+        "share": 0.1322598933727926
       },
       {
-        "amount": 584778.0,
+        "amount": 637028.0,
         "label": "PAC / other committees",
-        "share": 0.8701139045460148
+        "share": 0.8661123763908362
       },
       {
         "amount": 0.0,
@@ -82,14 +82,14 @@
     },
     "cycle": 2026,
     "totals": {
-      "cashOnHand": 1205150.83,
+      "cashOnHand": 1181258.56,
       "debts": 0.0,
-      "disbursements": 1020983.22,
-      "individualContributions": 87292.63,
-      "receipts": 1654633.09
+      "disbursements": 1109823.46,
+      "individualContributions": 98474.71,
+      "receipts": 1719581.06
     }
   },
-  "generated_at": "2026-11-26T13:09:33.312331+00:00",
+  "generated_at": "2026-12-22T10:17:09.677925+00:00",
   "grade": "F",
   "method": "campaign_finance_stock_v4",
   "notes": [
@@ -101,5 +101,5 @@
   "source": "fec_live",
   "stockPenalty": 10,
   "stockPtrCount": 2,
-  "updated_at": "2026-11-26T13:13:12.487817+00:00"
+  "updated_at": "2026-12-22T10:17:44.269327+00:00"
 }
