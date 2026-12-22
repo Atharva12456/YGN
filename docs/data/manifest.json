@@ -1,22 +1,53 @@
 {
-  "bill_details": 0,
+  "bill_details": 40,
   "congress": 119,
   "current_member": true,
-  "debt_metric": false,
-  "descriptions": 0,
-  "details": 0,
-  "dossiers": 0,
-  "errors": [],
+  "debt_metric": true,
+  "descriptions": 538,
+  "details": 532,
+  "dossiers": 532,
+  "errors": [
+    {
+      "bioguideId": "R000621",
+      "error": "Congress.gov request failed for /member/R000621.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "M001157",
+      "error": "Congress.gov request failed for /member/M001157.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "P000621",
+      "error": "Congress.gov request failed for /member/P000621.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "M001236",
+      "error": "Congress.gov request failed for /member/M001236.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "M001234",
+      "error": "Congress.gov request failed for /member/M001234.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "B001324",
+      "error": "Congress.gov request failed for /member/B001324.",
+      "stage": "detail"
+    }
+  ],
   "ethics": 538,
   "ethics_fallback": 47,
-  "ethics_sweep_cursor": "C001063",
-  "fallback_descriptions": 0,
+  "ethics_sweep_cursor": "F000468",
+  "fallback_descriptions": 3,
   "fec_scored_this_run": 10,
-  "generated_at": "2026-12-22T10:17:09.677925+00:00",
+  "generated_at": "2026-12-22T10:47:55.654550+00:00",
   "member_score_index": true,
   "members": 538,
-  "nominate": 0,
-  "recent_bills": false,
+  "nominate": 533,
+  "recent_bills": true,
   "roster_summary": {
     "by_chamber": {
       "House": 438,
@@ -53,6 +84,6 @@
       }
     }
   },
-  "wiki": 0,
-  "wiki_reused": 0
+  "wiki": 535,
+  "wiki_reused": 134
 }
