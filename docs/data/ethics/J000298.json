@@ -10,18 +10,18 @@
   },
   "components": {
     "donor_diversity": {
-      "score": 79.2,
-      "value": 0.5706,
+      "score": 80.2,
+      "value": 0.5811,
       "weight": 0.2
     },
     "in_state_support": {
       "score": 96.4,
-      "value": 0.6651,
+      "value": 0.6613,
       "weight": 0.1
     },
     "pac_independence": {
-      "score": 94.5,
-      "value": 0.8729,
+      "score": 94.3,
+      "value": 0.8703,
       "weight": 0.25
     },
     "self_party_independence": {
@@ -31,7 +31,7 @@
     },
     "small_donor": {
       "score": 96.6,
-      "value": 0.4597,
+      "value": 0.46,
       "weight": 0.3
     },
     "stock_conflict": {
@@ -42,29 +42,29 @@
     }
   },
   "cycle": 2026,
-  "financeScore": 92.5,
+  "financeScore": 92.6,
   "funding": {
     "available": true,
     "breakdown": [
       {
-        "amount": 1144054.79,
+        "amount": 1207041.78,
         "label": "Small individual (unitemized)",
-        "share": 0.4012164897564955
+        "share": 0.4003619119873445
       },
       {
-        "amount": 1344859.75,
+        "amount": 1416784.38,
         "label": "Large individual (itemized)",
-        "share": 0.4716381705021296
+        "share": 0.4699311263696311
       },
       {
-        "amount": 361937.5,
+        "amount": 390437.5,
         "label": "PAC / other committees",
-        "share": 0.12693036603713848
+        "share": 0.12950363989186756
       },
       {
         "amount": 612.99,
         "label": "Political party committees",
-        "share": 0.00021497370423652015
+        "share": 0.000203321751156884
       },
       {
         "amount": 0.0,
@@ -82,14 +82,14 @@
     },
     "cycle": 2026,
     "totals": {
-      "cashOnHand": 1753240.92,
+      "cashOnHand": 1703363.06,
       "debts": 0.0,
-      "disbursements": 3180450.73,
-      "individualContributions": 2488914.54,
-      "receipts": 2920966.88
+      "disbursements": 3393754.53,
+      "individualContributions": 2623826.16,
+      "receipts": 3084392.82
     }
   },
-  "generated_at": "2026-11-26T13:09:33.312331+00:00",
+  "generated_at": "2026-12-22T02:41:11.799571+00:00",
   "grade": "B-",
   "method": "campaign_finance_stock_v4",
   "notes": [
@@ -97,9 +97,9 @@
     "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
   ],
   "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-  "score": 82.5,
+  "score": 82.6,
   "source": "fec_live",
   "stockPenalty": 10,
   "stockPtrCount": 1,
-  "updated_at": "2026-11-26T13:12:41.231638+00:00"
+  "updated_at": "2026-12-22T02:42:10.123067+00:00"
 }
