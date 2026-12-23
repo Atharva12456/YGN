@@ -255,56 +255,56 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 61.2,
-        "value": 0.3831,
+        "score": 56.4,
+        "value": 0.3261,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 88.5,
-        "value": 0.4385,
+        "score": 87.6,
+        "value": 0.4194,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 50.1,
-        "value": 0.296,
+        "score": 49.7,
+        "value": 0.2869,
         "weight": 0.25
       },
       "self_party_independence": {
-        "score": 38.7,
-        "value": 0.1132,
+        "score": 39.5,
+        "value": 0.1357,
         "weight": 0.15
       },
       "small_donor": {
-        "score": 39.0,
-        "value": 0.0088,
+        "score": 39.2,
+        "value": 0.0092,
         "weight": 0.3
       },
       "stock_conflict": {
         "measurable": true,
-        "note": "2 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -10 conflict-of-interest deduction.",
-        "penalty": 10,
-        "ptr_filings": 2
+        "note": "3 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -22 conflict-of-interest deduction.",
+        "penalty": 22,
+        "ptr_filings": 3
       }
     },
     "cycle": 2026,
-    "financeScore": 51.1,
+    "financeScore": 50.1,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 2872.12,
+          "amount": 3033.21,
           "label": "Small individual (unitemized)",
-          "share": 0.0025996656310738734
+          "share": 0.0026353402673808535
         },
         {
-          "amount": 324181.5,
+          "amount": 327191.5,
           "label": "Large individual (itemized)",
-          "share": 0.29342907113211664
+          "share": 0.284273405103749
         },
         {
-          "amount": 777750.0,
+          "amount": 820750.0,
           "label": "PAC / other committees",
-          "share": 0.7039712632368094
+          "share": 0.7130912546288702
         },
         {
           "amount": 0.0,
@@ -314,7 +314,7 @@
         {
           "amount": 650000.0,
           "label": "Self-funding & candidate loans",
-          "share": 0.5883398535569606
+          "share": 0.5647387334861598
         }
       ],
       "candidate": {
@@ -327,14 +327,14 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 85603.37,
+        "cashOnHand": 51187.21,
         "debts": 0.0,
-        "disbursements": 1708691.64,
-        "individualContributions": 327053.62,
-        "receipts": 1774179.99
+        "disbursements": 1789278.89,
+        "individualContributions": 330224.71,
+        "receipts": 1820351.08
       }
     },
-    "generated_at": "2026-11-27T01:44:37.537233+00:00",
+    "generated_at": "2026-12-22T19:21:05.115161+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -342,30 +342,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 41.1,
+    "score": 28.1,
     "source": "fec_live",
-    "stockPenalty": 10,
-    "stockPtrCount": 2,
-    "updated_at": "2026-11-27T01:44:48.284266+00:00"
+    "stockPenalty": 22,
+    "stockPtrCount": 3,
+    "updated_at": "2026-12-22T19:21:49.395150+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "T000480",
     "breakdown": [
       {
-        "amount": 2872.12,
+        "amount": 3033.21,
         "label": "Small individual (unitemized)",
-        "share": 0.0025996656310738734
+        "share": 0.0026353402673808535
       },
       {
-        "amount": 324181.5,
+        "amount": 327191.5,
         "label": "Large individual (itemized)",
-        "share": 0.29342907113211664
+        "share": 0.284273405103749
       },
       {
-        "amount": 777750.0,
+        "amount": 820750.0,
         "label": "PAC / other committees",
-        "share": 0.7039712632368094
+        "share": 0.7130912546288702
       },
       {
         "amount": 0.0,
@@ -375,7 +375,7 @@
       {
         "amount": 650000.0,
         "label": "Self-funding & candidate loans",
-        "share": 0.5883398535569606
+        "share": 0.5647387334861598
       }
     ],
     "candidate": {
@@ -399,40 +399,40 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 61.2,
-          "value": 0.3831,
+          "score": 56.4,
+          "value": 0.3261,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 88.5,
-          "value": 0.4385,
+          "score": 87.6,
+          "value": 0.4194,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 50.1,
-          "value": 0.296,
+          "score": 49.7,
+          "value": 0.2869,
           "weight": 0.25
         },
         "self_party_independence": {
-          "score": 38.7,
-          "value": 0.1132,
+          "score": 39.5,
+          "value": 0.1357,
           "weight": 0.15
         },
         "small_donor": {
-          "score": 39.0,
-          "value": 0.0088,
+          "score": 39.2,
+          "value": 0.0092,
           "weight": 0.3
         },
         "stock_conflict": {
           "measurable": true,
-          "note": "2 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -10 conflict-of-interest deduction.",
-          "penalty": 10,
-          "ptr_filings": 2
+          "note": "3 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -22 conflict-of-interest deduction.",
+          "penalty": 22,
+          "ptr_filings": 3
         }
       },
       "cycle": 2026,
-      "financeScore": 51.1,
-      "generated_at": "2026-11-27T01:44:37.537233+00:00",
+      "financeScore": 50.1,
+      "generated_at": "2026-12-22T19:21:05.115161+00:00",
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -440,23 +440,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 41.1,
+      "score": 28.1,
       "source": "fec_live",
-      "stockPenalty": 10,
-      "stockPtrCount": 2,
-      "updated_at": "2026-11-27T01:44:48.284266+00:00"
+      "stockPenalty": 22,
+      "stockPtrCount": 3,
+      "updated_at": "2026-12-22T19:21:49.395150+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 85603.37,
+      "cashOnHand": 51187.21,
       "debts": 0.0,
-      "disbursements": 1708691.64,
-      "individualContributions": 327053.62,
-      "receipts": 1774179.99
+      "disbursements": 1789278.89,
+      "individualContributions": 330224.71,
+      "receipts": 1820351.08
     }
   },
-  "generated_at": "2026-12-22T10:47:55.654550+00:00",
+  "generated_at": "2026-12-23T10:55:33.070630+00:00",
   "history": {
     "bioguideId": "T000480",
     "birthYear": "1984",
@@ -655,7 +655,6 @@
   },
   "wiki": {
     "extract": "William Richardson Timmons IV is an American politician, prosecutor, and Air Force officer serving as the U.S. representative for South Carolina's 4th congressional district since 2019. His district is in the heart of the Upstate and includes Greenville, Spartanburg, and most of their suburbs.",
-    "generated_at": "2026-11-08T10:46:12.695829+00:00",
     "source": "wikipedia",
     "summary": "William Richardson Timmons IV is an American politician, prosecutor, and Air Force officer serving as the U.S. representative for South Carolina's 4th congressional district since 2019. His district is in the heart of the Upstate and includes Greenville, Spartanburg, and most of their suburbs.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/William_Timmons%2C_official_portrait_%28119th_Congress%29.png/330px-William_Timmons%2C_official_portrait_%28119th_Congress%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",

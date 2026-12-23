@@ -121,7 +121,7 @@
       "birthYear": "1985",
       "chamber": "House of Representatives",
       "cosponsoredLegislation": {
-        "count": 504,
+        "count": 506,
         "url": "https://api.congress.gov/v3/member/R000621/cosponsored-legislation"
       },
       "currentMember": true,
@@ -209,8 +209,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 84.4,
-        "value": 0.6435,
+        "score": 85.2,
+        "value": 0.6563,
         "weight": 0.2
       },
       "in_state_support": {
@@ -219,8 +219,8 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 86.3,
-        "value": 0.7275,
+        "score": 86.1,
+        "value": 0.724,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -229,8 +229,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 87.1,
-        "value": 0.2595,
+        "score": 87.2,
+        "value": 0.2616,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -241,24 +241,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 88.7,
+    "financeScore": 88.9,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 267142.37,
+          "amount": 280162.51,
           "label": "Small individual (unitemized)",
-          "share": 0.18879366799824834
+          "share": 0.1894230320522183
         },
         {
-          "amount": 762198.01,
+          "amount": 790712.28,
           "label": "Large individual (itemized)",
-          "share": 0.5386571888572583
+          "share": 0.5346151330473253
         },
         {
-          "amount": 385656.07,
+          "amount": 408156.07,
           "label": "PAC / other committees",
-          "share": 0.2725491431444934
+          "share": 0.27596183490045634
         },
         {
           "amount": 0.0,
@@ -281,14 +281,14 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 168665.31,
+        "cashOnHand": 120508.25,
         "debts": 0.0,
-        "disbursements": 1281973.75,
-        "individualContributions": 1029340.38,
-        "receipts": 1422767.38
+        "disbursements": 1394444.04,
+        "individualContributions": 1070874.79,
+        "receipts": 1487080.61
       }
     },
-    "generated_at": "2026-11-26T03:35:19.937338+00:00",
+    "generated_at": "2026-12-22T02:41:11.799571+00:00",
     "grade": "C+",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -296,30 +296,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 78.7,
+    "score": 78.9,
     "source": "fec_live",
     "stockPenalty": 10,
     "stockPtrCount": 1,
-    "updated_at": "2026-11-26T03:35:21.019433+00:00"
+    "updated_at": "2026-12-22T02:41:23.330100+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "R000621",
     "breakdown": [
       {
-        "amount": 267142.37,
+        "amount": 280162.51,
         "label": "Small individual (unitemized)",
-        "share": 0.18879366799824834
+        "share": 0.1894230320522183
       },
       {
-        "amount": 762198.01,
+        "amount": 790712.28,
         "label": "Large individual (itemized)",
-        "share": 0.5386571888572583
+        "share": 0.5346151330473253
       },
       {
-        "amount": 385656.07,
+        "amount": 408156.07,
         "label": "PAC / other committees",
-        "share": 0.2725491431444934
+        "share": 0.27596183490045634
       },
       {
         "amount": 0.0,
@@ -353,8 +353,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 84.4,
-          "value": 0.6435,
+          "score": 85.2,
+          "value": 0.6563,
           "weight": 0.2
         },
         "in_state_support": {
@@ -363,8 +363,8 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 86.3,
-          "value": 0.7275,
+          "score": 86.1,
+          "value": 0.724,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -373,8 +373,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 87.1,
-          "value": 0.2595,
+          "score": 87.2,
+          "value": 0.2616,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -385,8 +385,8 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 88.7,
-      "generated_at": "2026-11-26T03:35:19.937338+00:00",
+      "financeScore": 88.9,
+      "generated_at": "2026-12-22T02:41:11.799571+00:00",
       "grade": "C+",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -394,23 +394,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 78.7,
+      "score": 78.9,
       "source": "fec_live",
       "stockPenalty": 10,
       "stockPtrCount": 1,
-      "updated_at": "2026-11-26T03:35:21.019433+00:00"
+      "updated_at": "2026-12-22T02:41:23.330100+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 168665.31,
+      "cashOnHand": 120508.25,
       "debts": 0.0,
-      "disbursements": 1281973.75,
-      "individualContributions": 1029340.38,
-      "receipts": 1422767.38
+      "disbursements": 1394444.04,
+      "individualContributions": 1070874.79,
+      "receipts": 1487080.61
     }
   },
-  "generated_at": "2026-12-18T10:02:47.340915+00:00",
+  "generated_at": "2026-12-23T10:55:33.070630+00:00",
   "history": {
     "bioguideId": "R000621",
     "birthYear": "1985",
@@ -465,7 +465,7 @@
     "birthYear": "1985",
     "chamber": "House of Representatives",
     "cosponsoredLegislation": {
-      "count": 504,
+      "count": 506,
       "url": "https://api.congress.gov/v3/member/R000621/cosponsored-legislation"
     },
     "currentMember": true,
