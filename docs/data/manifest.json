@@ -1,22 +1,93 @@
 {
-  "bill_details": 0,
+  "bill_details": 40,
   "congress": 119,
   "current_member": true,
-  "debt_metric": false,
-  "descriptions": 0,
-  "details": 0,
-  "dossiers": 0,
-  "errors": [],
+  "debt_metric": true,
+  "descriptions": 538,
+  "details": 524,
+  "dossiers": 524,
+  "errors": [
+    {
+      "bioguideId": "H001095",
+      "error": "Congress.gov request failed for /member/H001095.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "H001096",
+      "error": "Congress.gov request failed for /member/H001096.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "J000298",
+      "error": "Congress.gov request failed for /member/J000298.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "H001094",
+      "error": "Congress.gov request failed for /member/H001094.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "M000194",
+      "error": "Congress.gov request failed for /member/M000194.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "R000610",
+      "error": "Congress.gov request failed for /member/R000610.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "G000604",
+      "error": "Congress.gov request failed for /member/G000604.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "B001300",
+      "error": "Congress.gov request failed for /member/B001300.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "P000608",
+      "error": "Congress.gov request failed for /member/P000608.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "M001244",
+      "error": "Congress.gov request failed for /member/M001244.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "K000394",
+      "error": "Congress.gov request failed for /member/K000394.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "R000618",
+      "error": "Congress.gov request failed for /member/R000618.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "K000383",
+      "error": "Congress.gov request failed for /member/K000383.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "H001076",
+      "error": "Congress.gov request failed for /member/H001076.",
+      "stage": "detail"
+    }
+  ],
   "ethics": 538,
   "ethics_fallback": 47,
-  "ethics_sweep_cursor": "C001067",
-  "fallback_descriptions": 0,
+  "ethics_sweep_cursor": "C001136",
+  "fallback_descriptions": 3,
   "fec_scored_this_run": 10,
-  "generated_at": "2026-12-23T10:05:52.422902+00:00",
+  "generated_at": "2026-12-23T10:55:33.070630+00:00",
   "member_score_index": true,
   "members": 538,
-  "nominate": 0,
-  "recent_bills": false,
+  "nominate": 533,
+  "recent_bills": true,
   "roster_summary": {
     "by_chamber": {
       "House": 438,
@@ -53,6 +124,6 @@
       }
     }
   },
-  "wiki": 0,
-  "wiki_reused": 0
+  "wiki": 535,
+  "wiki_reused": 134
 }
