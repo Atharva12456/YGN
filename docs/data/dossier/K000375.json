@@ -284,18 +284,18 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 91.8,
-        "value": 0.7741,
+        "score": 86.6,
+        "value": 0.6823,
         "weight": 0.2
       },
       "in_state_support": {
-        "score": 97.7,
-        "value": 0.8559,
+        "score": 97.2,
+        "value": 0.7743,
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 70.7,
-        "value": 0.5562,
+        "score": 69.3,
+        "value": 0.5438,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -304,36 +304,36 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 81.6,
-        "value": 0.1776,
+        "score": 82.0,
+        "value": 0.1799,
         "weight": 0.3
       },
       "stock_conflict": {
         "measurable": true,
-        "note": "13 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -42 conflict-of-interest deduction.",
+        "note": "14 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -42 conflict-of-interest deduction.",
         "penalty": 42,
-        "ptr_filings": 13
+        "ptr_filings": 14
       }
     },
     "cycle": 2026,
-    "financeScore": 84.7,
+    "financeScore": 83.4,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 54699.67,
+          "amount": 57670.67,
           "label": "Small individual (unitemized)",
-          "share": 0.09879120376597951
+          "share": 0.09785044065611936
         },
         {
-          "amount": 253240.01,
+          "amount": 262855.01,
           "label": "Large individual (itemized)",
-          "share": 0.45736812360309836
+          "share": 0.44598889794706154
         },
         {
-          "amount": 245750.0,
+          "amount": 268850.0,
           "label": "PAC / other committees",
-          "share": 0.44384067263092203
+          "share": 0.45616066139681904
         },
         {
           "amount": 0.0,
@@ -356,14 +356,14 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 460620.04,
+        "cashOnHand": 452237.29,
         "debts": 0.0,
-        "disbursements": 758937.14,
-        "individualContributions": 307939.68,
-        "receipts": 553689.68
+        "disbursements": 803005.89,
+        "individualContributions": 320525.68,
+        "receipts": 589375.68
       }
     },
-    "generated_at": "2026-11-28T23:41:33.912091+00:00",
+    "generated_at": "2026-12-24T10:26:23.167618+00:00",
     "grade": "F",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -371,30 +371,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 42.7,
+    "score": 41.4,
     "source": "fec_live",
     "stockPenalty": 42,
-    "stockPtrCount": 13,
-    "updated_at": "2026-11-28T23:41:36.318864+00:00"
+    "stockPtrCount": 14,
+    "updated_at": "2026-12-24T10:26:55.007464+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "K000375",
     "breakdown": [
       {
-        "amount": 54699.67,
+        "amount": 57670.67,
         "label": "Small individual (unitemized)",
-        "share": 0.09879120376597951
+        "share": 0.09785044065611936
       },
       {
-        "amount": 253240.01,
+        "amount": 262855.01,
         "label": "Large individual (itemized)",
-        "share": 0.45736812360309836
+        "share": 0.44598889794706154
       },
       {
-        "amount": 245750.0,
+        "amount": 268850.0,
         "label": "PAC / other committees",
-        "share": 0.44384067263092203
+        "share": 0.45616066139681904
       },
       {
         "amount": 0.0,
@@ -428,18 +428,18 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 91.8,
-          "value": 0.7741,
+          "score": 86.6,
+          "value": 0.6823,
           "weight": 0.2
         },
         "in_state_support": {
-          "score": 97.7,
-          "value": 0.8559,
+          "score": 97.2,
+          "value": 0.7743,
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 70.7,
-          "value": 0.5562,
+          "score": 69.3,
+          "value": 0.5438,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -448,20 +448,20 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 81.6,
-          "value": 0.1776,
+          "score": 82.0,
+          "value": 0.1799,
           "weight": 0.3
         },
         "stock_conflict": {
           "measurable": true,
-          "note": "13 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -42 conflict-of-interest deduction.",
+          "note": "14 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -42 conflict-of-interest deduction.",
           "penalty": 42,
-          "ptr_filings": 13
+          "ptr_filings": 14
         }
       },
       "cycle": 2026,
-      "financeScore": 84.7,
-      "generated_at": "2026-11-28T23:41:33.912091+00:00",
+      "financeScore": 83.4,
+      "generated_at": "2026-12-24T10:26:23.167618+00:00",
       "grade": "F",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -469,23 +469,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 42.7,
+      "score": 41.4,
       "source": "fec_live",
       "stockPenalty": 42,
-      "stockPtrCount": 13,
-      "updated_at": "2026-11-28T23:41:36.318864+00:00"
+      "stockPtrCount": 14,
+      "updated_at": "2026-12-24T10:26:55.007464+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 460620.04,
+      "cashOnHand": 452237.29,
       "debts": 0.0,
-      "disbursements": 758937.14,
-      "individualContributions": 307939.68,
-      "receipts": 553689.68
+      "disbursements": 803005.89,
+      "individualContributions": 320525.68,
+      "receipts": 589375.68
     }
   },
-  "generated_at": "2026-12-23T10:55:33.070630+00:00",
+  "generated_at": "2026-12-24T10:55:47.110288+00:00",
   "history": {
     "bioguideId": "K000375",
     "birthYear": "1952",
@@ -759,6 +759,7 @@
   },
   "wiki": {
     "extract": "William Richard Keating is an American lawyer and politician serving as the U.S. representative for Massachusetts's 9th congressional district since 2013. A member of the Democratic Party, he first entered Congress in 2011, representing Massachusetts's 10th congressional district until redistricting.",
+    "generated_at": "2026-10-01T10:27:29.316564+00:00",
     "source": "wikipedia",
     "summary": "William Richard Keating is an American lawyer and politician serving as the U.S. representative for Massachusetts's 9th congressional district since 2013. A member of the Democratic Party, he first entered Congress in 2011, representing Massachusetts's 10th congressional district until redistricting.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bill_Keating_portrait_%28118th_Congress%29.jpg/330px-Bill_Keating_portrait_%28118th_Congress%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",

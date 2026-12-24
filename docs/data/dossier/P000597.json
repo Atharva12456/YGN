@@ -283,8 +283,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 75.4,
-        "value": 0.5313,
+        "score": 78.6,
+        "value": 0.5642,
         "weight": 0.2
       },
       "in_state_support": {
@@ -293,8 +293,8 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 57.1,
-        "value": 0.4318,
+        "score": 56.5,
+        "value": 0.4212,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -303,8 +303,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 92.8,
-        "value": 0.3495,
+        "score": 92.3,
+        "value": 0.3416,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -315,24 +315,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 80.2,
+    "financeScore": 80.5,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 81268.14,
+          "amount": 84429.73,
           "label": "Small individual (unitemized)",
-          "share": 0.15089218928726716
+          "share": 0.143912089221758
         },
         {
-          "amount": 151266.0,
+          "amount": 162696.0,
           "label": "Large individual (itemized)",
-          "share": 0.28085862312989757
+          "share": 0.27731844301791725
         },
         {
-          "amount": 306050.0,
+          "amount": 339550.0,
           "label": "PAC / other committees",
-          "share": 0.5682491875828353
+          "share": 0.5787694677603248
         },
         {
           "amount": 0.0,
@@ -355,14 +355,13 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 320049.11,
+        "cashOnHand": 332191.24,
         "debts": 20000.0,
-        "disbursements": 646706.82,
-        "individualContributions": 232534.14,
-        "receipts": 551077.7
+        "disbursements": 682656.82,
+        "individualContributions": 247125.73,
+        "receipts": 599169.83
       }
     },
-    "generated_at": "2026-11-28T23:41:33.912091+00:00",
     "grade": "C-",
     "method": "campaign_finance_stock_v4",
     "notes": [
@@ -370,30 +369,30 @@
       "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 70.2,
+    "score": 70.5,
     "source": "fec_live",
     "stockPenalty": 10,
     "stockPtrCount": 2,
-    "updated_at": "2026-11-28T23:41:40.128374+00:00"
+    "updated_at": "2026-12-24T11:07:56.407549+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "P000597",
     "breakdown": [
       {
-        "amount": 81268.14,
+        "amount": 84429.73,
         "label": "Small individual (unitemized)",
-        "share": 0.15089218928726716
+        "share": 0.143912089221758
       },
       {
-        "amount": 151266.0,
+        "amount": 162696.0,
         "label": "Large individual (itemized)",
-        "share": 0.28085862312989757
+        "share": 0.27731844301791725
       },
       {
-        "amount": 306050.0,
+        "amount": 339550.0,
         "label": "PAC / other committees",
-        "share": 0.5682491875828353
+        "share": 0.5787694677603248
       },
       {
         "amount": 0.0,
@@ -427,8 +426,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 75.4,
-          "value": 0.5313,
+          "score": 78.6,
+          "value": 0.5642,
           "weight": 0.2
         },
         "in_state_support": {
@@ -437,8 +436,8 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 57.1,
-          "value": 0.4318,
+          "score": 56.5,
+          "value": 0.4212,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -447,8 +446,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 92.8,
-          "value": 0.3495,
+          "score": 92.3,
+          "value": 0.3416,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -459,8 +458,7 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 80.2,
-      "generated_at": "2026-11-28T23:41:33.912091+00:00",
+      "financeScore": 80.5,
       "grade": "C-",
       "method": "campaign_finance_stock_v4",
       "notes": [
@@ -468,23 +466,23 @@
         "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 70.2,
+      "score": 70.5,
       "source": "fec_live",
       "stockPenalty": 10,
       "stockPtrCount": 2,
-      "updated_at": "2026-11-28T23:41:40.128374+00:00"
+      "updated_at": "2026-12-24T11:07:56.407549+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 320049.11,
+      "cashOnHand": 332191.24,
       "debts": 20000.0,
-      "disbursements": 646706.82,
-      "individualContributions": 232534.14,
-      "receipts": 551077.7
+      "disbursements": 682656.82,
+      "individualContributions": 247125.73,
+      "receipts": 599169.83
     }
   },
-  "generated_at": "2026-12-23T10:55:33.070630+00:00",
+  "generated_at": "2026-12-24T10:55:47.110288+00:00",
   "history": {
     "bioguideId": "P000597",
     "birthYear": "1955",
@@ -773,7 +771,6 @@
   },
   "wiki": {
     "extract": "Chellie Marie Pingree is an American politician serving as the U.S. representative for Maine's 1st congressional district since 2009. Her district includes most of the southern part of the state, centered on Greater Portland.",
-    "generated_at": "2026-10-07T10:34:43.725651+00:00",
     "source": "wikipedia",
     "summary": "Chellie Marie Pingree is an American politician serving as the U.S. representative for Maine's 1st congressional district since 2009. Her district includes most of the southern part of the state, centered on Greater Portland.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/CPingree_Portrait_202203.jpg/330px-CPingree_Portrait_202203.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
