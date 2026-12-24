@@ -10,18 +10,18 @@
   },
   "components": {
     "donor_diversity": {
-      "score": 41.5,
-      "value": 0.0989,
+      "score": 42.5,
+      "value": 0.1143,
       "weight": 0.2
     },
     "in_state_support": {
-      "score": 92.3,
-      "value": 0.5203,
+      "score": 91.9,
+      "value": 0.512,
       "weight": 0.1
     },
     "pac_independence": {
-      "score": 46.0,
-      "value": 0.2145,
+      "score": 45.8,
+      "value": 0.2118,
       "weight": 0.25
     },
     "self_party_independence": {
@@ -30,8 +30,8 @@
       "weight": 0.15
     },
     "small_donor": {
-      "score": 39.1,
-      "value": 0.0089,
+      "score": 38.9,
+      "value": 0.0086,
       "weight": 0.3
     },
     "stock_conflict": {
@@ -47,19 +47,19 @@
     "available": true,
     "breakdown": [
       {
-        "amount": 3923.65,
+        "amount": 3932.59,
         "label": "Small individual (unitemized)",
-        "share": 0.0019036243505558459
+        "share": 0.0018111274357287376
       },
       {
-        "amount": 438223.55,
+        "amount": 455916.55,
         "label": "Large individual (itemized)",
-        "share": 0.21261147675430458
+        "share": 0.20996924980936044
       },
       {
-        "amount": 1619000.0,
+        "amount": 1711500.0,
         "label": "PAC / other committees",
-        "share": 0.7854848988951396
+        "share": 0.7882196227549108
       },
       {
         "amount": 0.0,
@@ -82,14 +82,14 @@
     },
     "cycle": 2026,
     "totals": {
-      "cashOnHand": 1101567.09,
+      "cashOnHand": 1054381.93,
       "debts": 0.0,
-      "disbursements": 2073259.02,
-      "individualContributions": 442147.2,
-      "receipts": 2246593.11
+      "disbursements": 2243335.82,
+      "individualContributions": 459849.14,
+      "receipts": 2369484.75
     }
   },
-  "generated_at": "2026-11-28T23:41:33.912091+00:00",
+  "generated_at": "2026-12-24T10:26:23.167618+00:00",
   "grade": "F",
   "method": "campaign_finance_stock_v4",
   "notes": [
@@ -101,5 +101,5 @@
   "source": "fec_live",
   "stockPenalty": 22,
   "stockPtrCount": 4,
-  "updated_at": "2026-11-28T23:41:37.752335+00:00"
+  "updated_at": "2026-12-24T10:26:58.266242+00:00"
 }
