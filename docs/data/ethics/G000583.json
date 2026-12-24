@@ -10,8 +10,8 @@
   },
   "components": {
     "donor_diversity": {
-      "score": 46.5,
-      "value": 0.1755,
+      "score": 48.0,
+      "value": 0.198,
       "weight": 0.2
     },
     "in_state_support": {
@@ -20,8 +20,8 @@
       "weight": 0.1
     },
     "pac_independence": {
-      "score": 86.9,
-      "value": 0.7381,
+      "score": 86.4,
+      "value": 0.729,
       "weight": 0.25
     },
     "self_party_independence": {
@@ -30,36 +30,36 @@
       "weight": 0.15
     },
     "small_donor": {
-      "score": 38.6,
-      "value": 0.0077,
+      "score": 38.9,
+      "value": 0.0085,
       "weight": 0.3
     },
     "stock_conflict": {
       "measurable": true,
-      "note": "23 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
+      "note": "24 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
       "penalty": 50,
-      "ptr_filings": 23
+      "ptr_filings": 24
     }
   },
   "cycle": 2026,
-  "financeScore": 64.0,
+  "financeScore": 64.2,
   "funding": {
     "available": true,
     "breakdown": [
       {
-        "amount": 27155.6,
+        "amount": 30561.04,
         "label": "Small individual (unitemized)",
-        "share": 0.005710892200072787
+        "share": 0.006170161152240159
       },
       {
-        "amount": 3482598.25,
+        "amount": 3580176.52,
         "label": "Large individual (itemized)",
-        "share": 0.7323993276492561
+        "share": 0.722824422266597
       },
       {
-        "amount": 1245300.01,
+        "amount": 1342300.01,
         "label": "PAC / other committees",
-        "share": 0.2618897801506711
+        "share": 0.27100541658116273
       },
       {
         "amount": 0.0,
@@ -82,14 +82,14 @@
     },
     "cycle": 2026,
     "totals": {
-      "cashOnHand": 13531046.78,
+      "cashOnHand": 13736890.93,
       "debts": 0.0,
-      "disbursements": 12970258.43,
-      "individualContributions": 3509753.85,
-      "receipts": 5788812.15
+      "disbursements": 13077726.97,
+      "individualContributions": 3610737.56,
+      "receipts": 6102124.84
     }
   },
-  "generated_at": "2026-11-28T12:22:19.330384+00:00",
+  "generated_at": "2026-12-24T01:29:36.411268+00:00",
   "grade": "F",
   "method": "campaign_finance_stock_v4",
   "notes": [
@@ -97,9 +97,9 @@
     "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
   ],
   "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-  "score": 14.0,
+  "score": 14.2,
   "source": "fec_live",
   "stockPenalty": 50,
-  "stockPtrCount": 23,
-  "updated_at": "2026-11-28T12:27:13.391455+00:00"
+  "stockPtrCount": 24,
+  "updated_at": "2026-12-24T01:29:44.393434+00:00"
 }
