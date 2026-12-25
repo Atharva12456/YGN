@@ -10,18 +10,18 @@
   },
   "components": {
     "donor_diversity": {
-      "score": 59.7,
-      "value": 0.3674,
+      "score": 59.4,
+      "value": 0.3649,
       "weight": 0.2
     },
     "in_state_support": {
-      "score": 95.9,
-      "value": 0.5985,
+      "score": 96.0,
+      "value": 0.6014,
       "weight": 0.1
     },
     "pac_independence": {
-      "score": 88.2,
-      "value": 0.7605,
+      "score": 88.0,
+      "value": 0.7565,
       "weight": 0.25
     },
     "self_party_independence": {
@@ -30,8 +30,8 @@
       "weight": 0.15
     },
     "small_donor": {
-      "score": 84.8,
-      "value": 0.2245,
+      "score": 85.0,
+      "value": 0.2277,
       "weight": 0.3
     },
     "stock_conflict": {
@@ -47,24 +47,24 @@
     "available": true,
     "breakdown": [
       {
-        "amount": 943503.13,
+        "amount": 979051.85,
         "label": "Small individual (unitemized)",
-        "share": 0.17069635984915216
+        "share": 0.17229585973541023
       },
       {
-        "amount": 3260096.91,
+        "amount": 3319939.81,
         "label": "Large individual (itemized)",
-        "share": 0.5898090399471903
+        "share": 0.5842508584542939
       },
       {
-        "amount": 1316335.48,
+        "amount": 1375954.44,
         "label": "PAC / other committees",
-        "share": 0.23814830882043436
+        "share": 0.2421437160826109
       },
       {
         "amount": 7441.46,
         "label": "Political party committees",
-        "share": 0.0013462913832231504
+        "share": 0.0013095657276850719
       },
       {
         "amount": 0.0,
@@ -82,14 +82,14 @@
     },
     "cycle": 2026,
     "totals": {
-      "cashOnHand": 2682392.26,
+      "cashOnHand": 1960120.76,
       "debts": 25000.0,
-      "disbursements": 3633122.65,
-      "individualContributions": 4203600.04,
-      "receipts": 5988192.12
+      "disbursements": 4539228.13,
+      "individualContributions": 4298991.66,
+      "receipts": 6172026.1
     }
   },
-  "generated_at": "2026-11-30T00:19:19.615271+00:00",
+  "generated_at": "2026-12-25T10:37:44.000586+00:00",
   "grade": "C",
   "method": "campaign_finance_stock_v4",
   "notes": [
@@ -101,5 +101,5 @@
   "source": "fec_live",
   "stockPenalty": 10,
   "stockPtrCount": 1,
-  "updated_at": "2026-11-30T00:19:25.483550+00:00"
+  "updated_at": "2026-12-25T10:38:35.972467+00:00"
 }
