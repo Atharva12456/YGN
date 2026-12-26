@@ -338,8 +338,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 64.0,
-        "value": 0.4126,
+        "score": 67.0,
+        "value": 0.4442,
         "weight": 0.2
       },
       "in_state_support": {
@@ -348,8 +348,8 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 62.1,
-        "value": 0.4842,
+        "score": 60.7,
+        "value": 0.4722,
         "weight": 0.25
       },
       "self_party_independence": {
@@ -358,8 +358,8 @@
         "weight": 0.15
       },
       "small_donor": {
-        "score": 67.4,
-        "value": 0.101,
+        "score": 67.6,
+        "value": 0.1023,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -370,24 +370,24 @@
       }
     },
     "cycle": 2026,
-    "financeScore": 71.8,
+    "financeScore": 72.1,
     "funding": {
       "available": true,
       "breakdown": [
         {
-          "amount": 72383.73,
+          "amount": 77574.23,
           "label": "Small individual (unitemized)",
-          "share": 0.048896666887741885
+          "share": 0.04828303752098862
         },
         {
-          "amount": 644444.93,
+          "amount": 681069.61,
           "label": "Large individual (itemized)",
-          "share": 0.4353355245675256
+          "share": 0.4239050717491503
         },
         {
-          "amount": 763512.12,
+          "amount": 848012.12,
           "label": "PAC / other committees",
-          "share": 0.5157678085447325
+          "share": 0.527811890729861
         },
         {
           "amount": 0.0,
@@ -410,44 +410,44 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 83415.12,
+        "cashOnHand": 79368.6,
         "debts": 0.0,
-        "disbursements": 1765031.64,
-        "individualContributions": 716828.66,
-        "receipts": 1622998.67
+        "disbursements": 1895393.34,
+        "individualContributions": 758643.84,
+        "receipts": 1749313.85
       }
     },
-    "generated_at": "2026-11-30T14:28:07.556751+00:00",
+    "generated_at": "2026-12-25T18:44:09.844085+00:00",
     "grade": "C-",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 71.8,
+    "score": 72.1,
     "source": "fec_live",
     "stockPenalty": 0,
     "stockPtrCount": 0,
-    "updated_at": "2026-11-30T14:37:30.898690+00:00"
+    "updated_at": "2026-12-25T18:44:55.750584+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "D000216",
     "breakdown": [
       {
-        "amount": 72383.73,
+        "amount": 77574.23,
         "label": "Small individual (unitemized)",
-        "share": 0.048896666887741885
+        "share": 0.04828303752098862
       },
       {
-        "amount": 644444.93,
+        "amount": 681069.61,
         "label": "Large individual (itemized)",
-        "share": 0.4353355245675256
+        "share": 0.4239050717491503
       },
       {
-        "amount": 763512.12,
+        "amount": 848012.12,
         "label": "PAC / other committees",
-        "share": 0.5157678085447325
+        "share": 0.527811890729861
       },
       {
         "amount": 0.0,
@@ -481,8 +481,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 64.0,
-          "value": 0.4126,
+          "score": 67.0,
+          "value": 0.4442,
           "weight": 0.2
         },
         "in_state_support": {
@@ -491,8 +491,8 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 62.1,
-          "value": 0.4842,
+          "score": 60.7,
+          "value": 0.4722,
           "weight": 0.25
         },
         "self_party_independence": {
@@ -501,8 +501,8 @@
           "weight": 0.15
         },
         "small_donor": {
-          "score": 67.4,
-          "value": 0.101,
+          "score": 67.6,
+          "value": 0.1023,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -513,31 +513,31 @@
         }
       },
       "cycle": 2026,
-      "financeScore": 71.8,
-      "generated_at": "2026-11-30T14:28:07.556751+00:00",
+      "financeScore": 72.1,
+      "generated_at": "2026-12-25T18:44:09.844085+00:00",
       "grade": "C-",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 71.8,
+      "score": 72.1,
       "source": "fec_live",
       "stockPenalty": 0,
       "stockPtrCount": 0,
-      "updated_at": "2026-11-30T14:37:30.898690+00:00"
+      "updated_at": "2026-12-25T18:44:55.750584+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 83415.12,
+      "cashOnHand": 79368.6,
       "debts": 0.0,
-      "disbursements": 1765031.64,
-      "individualContributions": 716828.66,
-      "receipts": 1622998.67
+      "disbursements": 1895393.34,
+      "individualContributions": 758643.84,
+      "receipts": 1749313.85
     }
   },
-  "generated_at": "2026-12-25T11:05:52.313150+00:00",
+  "generated_at": "2026-12-26T10:37:21.253666+00:00",
   "history": {
     "bioguideId": "D000216",
     "birthYear": "1943",
@@ -999,6 +999,7 @@
   },
   "wiki": {
     "extract": "Rosa Luisa DeLauro is an American politician serving as the U.S. representative for Connecticut's 3rd congressional district since 1991. She is a member of the Democratic Party.",
+    "generated_at": "2026-09-11T08:18:09.052377+00:00",
     "source": "wikipedia",
     "summary": "Rosa Luisa DeLauro is an American politician serving as the U.S. representative for Connecticut's 3rd congressional district since 1991. She is a member of the Democratic Party.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Rosa_DeLauro_118th_Congress_Cropped_Official_Portrait.jpeg/330px-Rosa_DeLauro_118th_Congress_Cropped_Official_Portrait.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
