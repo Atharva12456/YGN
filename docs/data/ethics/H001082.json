@@ -1,10 +1,10 @@
 {
   "bioguideId": "H001082",
   "candidate": {
-    "candidate_id": "H8OK01157",
-    "district": "01",
+    "candidate_id": "S6OK04247",
+    "district": "00",
     "name": "HERN, KEVIN",
-    "office": "H",
+    "office": "S",
     "party": "REP",
     "state": "OK"
   },
@@ -15,91 +15,85 @@
       "weight": 0.2
     },
     "in_state_support": {
-      "score": 69.9,
-      "value": 0.1988,
+      "score": 95.6,
+      "value": 0.5908,
       "weight": 0.1
     },
     "pac_independence": {
-      "score": 50.7,
-      "value": 0.3079,
+      "score": 73.3,
+      "value": 0.5779,
       "weight": 0.25
     },
     "self_party_independence": {
-      "score": 96.0,
-      "value": 1.0,
+      "score": 38.1,
+      "value": 0.0952,
       "weight": 0.15
     },
     "small_donor": {
-      "score": 56.9,
-      "value": 0.0475,
+      "score": 78.7,
+      "value": 0.1622,
       "weight": 0.3
     },
     "stock_conflict": {
-      "measurable": true,
-      "note": "20 individual-stock trade (PTR) disclosure filing(s) in ~2 years; -50 conflict-of-interest deduction.",
-      "penalty": 50,
-      "ptr_filings": 20
+      "measurable": false,
+      "note": "Stock-trade conflict not machine-countable for this member (Senate filings require a provider key); grade reflects campaign finance only."
     }
   },
   "cycle": 2026,
-  "financeScore": 58.1,
   "funding": {
     "available": true,
     "breakdown": [
       {
-        "amount": 24451.95,
+        "amount": 269888.72,
         "label": "Small individual (unitemized)",
-        "share": 0.01463208185652847
+        "share": 0.09373431462687172
       },
       {
-        "amount": 490008.09,
+        "amount": 1393938.28,
         "label": "Large individual (itemized)",
-        "share": 0.29322154197277395
+        "share": 0.4841248989878511
       },
       {
-        "amount": 1156658.96,
+        "amount": 1153467.75,
         "label": "PAC / other committees",
-        "share": 0.6921463761706976
+        "share": 0.4006077356269274
       },
       {
-        "amount": 0.0,
+        "amount": 62000.0,
         "label": "Political party committees",
-        "share": 0.0
+        "share": 0.021533050758349766
       },
       {
-        "amount": 0.0,
+        "amount": 5050000.0,
         "label": "Self-funding & candidate loans",
-        "share": 0.0
+        "share": 1.0
       }
     ],
     "candidate": {
-      "candidateId": "H8OK01157",
-      "district": "01",
+      "candidateId": "S6OK04247",
+      "district": "00",
       "name": "HERN, KEVIN",
-      "office": "H",
+      "office": "S",
       "party": "REP",
       "state": "OK"
     },
     "cycle": 2026,
     "totals": {
-      "cashOnHand": 0.0,
+      "cashOnHand": 2154025.29,
       "debts": 0.0,
-      "disbursements": 3661378.27,
-      "individualContributions": 514460.04,
-      "receipts": 2512712.29
+      "disbursements": 9077044.37,
+      "individualContributions": 1663827.0,
+      "receipts": 11231069.66
     }
   },
-  "generated_at": "2026-11-27T12:24:48.923820+00:00",
-  "grade": "F",
+  "generated_at": "2026-12-26T01:12:34.839904+00:00",
+  "grade": "D",
   "method": "campaign_finance_stock_v4",
   "notes": [
-    "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling.",
-    "Grade lowered for active individual-stock trading disclosed in House Periodic Transaction Reports (a conflict-of-interest signal)."
+    "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
   ],
   "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-  "score": 8.1,
+  "score": 64.2,
   "source": "fec_live",
-  "stockPenalty": 50,
-  "stockPtrCount": 20,
-  "updated_at": "2026-11-27T12:25:02.643496+00:00"
+  "updated_at": "2026-12-26T01:13:02.196894+00:00"
 }
