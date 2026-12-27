@@ -1,12 +1,6 @@
 {
   "bioguideId": "B000944",
-  "committees": {
-    "assignments": [],
-    "bioguideId": "B000944",
-    "count": 0,
-    "leadershipCount": 0,
-    "source": "unitedstates/congress-legislators"
-  },
+  "committees": null,
   "contact": {
     "bioguideId": "B000944",
     "official": {
@@ -248,7 +242,12 @@
       "format": "json"
     }
   },
-  "errors": [],
+  "errors": [
+    {
+      "error": "congress-legislators dataset request failed for committee-membership-current.yaml.",
+      "stage": "committees"
+    }
+  ],
   "ethics": {
     "bioguideId": "B000944",
     "candidate": {
@@ -450,7 +449,7 @@
       "receipts": 77242027.47
     }
   },
-  "generated_at": "2026-12-20T09:44:47.661090+00:00",
+  "generated_at": "2026-12-27T10:43:20.686916+00:00",
   "history": {
     "bioguideId": "B000944",
     "birthYear": "1952",
