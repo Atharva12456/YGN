@@ -10,8 +10,8 @@
   },
   "components": {
     "donor_diversity": {
-      "score": 35.0,
-      "value": 0.0,
+      "score": 35.3,
+      "value": 0.0049,
       "weight": 0.2
     },
     "in_state_support": {
@@ -20,18 +20,18 @@
       "weight": 0.1
     },
     "pac_independence": {
-      "score": 85.0,
-      "value": 0.7035,
+      "score": 85.3,
+      "value": 0.7087,
       "weight": 0.25
     },
     "self_party_independence": {
       "score": 96.0,
-      "value": 0.9956,
+      "value": 0.9958,
       "weight": 0.15
     },
     "small_donor": {
-      "score": 74.8,
-      "value": 0.1411,
+      "score": 76.4,
+      "value": 0.1498,
       "weight": 0.3
     },
     "stock_conflict": {
@@ -44,24 +44,24 @@
     "available": true,
     "breakdown": [
       {
-        "amount": 1008786.86,
+        "amount": 1145615.12,
         "label": "Small individual (unitemized)",
-        "share": 0.09923572992716721
+        "share": 0.10618607916558048
       },
       {
-        "amount": 6142185.27,
+        "amount": 6500546.62,
         "label": "Large individual (itemized)",
-        "share": 0.6042150852523441
+        "share": 0.6025300696196002
       },
       {
-        "amount": 2952138.81,
+        "amount": 3080138.81,
         "label": "PAC / other committees",
-        "share": 0.29040589372532943
+        "share": 0.28549541448059523
       },
       {
         "amount": 62450.0,
         "label": "Political party committees",
-        "share": 0.006143291095159182
+        "share": 0.005788436734224057
       },
       {
         "amount": 0.0,
@@ -79,21 +79,21 @@
     },
     "cycle": 2026,
     "totals": {
-      "cashOnHand": 2839757.54,
+      "cashOnHand": 392765.23,
       "debts": 0.0,
-      "disbursements": 11999190.88,
-      "individualContributions": 7150972.13,
-      "receipts": 14107205.4
+      "disbursements": 15259405.22,
+      "individualContributions": 7646161.74,
+      "receipts": 14920427.43
     }
   },
-  "generated_at": "2026-12-01T21:57:27.436576+00:00",
+  "generated_at": "2026-12-27T10:43:20.686916+00:00",
   "grade": "C-",
   "method": "campaign_finance_stock_v4",
   "notes": [
     "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
   ],
   "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-  "score": 71.7,
+  "score": 72.3,
   "source": "fec_live",
-  "updated_at": "2026-12-01T22:08:00.601516+00:00"
+  "updated_at": "2026-12-27T11:28:23.177151+00:00"
 }
