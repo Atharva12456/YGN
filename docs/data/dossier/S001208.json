@@ -1,6 +1,134 @@
 {
   "bioguideId": "S001208",
-  "committees": null,
+  "committees": {
+    "assignments": [
+      {
+        "chamber": "senate",
+        "code": "SSGA",
+        "committee": "Senate Committee on Homeland Security and Governmental Affairs",
+        "committeeUrl": "http://www.hsgac.senate.gov/",
+        "isSubcommittee": false,
+        "party": "minority",
+        "rank": 7,
+        "role": null,
+        "subcommittee": null
+      },
+      {
+        "chamber": "senate",
+        "code": "SSVA",
+        "committee": "Senate Committee on Veterans' Affairs",
+        "committeeUrl": "http://www.veterans.senate.gov/",
+        "isSubcommittee": false,
+        "party": "minority",
+        "rank": 9,
+        "role": null,
+        "subcommittee": null
+      },
+      {
+        "chamber": "senate",
+        "code": "SSAF",
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "committeeUrl": "http://www.agriculture.senate.gov/",
+        "isSubcommittee": false,
+        "party": "minority",
+        "rank": 11,
+        "role": null,
+        "subcommittee": null
+      },
+      {
+        "chamber": "senate",
+        "code": "SSAS",
+        "committee": "Senate Committee on Armed Services",
+        "committeeUrl": "http://www.armed-services.senate.gov/",
+        "isSubcommittee": false,
+        "party": "minority",
+        "rank": 13,
+        "role": null,
+        "subcommittee": null
+      },
+      {
+        "chamber": "senate",
+        "code": "SSAF17",
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "committeeUrl": "http://www.agriculture.senate.gov/",
+        "isSubcommittee": true,
+        "party": "minority",
+        "rank": 1,
+        "role": "Ranking Member",
+        "subcommittee": "Livestock, Dairy, Poultry, and Food Safety"
+      },
+      {
+        "chamber": "senate",
+        "code": "SSAS20",
+        "committee": "Senate Committee on Armed Services",
+        "committeeUrl": "http://www.armed-services.senate.gov/",
+        "isSubcommittee": true,
+        "party": "minority",
+        "rank": 1,
+        "role": "Ranking Member",
+        "subcommittee": "Emerging Threats and Capabilities"
+      },
+      {
+        "chamber": "senate",
+        "code": "SSGA20",
+        "committee": "Senate Committee on Homeland Security and Governmental Affairs",
+        "committeeUrl": "http://www.hsgac.senate.gov/",
+        "isSubcommittee": true,
+        "party": "minority",
+        "rank": 3,
+        "role": null,
+        "subcommittee": "Disaster Management, District of Columbia, and Census"
+      },
+      {
+        "chamber": "senate",
+        "code": "SSAS21",
+        "committee": "Senate Committee on Armed Services",
+        "committeeUrl": "http://www.armed-services.senate.gov/",
+        "isSubcommittee": true,
+        "party": "minority",
+        "rank": 4,
+        "role": null,
+        "subcommittee": "Cybersecurity"
+      },
+      {
+        "chamber": "senate",
+        "code": "SSGA22",
+        "committee": "Senate Committee on Homeland Security and Governmental Affairs",
+        "committeeUrl": "http://www.hsgac.senate.gov/",
+        "isSubcommittee": true,
+        "party": "minority",
+        "rank": 4,
+        "role": null,
+        "subcommittee": "Border Management, Federal Workforce, and Regulatory Affairs"
+      },
+      {
+        "chamber": "senate",
+        "code": "SSAF13",
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "committeeUrl": "http://www.agriculture.senate.gov/",
+        "isSubcommittee": true,
+        "party": "minority",
+        "rank": 5,
+        "role": null,
+        "subcommittee": "Commodities, Derivatives, Risk Management, and Trade"
+      },
+      {
+        "chamber": "senate",
+        "code": "SSAS14",
+        "committee": "Senate Committee on Armed Services",
+        "committeeUrl": "http://www.armed-services.senate.gov/",
+        "isSubcommittee": true,
+        "party": "minority",
+        "rank": 6,
+        "role": null,
+        "subcommittee": "Airland"
+      }
+    ],
+    "bioguideId": "S001208",
+    "count": 11,
+    "leadershipCount": 2,
+    "source": "unitedstates/congress-legislators"
+  },
   "contact": {
     "bioguideId": "S001208",
     "official": {
@@ -178,12 +306,7 @@
       "format": "json"
     }
   },
-  "errors": [
-    {
-      "error": "congress-legislators dataset request failed for committees-current.yaml.",
-      "stage": "committees"
-    }
-  ],
+  "errors": [],
   "ethics": {
     "bioguideId": "S001208",
     "candidate": {
@@ -385,7 +508,7 @@
       "receipts": 6023063.09
     }
   },
-  "generated_at": "2026-12-27T10:43:20.686916+00:00",
+  "generated_at": "2026-12-28T12:28:03.669138+00:00",
   "history": {
     "bioguideId": "S001208",
     "birthYear": "1976",
