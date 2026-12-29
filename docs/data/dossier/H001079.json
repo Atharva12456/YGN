@@ -349,8 +349,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 52.0,
-        "value": 0.259,
+        "score": 55.0,
+        "value": 0.3046,
         "weight": 0.2
       },
       "in_state_support": {
@@ -359,18 +359,18 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 83.9,
-        "value": 0.6847,
+        "score": 84.0,
+        "value": 0.6859,
         "weight": 0.25
       },
       "self_party_independence": {
         "score": 96.0,
-        "value": 0.99,
+        "value": 0.9905,
         "weight": 0.15
       },
       "small_donor": {
-        "score": 76.5,
-        "value": 0.1499,
+        "score": 76.8,
+        "value": 0.1517,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -383,24 +383,24 @@
       "available": true,
       "breakdown": [
         {
-          "amount": 552868.73,
+          "amount": 597039.39,
           "label": "Small individual (unitemized)",
-          "share": 0.10266312913349819
+          "share": 0.10401928368680637
         },
         {
-          "amount": 3134258.21,
+          "amount": 3339911.07,
           "label": "Large individual (itemized)",
-          "share": 0.5820057056780131
+          "share": 0.5818965430053701
         },
         {
-          "amount": 1635100.0,
+          "amount": 1739705.0,
           "label": "PAC / other committees",
-          "share": 0.30362448324068336
+          "share": 0.30310038325336536
         },
         {
           "amount": 63043.65,
           "label": "Political party committees",
-          "share": 0.011706681947805338
+          "share": 0.010983790054458098
         },
         {
           "amount": 0.0,
@@ -418,47 +418,46 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 1395723.78,
+        "cashOnHand": 271453.1,
         "debts": 60000.0,
-        "disbursements": 5045478.02,
-        "individualContributions": 3687126.94,
-        "receipts": 6279659.29
+        "disbursements": 6548352.23,
+        "individualContributions": 3936950.46,
+        "receipts": 6658262.82
       }
     },
-    "generated_at": "2026-12-03T03:07:50.130943+00:00",
     "grade": "C+",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 77.8,
+    "score": 78.5,
     "source": "fec_live",
-    "updated_at": "2026-12-03T03:17:47.619128+00:00"
+    "updated_at": "2026-12-29T11:59:51.320204+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "H001079",
     "breakdown": [
       {
-        "amount": 552868.73,
+        "amount": 597039.39,
         "label": "Small individual (unitemized)",
-        "share": 0.10266312913349819
+        "share": 0.10401928368680637
       },
       {
-        "amount": 3134258.21,
+        "amount": 3339911.07,
         "label": "Large individual (itemized)",
-        "share": 0.5820057056780131
+        "share": 0.5818965430053701
       },
       {
-        "amount": 1635100.0,
+        "amount": 1739705.0,
         "label": "PAC / other committees",
-        "share": 0.30362448324068336
+        "share": 0.30310038325336536
       },
       {
         "amount": 63043.65,
         "label": "Political party committees",
-        "share": 0.011706681947805338
+        "share": 0.010983790054458098
       },
       {
         "amount": 0.0,
@@ -487,8 +486,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 52.0,
-          "value": 0.259,
+          "score": 55.0,
+          "value": 0.3046,
           "weight": 0.2
         },
         "in_state_support": {
@@ -497,18 +496,18 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 83.9,
-          "value": 0.6847,
+          "score": 84.0,
+          "value": 0.6859,
           "weight": 0.25
         },
         "self_party_independence": {
           "score": 96.0,
-          "value": 0.99,
+          "value": 0.9905,
           "weight": 0.15
         },
         "small_donor": {
-          "score": 76.5,
-          "value": 0.1499,
+          "score": 76.8,
+          "value": 0.1517,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -517,28 +516,27 @@
         }
       },
       "cycle": 2026,
-      "generated_at": "2026-12-03T03:07:50.130943+00:00",
       "grade": "C+",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 77.8,
+      "score": 78.5,
       "source": "fec_live",
-      "updated_at": "2026-12-03T03:17:47.619128+00:00"
+      "updated_at": "2026-12-29T11:59:51.320204+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 1395723.78,
+      "cashOnHand": 271453.1,
       "debts": 60000.0,
-      "disbursements": 5045478.02,
-      "individualContributions": 3687126.94,
-      "receipts": 6279659.29
+      "disbursements": 6548352.23,
+      "individualContributions": 3936950.46,
+      "receipts": 6658262.82
     }
   },
-  "generated_at": "2026-12-18T10:02:47.340915+00:00",
+  "generated_at": "2026-12-29T11:40:51.461708+00:00",
   "history": {
     "bioguideId": "H001079",
     "birthYear": "1959",
@@ -736,6 +734,7 @@
   },
   "wiki": {
     "extract": "Cindy Hyde-Smith is an American politician who has served since 2018 as the junior United States senator from Mississippi. A member of the Republican Party, she served from 2000 to 2012 in the Mississippi State Senate and from 2012 to 2018 as the Mississippi Commissioner of Agriculture and Commerce.",
+    "generated_at": "2026-11-25T13:30:23.112033+00:00",
     "source": "wikipedia",
     "summary": "Cindy Hyde-Smith is an American politician who has served since 2018 as the junior United States senator from Mississippi. A member of the Republican Party, she served from 2000 to 2012 in the Mississippi State Senate and from 2012 to 2018 as the Mississippi Commissioner of Agriculture and Commerce.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Official_headshot_of_US_Senator_Cindy_Hyde-Smith.jpg/330px-Official_headshot_of_US_Senator_Cindy_Hyde-Smith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",

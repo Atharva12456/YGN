@@ -1,113 +1,22 @@
 {
   "bioguideId": "G000585",
   "committees": {
-    "assignments": [
-      {
-        "chamber": "house",
-        "code": "HLIG",
-        "committee": "House Permanent Select Committee on Intelligence",
-        "committeeUrl": "https://intelligence.house.gov/",
-        "isSubcommittee": false,
-        "party": "minority",
-        "rank": 9,
-        "role": null,
-        "subcommittee": null
-      },
-      {
-        "chamber": "house",
-        "code": "HSWM",
-        "committee": "House Committee on Ways and Means",
-        "committeeUrl": "https://waysandmeans.house.gov/",
-        "isSubcommittee": false,
-        "party": "minority",
-        "rank": 16,
-        "role": null,
-        "subcommittee": null
-      },
-      {
-        "chamber": "house",
-        "code": "HLIG01",
-        "committee": "House Permanent Select Committee on Intelligence",
-        "committeeUrl": "https://intelligence.house.gov/",
-        "isSubcommittee": true,
-        "party": "minority",
-        "rank": 1,
-        "role": "Ranking Member",
-        "subcommittee": "Central Intelligence Agency"
-      },
-      {
-        "chamber": "house",
-        "code": "HLIG06",
-        "committee": "House Permanent Select Committee on Intelligence",
-        "committeeUrl": "https://intelligence.house.gov/",
-        "isSubcommittee": true,
-        "party": "minority",
-        "rank": 4,
-        "role": null,
-        "subcommittee": "National Intelligence Enterprise"
-      },
-      {
-        "chamber": "house",
-        "code": "HSWM05",
-        "committee": "House Committee on Ways and Means",
-        "committeeUrl": "https://waysandmeans.house.gov/",
-        "isSubcommittee": true,
-        "party": "minority",
-        "rank": 5,
-        "role": null,
-        "subcommittee": "Tax"
-      },
-      {
-        "chamber": "house",
-        "code": "HSWM03",
-        "committee": "House Committee on Ways and Means",
-        "committeeUrl": "https://waysandmeans.house.gov/",
-        "isSubcommittee": true,
-        "party": "minority",
-        "rank": 5,
-        "role": null,
-        "subcommittee": "Work and Welfare"
-      }
-    ],
+    "assignments": [],
     "bioguideId": "G000585",
-    "count": 6,
-    "leadershipCount": 1,
+    "count": 0,
+    "leadershipCount": 0,
     "source": "unitedstates/congress-legislators"
   },
   "contact": {
     "bioguideId": "G000585",
     "official": {
       "contactForm": null,
-      "office": "506 Cannon House Office Building",
-      "phone": "202-225-6235",
+      "office": null,
+      "phone": null,
       "website": "https://gomez.house.gov/"
     },
-    "profiles": {
-      "ballotpedia": "https://ballotpedia.org/Jimmy_Gomez",
-      "cspan": "https://www.c-span.org/person/?108883",
-      "govtrack": "https://www.govtrack.us/congress/members/412739",
-      "opensecrets": "https://www.opensecrets.org/members-of-congress/summary?cid=N00040597",
-      "votesmart": "https://justfacts.votesmart.org/candidate/138524",
-      "wikipedia": "https://en.wikipedia.org/wiki/Jimmy_Gomez"
-    },
-    "social": {
-      "facebook": {
-        "handle": "RepJimmyGomez",
-        "url": "https://facebook.com/RepJimmyGomez"
-      },
-      "instagram": {
-        "handle": "repjimmygomez",
-        "url": "https://instagram.com/repjimmygomez"
-      },
-      "twitter": {
-        "handle": "RepJimmyGomez",
-        "url": "https://twitter.com/RepJimmyGomez"
-      },
-      "youtube": {
-        "handle": "UCOmm091WM6D01xTdzsWNvbQ",
-        "url": "https://youtube.com/channel/UCOmm091WM6D01xTdzsWNvbQ"
-      }
-    },
+    "profiles": {},
+    "social": {},
     "sources": [
       "congress.gov",
       "unitedstates/congress-legislators"
@@ -118,8 +27,6 @@
       "addressInformation": {
         "city": "Washington",
         "district": "DC",
-        "officeAddress": "506 Cannon House Office Building",
-        "phoneNumber": "(202) 225-6235",
         "zipCode": 20515
       },
       "bioguideId": "G000585",
@@ -227,13 +134,14 @@
           "chamber": "House of Representatives",
           "congress": 119,
           "district": 34,
+          "endYear": 2026,
           "memberType": "Representative",
           "startYear": 2025,
           "stateCode": "CA",
           "stateName": "California"
         }
       ],
-      "updateDate": "2026-12-03T08:35:26Z"
+      "updateDate": "2026-12-29T08:40:21Z"
     },
     "request": {
       "bioguideId": "g000585",
@@ -453,17 +361,17 @@
       "receipts": 1336235.14
     }
   },
-  "generated_at": "2026-12-04T04:48:39.970659+00:00",
+  "generated_at": "2026-12-29T11:40:51.461708+00:00",
   "history": {
     "bioguideId": "G000585",
     "birthYear": "1974",
-    "birthday": "1974-11-25",
+    "birthday": null,
     "chambersServed": [
       "House of Representatives"
     ],
     "firstElectedYear": 2017,
     "fullName": "Jimmy Gomez",
-    "gender": "M",
+    "gender": null,
     "leadership": [],
     "partyHistory": [
       {
@@ -518,7 +426,7 @@
         "chamber": "House of Representatives",
         "congress": 119,
         "district": 34,
-        "endYear": null,
+        "endYear": 2026,
         "party": null,
         "startYear": 2025,
         "state": "California"
@@ -536,8 +444,6 @@
     "addressInformation": {
       "city": "Washington",
       "district": "DC",
-      "officeAddress": "506 Cannon House Office Building",
-      "phoneNumber": "(202) 225-6235",
       "zipCode": 20515
     },
     "bioguideId": "G000585",
@@ -645,13 +551,14 @@
         "chamber": "House of Representatives",
         "congress": 119,
         "district": 34,
+        "endYear": 2026,
         "memberType": "Representative",
         "startYear": 2025,
         "stateCode": "CA",
         "stateName": "California"
       }
     ],
-    "updateDate": "2026-12-03T08:35:26Z"
+    "updateDate": "2026-12-29T08:40:21Z"
   },
   "nominate": {
     "dim1": -0.53,
