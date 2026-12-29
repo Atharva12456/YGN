@@ -1,32 +1,38 @@
 {
-  "bill_details": 0,
+  "bill_details": 40,
   "congress": 119,
   "current_member": true,
-  "debt_metric": false,
-  "descriptions": 0,
-  "details": 0,
-  "dossiers": 0,
-  "errors": [],
-  "ethics": 537,
+  "debt_metric": true,
+  "descriptions": 539,
+  "details": 538,
+  "dossiers": 538,
+  "errors": [
+    {
+      "bioguideId": "G000555",
+      "error": "Congress.gov request failed for /member/G000555.",
+      "stage": "detail"
+    }
+  ],
+  "ethics": 539,
   "ethics_fallback": 47,
-  "ethics_sweep_cursor": "M001176",
-  "fallback_descriptions": 0,
+  "ethics_sweep_cursor": "K000384",
+  "fallback_descriptions": 3,
   "fec_scored_this_run": 10,
-  "generated_at": "2026-12-29T07:11:36.936146+00:00",
+  "generated_at": "2026-12-29T11:40:51.461708+00:00",
   "member_score_index": true,
-  "members": 537,
-  "nominate": 0,
-  "recent_bills": false,
+  "members": 539,
+  "nominate": 534,
+  "recent_bills": true,
   "roster_summary": {
     "by_chamber": {
-      "House": 437,
+      "House": 439,
       "Senate": 100
     },
     "by_chamber_party": {
       "House": {
-        "DEM": 216,
+        "DEM": 217,
         "IND": 1,
-        "REP": 220
+        "REP": 221
       },
       "Senate": {
         "DEM": 46,
@@ -35,16 +41,16 @@
       }
     },
     "by_party": {
-      "DEM": 262,
+      "DEM": 263,
       "IND": 3,
-      "REP": 272
+      "REP": 273
     },
-    "total": 537,
+    "total": 539,
     "voting_by_chamber_party": {
       "House": {
-        "DEM": 213,
+        "DEM": 214,
         "IND": 1,
-        "REP": 217
+        "REP": 218
       },
       "Senate": {
         "DEM": 46,
@@ -53,6 +59,6 @@
       }
     }
   },
-  "wiki": 0,
-  "wiki_reused": 0
+  "wiki": 536,
+  "wiki_reused": 130
 }
