@@ -1,6 +1,7 @@
 const assert = require('assert');
 const express = require('express');
 const path = require('path');
+const fs = require('fs');
 const puppeteer = require('puppeteer');
 
 const app = express();
@@ -123,7 +124,8 @@ function listen(serverApp) {
       '#home-congress-balance',
       element => element.textContent.replace(/\s+/g, ' ').trim(),
     );
-    assert.match(balanceText, /Who runs the 119th Congress/i);
+    const publishedCongress = JSON.parse(fs.readFileSync(path.join(__dirname, 'docs/data/manifest.json'), 'utf8')).congress;
+    assert.ok(balanceText.includes(`Who runs the ${publishedCongress}th Congress`));
     // Assert the card renders a real party breakdown for both chambers, not
     // frozen seat counts: the roster genuinely changes (deaths, resignations,
     // special elections), and hardcoding "52 Republicans" made CI fail the moment
@@ -150,7 +152,49 @@ function listen(serverApp) {
       `history banner and map heading should have breathing room (received ${historyMapGap}px)`,
     );
 
-    console.log(`PASS: saved members (${first.name}, ${first.id})`);
+    // Exercise the real map UI with a future-session roster and a matching
+    // Census GeoJSON response (no external API or keys needed in CI).
+    const mapPage = await browser.newPage();
+    let requestedDistrictUrl;
+    await mapPage.setRequestInterception(true);
+    mapPage.on('request', request => {
+      const url = new URL(request.url());
+      if (url.pathname.endsWith('/data/officials.json')) {
+        return request.respond({ contentType: 'application/json', body: JSON.stringify({
+          congress: 120, members: [
+            { bioguideId: 'T000001', name: 'Example, New', state: 'Texas', district: 22, chamber: 'House of Representatives', partyName: 'Independent' },
+            { bioguideId: 'S000001', name: 'Example, Senator', state: 'Texas', district: 22, chamber: 'Senate', partyName: 'Democratic' },
+          ]
+        }) });
+      }
+      if (url.hostname === 'tigerweb.geo.census.gov') {
+        requestedDistrictUrl = url;
+        return request.respond({ contentType: 'application/json', headers: {'Access-Control-Allow-Origin': '*'}, body: JSON.stringify({
+          type: 'FeatureCollection', features: [
+            { type: 'Feature', properties: { STATE: '48', CD120: '22', CDSESSN: '120', GEOID: '4822' }, geometry: { type: 'Polygon', coordinates: [[[-97,30],[-97,29],[-96,29],[-96,30],[-97,30]]] } },
+            { type: 'Feature', properties: { STATE: '48', CD120: '23', CDSESSN: '120', GEOID: '4823' }, geometry: { type: 'Polygon', coordinates: [[[-99,30],[-98,30],[-98,29],[-99,29],[-99,30]]] } },
+          ]
+        }) });
+      }
+      return request.continue();
+    });
+    await mapPage.goto(`${baseUrl}/map.html`, { waitUntil: 'domcontentloaded' });
+    await mapPage.waitForSelector('.state-shape[aria-label="Texas state map"]');
+    await mapPage.$eval('.state-shape[aria-label="Texas state map"]', el => el.dispatchEvent(new MouseEvent('click', { bubbles: true })));
+    await mapPage.waitForFunction(() => document.querySelector('#district-list').textContent.includes('New Example'));
+    assert.ok(requestedDistrictUrl.pathname.endsWith('/0/query'));
+    assert.ok(await mapPage.evaluate(() => congressionalDistricts.features.every(f => d3.geoArea(f) < Math.PI)));
+    assert.match(requestedDistrictUrl.searchParams.get('where'), /CDSESSN='120'/);
+    const list = await mapPage.$eval('#district-list', el => el.textContent);
+    assert.match(list, /District 22\s+New Example \(I\)/);
+    assert.match(list, /District 23\s+No verified member in roster/);
+    assert.doesNotMatch(list, /Senator Example/);
+    assert.match(await mapPage.$eval('[data-roster-congress]', el => el.textContent), /120th Congress/);
+    assert.strictEqual(await mapPage.evaluate(() => districtNumber('00')), 0);
+    assert.strictEqual(await mapPage.evaluate(() => districtNumber('98')), 0);
+    assert.strictEqual(await mapPage.evaluate(() => districtNumber('')), null);
+    assert.ok(await mapPage.evaluate(() => districtQueryUrl('48', 119).includes('/8/query')));
+    console.log(`PASS: saved members (${first.name}, ${first.id}) and Congress rollover map`);
   } finally {
     if (browser) await browser.close();
     await new Promise(resolve => server.close(resolve));

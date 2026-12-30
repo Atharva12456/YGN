@@ -15,6 +15,7 @@ let savedMemberIdsCache = null;
 
 // ─── Application state ───────────────────────────────────────────────────────
 let allMembers = [];          // full sorted member array after first load
+let rosterCongress = null;    // session of the committed roster
 let membersLoaded = false;    // flag to avoid re-fetching
 let stateData = [];
 let stateDataByFips = new Map();
@@ -44,7 +45,9 @@ const STATE_ABBR_TO_NAME = {
   WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming'
 };
 
-const DISTRICTS_FEATURE_QUERY_URL = 'https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Congressional_Districts/FeatureServer/0/query';
+// Explicit Census vintages: never silently substitute a different Congress.
+const DISTRICTS_BASE_URL = 'https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer';
+const DISTRICT_LAYERS = { 119: 8, 120: 0 };
 const STATES_TOPOJSON_URL = 'data/states-10m.json';
 const PAGE_URLS = {
   home: 'index.html',
@@ -805,7 +808,9 @@ async function initCongressBalance() {
     try {
       const res = await loadRoster();
       members = (res.data && res.data.members) || [];
+      congress = res.source === 'static' ? Number(res.data.congress || 119) : null;
     } catch (_) { return; }
+    if (!congress) return;
     if (!members.length) return;
     const NONVOTING = new Set(['DC', 'PR', 'GU', 'VI', 'AS', 'MP',
       'District of Columbia', 'Puerto Rico', 'Guam', 'Virgin Islands',
@@ -1848,7 +1853,7 @@ async function loadMemberScoreIndex() {
 
   memberScoreIndexPromise = (async () => {
     try {
-      const res = await fetch('data/member-scores.json', { cache: 'default' });
+      const res = await fetch('data/member-scores.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       memberScoreIndex = await res.json();
     } catch {
@@ -1924,7 +1929,13 @@ async function loadMemberDataOnly() {
       items = [];
     }
 
-    const hydratedItems = hydrateMemberScores(items, scoreIndex);
+    // Unlabelled legacy officials.json was the 119th snapshot. A live,
+    // paginated fallback has no verified session and cannot drive district joins.
+    rosterCongress = result.source === 'static' ? Number(data.congress || 119) : null;
+    updateCongressHeadings(rosterCongress);
+    const compatibleScores = scoreIndex && Number(scoreIndex.congress) === rosterCongress
+      ? scoreIndex : null;
+    const hydratedItems = hydrateMemberScores(items, compatibleScores);
 
     // Sort alphabetically by last name
     hydratedItems.sort((a, b) => {
@@ -2664,9 +2675,9 @@ function updateStatePanel(stateInfo, mode = 'select') {
   const gi = stateInfo.gerrymanderingIndex || {};
   const control = gi.inputs && gi.inputs.redistricting_control;
   const signal = topGerrymanderComponent(gi.components);
-  gerryNoteEl.textContent = control
+  gerryNoteEl.textContent = '119th Congress baseline: ' + (control
     ? `${gi.label || 'Risk'} - ${control}; strongest signal: ${signal}.`
-    : `${gi.label || 'Risk'} - strongest signal: ${signal}.`;
+    : `${gi.label || 'Risk'} - strongest signal: ${signal}.`);
   renderGerryComponents(gi.components);
   districtStatusEl.textContent = mode === 'click'
     ? `Locked on ${stateInfo.name}. Reset View clears the selection. District outlines are loading or cached.`
@@ -2980,55 +2991,98 @@ function zoomToFeature(feature) {
     .call(zoom.transform, d3.zoomIdentity.translate(translate[0], translate[1]).scale(scale));
 }
 
-function districtQueryUrl(fips) {
-  const params = new URLSearchParams({
-    where: `STATEFP='${normalizeFips(fips)}'`,
-    outFields: 'STATEFP,CD119FP,GEOID,NAMELSAD,BIOGUIDE_ID,FIRSTNAME,LASTNAME,PARTY',
-    outSR: '4326',
-    f: 'geojson'
+function updateCongressHeadings(congress) {
+  if (!Number.isInteger(congress) || congress <= 0) return;
+  document.querySelectorAll('[data-roster-congress]').forEach(el => {
+    el.textContent = `${congress}th Congress · roster snapshot`;
   });
-  return `${DISTRICTS_FEATURE_QUERY_URL}?${params.toString()}`;
 }
 
-async function ensureDistrictData(fips) {
-  const normalizedFips = normalizeFips(fips);
-  if (congressionalDistrictsByFips.has(normalizedFips)) {
-    return congressionalDistrictsByFips.get(normalizedFips);
+function districtQueryUrl(fips, congress) {
+  const layer = DISTRICT_LAYERS[congress];
+  if (layer === undefined) throw new Error('No matching district vintage available');
+  const params = new URLSearchParams({
+    where: `STATE='${normalizeFips(fips)}' AND CDSESSN='${congress}'`,
+    outFields: `STATE,CD${congress},CDSESSN,GEOID`,
+    outSR: '4326',
+    maxAllowableOffset: '0.005',
+    f: 'geojson'
+  });
+  return `${DISTRICTS_BASE_URL}/${layer}/query?${params.toString()}`;
+}
+
+function normalizeDistrictGeometry(feature) {
+  // Census GeoJSON uses RFC 7946 ring winding; D3's spherical renderer
+  // interprets that exterior as the rest of the globe. Normalize each
+  // polygon independently, preserving holes and the original response.
+  const geometry = feature.geometry;
+  if (!geometry) return feature;
+  const orient = coordinates => d3.geoArea({ type: 'Polygon', coordinates }) > 2 * Math.PI
+    ? coordinates.map(ring => ring.slice().reverse()) : coordinates;
+  if (geometry.type === 'Polygon') {
+    return { ...feature, geometry: { ...geometry, coordinates: orient(geometry.coordinates) } };
   }
-  if (congressionalDistrictPromisesByFips.has(normalizedFips)) {
-    return congressionalDistrictPromisesByFips.get(normalizedFips);
+  if (geometry.type === 'MultiPolygon') {
+    return { ...feature, geometry: { ...geometry, coordinates: geometry.coordinates.map(orient) } };
+  }
+  return feature;
+}
+
+async function ensureDistrictData(fips, congress) {
+  const normalizedFips = normalizeFips(fips);
+  const key = `${congress}:${normalizedFips}`;
+  if (congressionalDistrictsByFips.has(key)) {
+    return congressionalDistrictsByFips.get(key);
+  }
+  if (congressionalDistrictPromisesByFips.has(key)) {
+    return congressionalDistrictPromisesByFips.get(key);
   }
 
-  const request = fetch(districtQueryUrl(normalizedFips), { cache: 'force-cache' })
+  const request = fetch(districtQueryUrl(normalizedFips, congress), { cache: 'force-cache' })
     .then(response => {
       if (!response.ok) throw new Error(`Could not load districts (${response.status})`);
       return response.json();
     })
     .then(geojson => {
+      if (!Array.isArray(geojson.features) || geojson.features.some(feature =>
+        Number(feature.properties?.CDSESSN) !== congress)) {
+        throw new Error('Unexpected district vintage');
+      }
+      geojson = { ...geojson, features: geojson.features.map(normalizeDistrictGeometry) };
       congressionalDistricts = geojson;
-      congressionalDistrictsByFips.set(normalizedFips, geojson);
-      congressionalDistrictPromisesByFips.delete(normalizedFips);
+      congressionalDistrictsByFips.set(key, geojson);
+      congressionalDistrictPromisesByFips.delete(key);
       return geojson;
     })
     .catch(error => {
-      congressionalDistrictPromisesByFips.delete(normalizedFips);
+      congressionalDistrictPromisesByFips.delete(key);
       throw error;
     });
 
-  congressionalDistrictPromisesByFips.set(normalizedFips, request);
+  congressionalDistrictPromisesByFips.set(key, request);
   return request;
 }
 
-function districtDisplayName(feature) {
+function districtNumber(value) {
+  // Census 00 is an at-large seat, 98 is a nonvoting delegate district.
+  // Do not turn a missing district into zero.
+  if (value === null || value === undefined || !/^\d+$/.test(String(value))) return null;
+  const number = Number(value);
+  return number === 98 ? 0 : number;
+}
+
+function districtDisplayName(feature, stateInfo, congress) {
   const props = feature.properties || {};
-  const district = String(props.CD119FP || '').replace(/^0+/, '') || props.NAMELSAD || 'At-large';
-  const districtLabel = props.NAMELSAD || (district === '98' ? 'At-large' : `District ${district}`);
-  const first = props.FIRSTNAME || '';
-  const last = props.LASTNAME || '';
-  const memberName = `${first} ${last}`.trim() || 'Member TBD';
-  const party = props.PARTY ? ` (${props.PARTY})` : '';
-  // Values come from a third-party ArcGIS feature service and are injected into
-  // innerHTML (tooltip + district list), so escape them here at the source.
+  const district = districtNumber(props[`CD${congress}`]);
+  const districtLabel = district === 0 ? 'At-large' : district === null ? 'Unknown district' : `District ${district}`;
+  const matches = district === null ? [] : getMembersForState(stateInfo).filter(member =>
+    getMemberChamber(member).toLowerCase().includes('house') &&
+    districtNumber(getMemberDistrict(member)) === district
+  );
+  // A missing or ambiguous seat is not proof of a vacancy.
+  const member = matches.length === 1 ? matches[0] : null;
+  const memberName = member ? formatMemberDisplayName(member) : 'No verified member in roster';
+  const party = member && memberPartyLabel(member) ? ` (${memberPartyLabel(member)})` : '';
   return {
     districtLabel: esc(districtLabel),
     memberName: esc(memberName),
@@ -3040,13 +3094,17 @@ async function renderDistrictsForState(stateInfo) {
   if (!mapSvg || !mapSvg.__ygnMap || !stateInfo) return;
   const { districtLayer, path } = mapSvg.__ygnMap;
 
+  districtLayer.selectAll('*').remove();
   districtStatusEl.textContent = `Loading ${stateInfo.name} districts`;
 
   try {
-    const geojson = await ensureDistrictData(stateInfo.fips);
-    const features = (geojson.features || [])
-      .filter(feature => normalizeFips(feature.properties && feature.properties.STATEFP) === normalizeFips(stateInfo.fips))
-      .sort((a, b) => String(a.properties && a.properties.CD119FP).localeCompare(String(b.properties && b.properties.CD119FP)));
+    await loadMemberDataOnly();
+    const congress = rosterCongress;
+    const geojson = await ensureDistrictData(stateInfo.fips, congress);
+    if (!selectedMapState || normalizeFips(selectedMapState.fips) !== normalizeFips(stateInfo.fips)) return;
+    const features = geojson.features
+      .filter(feature => normalizeFips(feature.properties?.STATE) === normalizeFips(stateInfo.fips))
+      .sort((a, b) => districtNumber(a.properties?.[`CD${congress}`]) - districtNumber(b.properties?.[`CD${congress}`]));
 
     districtLayer.selectAll('*').remove();
     districtLayer.selectAll('path')
@@ -3055,25 +3113,28 @@ async function renderDistrictsForState(stateInfo) {
       .attr('class', 'district-shape')
       .attr('d', path)
       .on('mouseenter', (event, feature) => {
-        const info = districtDisplayName(feature);
+        const info = districtDisplayName(feature, stateInfo, congress);
         showMapTooltip(`<strong>${info.districtLabel}</strong><span>${info.memberName}${info.party}</span>`, event);
       })
       .on('mousemove', (event, feature) => {
-        const info = districtDisplayName(feature);
+        const info = districtDisplayName(feature, stateInfo, congress);
         showMapTooltip(`<strong>${info.districtLabel}</strong><span>${info.memberName}${info.party}</span>`, event);
       })
       .on('mouseleave', hideMapTooltip);
 
-    renderDistrictList(stateInfo, features);
+    renderDistrictList(stateInfo, features, congress);
     districtStatusEl.textContent = features.length
       ? `${features.length} district outline${features.length === 1 ? '' : 's'} loaded for ${stateInfo.name}.`
-      : `No 119th district outlines are available for ${stateInfo.name}.`;
+      : `No ${congress}th district outlines are available for ${stateInfo.name}.`;
   } catch {
-    districtStatusEl.textContent = 'District outlines could not be loaded from the public feature layer.';
+    if (!selectedMapState || normalizeFips(selectedMapState.fips) !== normalizeFips(stateInfo.fips)) return;
+    districtLayer.selectAll('*').remove();
+    districtStatusEl.textContent = 'Matching congressional district outlines are unavailable.';
+    renderMemberListForState(stateInfo);
   }
 }
 
-function renderDistrictList(stateInfo, features) {
+function renderDistrictList(stateInfo, features, congress) {
   if (!districtListEl) return;
   if (!features || features.length === 0) {
     districtListEl.innerHTML = `<div class="district-row"><span>${stateInfo.name}</span><strong>No districts loaded</strong></div>`;
@@ -3081,7 +3142,7 @@ function renderDistrictList(stateInfo, features) {
   }
 
   districtListEl.innerHTML = features.map(feature => {
-    const info = districtDisplayName(feature);
+    const info = districtDisplayName(feature, stateInfo, congress);
     return `
       <div class="district-row">
         <span>${info.districtLabel}</span>

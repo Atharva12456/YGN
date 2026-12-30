@@ -445,7 +445,10 @@ def main():
         print("CONGRESS_API_KEY not set; cannot build civic data.", file=sys.stderr)
         return 1
 
-    congress = backend._current_congress_number()
+    # Match the roster generated in this run even if the clock crosses the
+    # constitutional handoff while the full refresh is running.
+    manifest = read_json(CIVIC_DIR.parent / "manifest.json", {})
+    congress = manifest.get("congress") or backend._current_congress_number()
     failures = 0
     built = {}
 
@@ -513,6 +516,12 @@ def main():
             print(f"  foreign brief failed: {type(exc).__name__}: {exc}")
 
     print(f"civic data build complete ({failures} failures).")
+    # Never publish a newly labelled roster alongside stale session-specific
+    # civic files when one of the upstream requests failed.
+    for filename in ("recent-laws.json", "hearings.json", "nominations.json"):
+        if read_json(CIVIC_DIR / filename, {}).get("congress") != congress:
+            print(f"Session mismatch: {filename}; retry full refresh.", file=sys.stderr)
+            return 2
     return 0
 
 
