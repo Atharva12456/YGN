@@ -299,8 +299,8 @@
     },
     "components": {
       "donor_diversity": {
-        "score": 52.9,
-        "value": 0.2724,
+        "score": 54.0,
+        "value": 0.2889,
         "weight": 0.2
       },
       "in_state_support": {
@@ -309,18 +309,18 @@
         "weight": 0.1
       },
       "pac_independence": {
-        "score": 94.1,
-        "value": 0.8654,
+        "score": 93.9,
+        "value": 0.8633,
         "weight": 0.25
       },
       "self_party_independence": {
         "score": 96.0,
-        "value": 0.9947,
+        "value": 0.9949,
         "weight": 0.15
       },
       "small_donor": {
         "score": 87.7,
-        "value": 0.2689,
+        "value": 0.2701,
         "weight": 0.3
       },
       "stock_conflict": {
@@ -333,24 +333,24 @@
       "available": true,
       "breakdown": [
         {
-          "amount": 2269148.85,
+          "amount": 2337009.33,
           "label": "Small individual (unitemized)",
-          "share": 0.2326670684949916
+          "share": 0.23321558129052447
         },
         {
-          "amount": 6170617.79,
+          "amount": 6314196.69,
           "label": "Large individual (itemized)",
-          "share": 0.6327039991238758
+          "share": 0.6301083322765577
         },
         {
-          "amount": 1251005.27,
+          "amount": 1307605.27,
           "label": "PAC / other committees",
-          "share": 0.12827176535496357
+          "share": 0.130488962635679
         },
         {
           "amount": 62000.0,
           "label": "Political party committees",
-          "share": 0.006357167026169076
+          "share": 0.006187123797238976
         },
         {
           "amount": 0.0,
@@ -368,47 +368,47 @@
       },
       "cycle": 2026,
       "totals": {
-        "cashOnHand": 1558827.9,
+        "cashOnHand": 390062.29,
         "debts": 0.0,
-        "disbursements": 11778528.18,
-        "individualContributions": 8439766.64,
-        "receipts": 11695273.06
+        "disbursements": 13330686.79,
+        "individualContributions": 8651206.02,
+        "receipts": 12078666.06
       }
     },
-    "generated_at": "2026-12-03T03:07:50.130943+00:00",
+    "generated_at": "2026-12-29T17:17:23.213658+00:00",
     "grade": "B",
     "method": "campaign_finance_stock_v4",
     "notes": [
       "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
     ],
     "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-    "score": 83.3,
+    "score": 83.4,
     "source": "fec_live",
-    "updated_at": "2026-12-03T03:17:55.109209+00:00"
+    "updated_at": "2026-12-29T17:17:29.683835+00:00"
   },
   "funding": {
     "available": true,
     "bioguideId": "H000273",
     "breakdown": [
       {
-        "amount": 2269148.85,
+        "amount": 2337009.33,
         "label": "Small individual (unitemized)",
-        "share": 0.2326670684949916
+        "share": 0.23321558129052447
       },
       {
-        "amount": 6170617.79,
+        "amount": 6314196.69,
         "label": "Large individual (itemized)",
-        "share": 0.6327039991238758
+        "share": 0.6301083322765577
       },
       {
-        "amount": 1251005.27,
+        "amount": 1307605.27,
         "label": "PAC / other committees",
-        "share": 0.12827176535496357
+        "share": 0.130488962635679
       },
       {
         "amount": 62000.0,
         "label": "Political party committees",
-        "share": 0.006357167026169076
+        "share": 0.006187123797238976
       },
       {
         "amount": 0.0,
@@ -437,8 +437,8 @@
       },
       "components": {
         "donor_diversity": {
-          "score": 52.9,
-          "value": 0.2724,
+          "score": 54.0,
+          "value": 0.2889,
           "weight": 0.2
         },
         "in_state_support": {
@@ -447,18 +447,18 @@
           "weight": 0.1
         },
         "pac_independence": {
-          "score": 94.1,
-          "value": 0.8654,
+          "score": 93.9,
+          "value": 0.8633,
           "weight": 0.25
         },
         "self_party_independence": {
           "score": 96.0,
-          "value": 0.9947,
+          "value": 0.9949,
           "weight": 0.15
         },
         "small_donor": {
           "score": 87.7,
-          "value": 0.2689,
+          "value": 0.2701,
           "weight": 0.3
         },
         "stock_conflict": {
@@ -467,28 +467,28 @@
         }
       },
       "cycle": 2026,
-      "generated_at": "2026-12-03T03:07:50.130943+00:00",
+      "generated_at": "2026-12-29T17:17:23.213658+00:00",
       "grade": "B",
       "method": "campaign_finance_stock_v4",
       "notes": [
         "This grade measures campaign-finance independence (small-donor reliance, PAC/self/party independence, donor diversity) from FEC filings. It is not a finding of personal misconduct or a legal ethics ruling."
       ],
       "scale": "Higher = more small-donor/grassroots funded and less reliant on big or self/party money.",
-      "score": 83.3,
+      "score": 83.4,
       "source": "fec_live",
-      "updated_at": "2026-12-03T03:17:55.109209+00:00"
+      "updated_at": "2026-12-29T17:17:29.683835+00:00"
     },
     "note": null,
     "source": "fec_committed",
     "totals": {
-      "cashOnHand": 1558827.9,
+      "cashOnHand": 390062.29,
       "debts": 0.0,
-      "disbursements": 11778528.18,
-      "individualContributions": 8439766.64,
-      "receipts": 11695273.06
+      "disbursements": 13330686.79,
+      "individualContributions": 8651206.02,
+      "receipts": 12078666.06
     }
   },
-  "generated_at": "2026-12-29T11:40:51.461708+00:00",
+  "generated_at": "2026-12-30T11:15:47.570083+00:00",
   "history": {
     "bioguideId": "H000273",
     "birthYear": "1952",
@@ -653,7 +653,6 @@
   },
   "wiki": {
     "extract": "John Wright Hickenlooper Jr. is an American politician, geologist, and businessman serving as the junior United States senator from Colorado since 2021. A member of the Democratic Party, he served as the 42nd governor of Colorado from 2011 to 2019 and as the 43rd mayor of Denver from 2003 to 2011.",
-    "generated_at": "2026-09-14T09:15:41.044301+00:00",
     "source": "wikipedia",
     "summary": "John Wright Hickenlooper Jr. is an American politician, geologist, and businessman serving as the junior United States senator from Colorado since 2021. A member of the Democratic Party, he served as the 42nd governor of Colorado from 2011 to 2019 and as the 43rd mayor of Denver from 2003 to 2011.",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/John_Hickenlooper%2C_official_portrait%2C_117th_Congress.jpeg/330px-John_Hickenlooper%2C_official_portrait%2C_117th_Congress.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
