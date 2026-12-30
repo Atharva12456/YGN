@@ -1114,8 +1114,16 @@ def listCongressMembers(limit=20, offset=0, congress=None, current_member=None):
 
 
 def _current_congress_number(now=None):
+    # The 20th Amendment starts the next Congress at noon Eastern on Jan. 3.
+    # UTC conversion also handles callers passing an aware non-UTC datetime.
     now = now or datetime.now(timezone.utc)
-    return (now.year - 1789) // 2 + 1
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    now = now.astimezone(timezone.utc)
+    effective_year = now.year
+    if effective_year % 2 == 1 and now < datetime(effective_year, 1, 3, 17, tzinfo=timezone.utc):
+        effective_year -= 1
+    return ((effective_year - 1789) // 2) + 1
 
 
 def getRecentBills():

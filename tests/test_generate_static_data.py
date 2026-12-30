@@ -115,6 +115,50 @@ class GenerateStaticDataTests(unittest.TestCase):
     def setUp(self):
         self.module = load_module()
 
+    def test_constitutional_rollover_boundary(self):
+        for timestamp, expected in (
+            ("2026-12-31T23:59:59+00:00", 119),
+            ("2027-01-01T00:00:00+00:00", 119),
+            ("2027-01-03T16:59:59+00:00", 119),
+            ("2027-01-03T17:00:00+00:00", 120),
+            ("2027-01-03T12:00:00-05:00", 120),
+        ):
+            now = datetime.fromisoformat(timestamp)
+            self.assertEqual(self.module.current_congress_number(now), expected)
+            self.assertEqual(self.module.load_backend()._current_congress_number(now), expected)
+
+    def test_ethics_checkpoint_uses_published_roster_and_preserves_full_metadata(self):
+        backend = FakeBackend()
+        with tempfile.TemporaryDirectory() as temp_dir:
+            output = Path(temp_dir)
+            roster = {"congress": 119, "members": [{"bioguideId": "A000001", "name": "Example"}]}
+            manifest = {"congress": 119, "details": 50, "dossiers": 50, "recent_bills": True}
+            (output / "officials.json").write_text(json.dumps(roster))
+            (output / "manifest.json").write_text(json.dumps(manifest))
+            with patch.object(backend, "listCongressMembers", side_effect=AssertionError("checkpoint must not fetch roster")):
+                self._run_ethics_only(output, ["--congress", "119"], backend)
+            self.assertEqual(json.loads((output / "officials.json").read_text()), roster)
+            result = json.loads((output / "manifest.json").read_text())
+            self.assertEqual(result["details"], 50)
+            self.assertEqual(result["dossiers"], 50)
+            self.assertTrue(result["recent_bills"])
+            self.assertEqual(result["members"], 1)
+            self.assertEqual(result["congress"], 119)
+            self.assertEqual(backend.ethics_requests, ["A000001"])
+
+    def test_checkpoint_cannot_publish_new_session(self):
+        backend = FakeBackend()
+        with tempfile.TemporaryDirectory() as temp_dir:
+            output = Path(temp_dir)
+            (output / "officials.json").write_text(json.dumps({"congress": 119, "members": [{"bioguideId": "A000001"}]}))
+            (output / "manifest.json").write_text(json.dumps({"congress": 119}))
+            before = {p.name: p.read_bytes() for p in output.iterdir()}
+            argv = ["generate_static_data.py", "--output-dir", str(output), "--congress", "120", "--ethics-only"]
+            with patch.object(sys, "argv", argv), patch.object(self.module, "load_backend", return_value=backend):
+                self.assertEqual(self.module.main(), 4)
+            self.assertEqual({p.name: p.read_bytes() for p in output.iterdir()}, before)
+            self.assertFalse(backend.ethics_requests)
+
     def test_reused_wiki_snapshot_does_not_skip_nominate_generation(self):
         backend = FakeBackend()
 

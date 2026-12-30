@@ -108,6 +108,18 @@ jobs:
           else
             mode=true;  reason="checkpoint cron ($SCHEDULE)"
           fi
+          # Pin the Congress once for the job. The first checkpoint after
+          # a session change becomes a full refresh, not a partial publication.
+          active=$(python -c 'from scripts.generate_static_data import current_congress_number; print(current_congress_number())')
+          published=$(python -c 'import json; print(json.load(open("docs/data/manifest.json"))["congress"])')
+          if [ -n "$YGN_CONGRESS" ] && [ "$YGN_CONGRESS" != "$active" ]; then
+            echo "::error::Public snapshots must use the active Congress ($active)"
+            exit 1
+          fi
+          if [ "$active" != "$published" ]; then
+            mode=false; reason="Congress rollover ($published -> $active)"
+          fi
+          echo "YGN_CONGRESS=$active" >> "$GITHUB_ENV"
           echo "ethics_only=$mode" >> "$GITHUB_OUTPUT"
           if [ "$mode" = "true" ]; then
             echo "Run mode: ethics-only checkpoint sweep - $reason"
@@ -140,10 +152,9 @@ jobs:
         run: python scripts/generate_static_data.py --max-members "$MAX_MEMBERS"
 
       - name: Commit ethics checkpoint
-        # Commit the ethics progress before the heavier steps so a later failure
-        # never strands a run's FEC work. Push with a rebase-retry because main
-        # moves under us (other data commits, deploys) — a plain push would
-        # regularly fail non-fast-forward.
+        if: steps.mode.outputs.ethics_only == 'true'
+        # Only checkpoint runs may publish this subset. Full runs publish
+        # roster, manifest, scores, and civic snapshots together at the end.
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -261,9 +261,14 @@ def parse_max_members(value):
 
 
 def current_congress_number(now=None):
+    # The 20th Amendment starts the next Congress at noon Eastern on Jan. 3.
+    # UTC conversion also handles callers passing an aware non-UTC datetime.
     now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    now = now.astimezone(timezone.utc)
     effective_year = now.year
-    if effective_year % 2 == 1 and (now.month, now.day) < (1, 3):
+    if effective_year % 2 == 1 and now < datetime(effective_year, 1, 3, 17, tzinfo=timezone.utc):
         effective_year -= 1
     return ((effective_year - 1789) // 2) + 1
 
@@ -325,6 +330,33 @@ def build_roster_summary(backend, members):
             voting = summary["voting_by_chamber_party"].setdefault(chamber, {})
             voting[party] = voting.get(party, 0) + 1
     return summary
+
+
+def valid_public_roster(backend, members):
+    """Reject partial/duplicate seats during an upstream session transition."""
+    senate = {}
+    house = set()
+    for member in members:
+        chamber = str(backend._member_chamber(member) or "").lower()
+        state = backend._member_state_code(member)
+        if not state:
+            return False
+        if "senate" in chamber:
+            senate[state] = senate.get(state, 0) + 1
+            if senate[state] > 2:
+                return False
+        elif "house" in chamber:
+            try:
+                district = int(member["district"])
+            except (KeyError, TypeError, ValueError):
+                return False
+            seat = (state, district)
+            if seat in house or district < 0:
+                return False
+            house.add(seat)
+        else:
+            return False
+    return sum(senate.values()) <= 100 and len(house) <= 441
 
 
 def parse_args():
@@ -451,8 +483,30 @@ def main():
         "ethics": {},
     }
 
+    previous_manifest = read_existing_snapshot(output_dir / "manifest.json") or {}
+    previous_roster = read_existing_snapshot(output_dir / "officials.json") or {}
+    public_output = output_dir.resolve() == DEFAULT_OUTPUT_DIR.resolve()
+    checkpoint = args.ethics_only and bool(previous_roster.get("members"))
+    if public_output and (args.max_members is not None or args.include_former_members):
+        print("Partial/historical runs must use a separate --output-dir.", file=sys.stderr)
+        return 4
+    if public_output and args.congress != current_congress_number():
+        print("Refusing to publish a Congress other than the active one.", file=sys.stderr)
+        return 4
+    if args.ethics_only and public_output and not checkpoint:
+        print("A full roster snapshot is required before an ethics checkpoint.", file=sys.stderr)
+        return 4
+    if checkpoint and (
+        previous_manifest.get("congress") != args.congress
+        or previous_roster.get("congress", previous_manifest.get("congress")) != args.congress
+    ):
+        print("Congress changed; run a full refresh before publishing a checkpoint.", file=sys.stderr)
+        return 4
+
     try:
-        members = collect_members(
+        # Checkpoints publish only ethics files, not officials.json. Use the
+        # exact committed roster, even if Congress.gov has added/removed members.
+        members = previous_roster["members"] if checkpoint else collect_members(
             backend,
             limit=args.limit,
             max_members=args.max_members,
@@ -481,6 +535,9 @@ def main():
         for member in members
         if safe_id(member_bioguide_id(member))
     }
+    if public_output and len(current_member_ids) != len(members):
+        print("Refusing to publish a roster with missing or duplicate member IDs.", file=sys.stderr)
+        return 4
     previous_score_index = read_existing_snapshot(output_dir / "member-scores.json") or {}
     if previous_score_index.get("congress") == args.congress:
         if args.skip_nominate:
@@ -515,7 +572,6 @@ def main():
                 if snapshot.get(key) is not None
             }
 
-    previous_manifest = read_existing_snapshot(output_dir / "manifest.json") or {}
     ethics_refresh_ids, ethics_sweep_cursor = ethics_refresh_selection(
         members,
         output_dir,
@@ -523,18 +579,23 @@ def main():
         args.ethics_static_ttl_days,
         backend.ETHICS_METHOD_VERSION,
         args.fec_score_limit if not args.skip_ethics else 0,
-        previous_manifest.get("ethics_sweep_cursor"),
+        previous_manifest.get("ethics_sweep_cursor") if previous_manifest.get("congress") == args.congress else None,
     )
     ethics_refresh_ids = set(ethics_refresh_ids)
     report["ethics_sweep_cursor"] = ethics_sweep_cursor
     report["roster_summary"] = build_roster_summary(backend, members)
-    write_json(
-        output_dir / "officials.json",
-        {
-            "generated_at": generated_at,
-            "members": members,
-        },
-    )
+    if not checkpoint:
+        if public_output and not valid_public_roster(backend, members):
+            print("Refusing to publish inconsistent chamber/district roster.", file=sys.stderr)
+            return 4
+        write_json(
+            output_dir / "officials.json",
+            {
+                "generated_at": generated_at,
+                "congress": args.congress,
+                "members": members,
+            },
+        )
 
     write_json(
         output_dir / "health.json",
@@ -851,10 +912,23 @@ def main():
 
     report["fec_scored_this_run"] = fec_scored
 
-    if member_score_index["nominate"] or member_score_index["ethics"]:
-        write_json(output_dir / "member-scores.json", member_score_index)
-        report["member_score_index"] = True
+    # Always write the index, including an empty one, so a new Congress never
+    # inherits the previous Congress's index label.
+    write_json(output_dir / "member-scores.json", member_score_index)
+    report["member_score_index"] = True
 
+    if checkpoint:
+        # A checkpoint did not rebuild details, dossiers, bills or debt.
+        # Preserve the last published full-run metadata rather than replacing
+        # those counts/flags with zeros or false.
+        report = {
+            **previous_manifest,
+            **{key: report[key] for key in (
+                "generated_at", "ethics", "ethics_fallback", "ethics_sweep_cursor",
+                "fec_scored_this_run", "member_score_index", "roster_summary", "members"
+            )},
+            "ethics_checkpoint_errors": report["errors"],
+        }
     write_json(output_dir / "manifest.json", report, force=True)
     print(json.dumps(report, indent=2, sort_keys=True))
     return 0
