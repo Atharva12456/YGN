@@ -4,22 +4,41 @@
   "current_member": true,
   "debt_metric": true,
   "descriptions": 537,
-  "details": 536,
-  "dossiers": 536,
+  "details": 532,
+  "dossiers": 532,
   "errors": [
     {
-      "bioguideId": "F000470",
-      "error": "Congress.gov request failed for /member/F000470.",
+      "bioguideId": "E000299",
+      "error": "Congress.gov request failed for /member/E000299.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "C001120",
+      "error": "Congress.gov request failed for /member/C001120.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "T000480",
+      "error": "Congress.gov request failed for /member/T000480.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "M001204",
+      "error": "Congress.gov request failed for /member/M001204.",
+      "stage": "detail"
+    },
+    {
+      "bioguideId": "K000376",
+      "error": "Congress.gov request failed for /member/K000376.",
       "stage": "detail"
     }
   ],
   "ethics": 537,
-  "ethics_checkpoint_errors": [],
   "ethics_fallback": 47,
-  "ethics_sweep_cursor": "M001136",
+  "ethics_sweep_cursor": "M001137",
   "fallback_descriptions": 3,
   "fec_scored_this_run": 10,
-  "generated_at": "2027-01-02T06:22:58.052759+00:00",
+  "generated_at": "2027-01-02T10:50:25.262437+00:00",
   "member_score_index": true,
   "members": 537,
   "nominate": 532,
@@ -61,5 +80,5 @@
     }
   },
   "wiki": 534,
-  "wiki_reused": 123
+  "wiki_reused": 116
 }
